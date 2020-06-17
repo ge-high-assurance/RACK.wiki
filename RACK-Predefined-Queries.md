@@ -7,6 +7,9 @@ For each (or selected Hazard) find all Mitigating Requirements, for each mitigat
 ### RequirementVerification 
 For each (or selected Requirement) find all verifying TestCases, for each TestCase get each TestResult
 
+### RequirementVerificationGaps
+Find all requirements with either no TestCases or where some TestCases do not have a result
+
 ### RequirementDecomposition 
 For each (or selected Requirement) find all decomposing Requirements
 
