@@ -7,6 +7,7 @@
   <summary>RACK-in-a-Box: Documentation and Release Plans</summary>
 
   ## :memo: RACK-in-a-Box User Documentation :construction:
+  https://github.com/ge-high-assurance/RACK/wiki/RACK-in-a-Box-User-Guide
 
   ## :clock10: RACK-in-a-Box Release Feature Lists and Release Schedule
 
