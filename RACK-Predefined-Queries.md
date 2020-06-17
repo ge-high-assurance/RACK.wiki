@@ -21,4 +21,4 @@ For each (or selected Code File) find all code files that implement the requirem
 
 * SystemHazards 
 For each system (or selected System) find all Hazards associated with the System. 
-System <-governs- Requirement [<-satisfies- Requirement](0..*) < -mitigates-Hazard
+System <-governs- Requirement [<-satisfies- Requirement(0..*)] < -mitigates-Hazard
