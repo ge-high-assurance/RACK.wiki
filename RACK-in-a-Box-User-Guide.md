@@ -1,3 +1,7 @@
+## TODO List for this Document
+- [ ] Fill in link and instructions for interactively browsing the ontology
+- [ ] Add assignments for sections in this document to the Issues list
+
 ## Introduction
 
 RACK is a research-grade entity-relational database that uses a data model tuned to the domain of the DARPA ARCOS program. RACK provides a data ingestion interface primarily for use by ARCOS TA1 performers; a query interface for use by TA3 performers; and a data model browsing interface for use by all ARCOS performers. While RACK aims to fully support the needs of the ARCOS program, we emphasize that RACK is _not_ intended to be production-ready software. 
@@ -16,15 +20,30 @@ This User Guide describes
 ## The RACK Data Model
 
 ### Basic Modeling Concepts
-RACK uses the entity-relationship (E-R) modeling paradigm for all data stored in the RACK system. The foundational data model is the W3C-PROV model
+RACK uses the entity-relationship (E-R) modeling paradigm for all data stored in the RACK system. The foundational data model is the W3C-PROV model:
 
 ![PROVmodel](https://github.com/ge-high-assurance/RACK/wiki/images/PROVbasics.png)
 
-### Entity Classes and Attributes
+As shown in the figure above, the basic PROV model includes
 
-### Relationship Classes
+* Entities, that are physical, digital, or other _things_. RACK can describe the _provenance_ of these things, as well as associations between things.
+* Activities, that explain how entities come into existence, or how the attributes of those entities change over time. Activities include actions by individuals or computer systems, as well as processes that combine multiple actions to achieve creation or alteration of entities. Activities not only create or alter entities: they may also use entities as inputs to control or affect that creation of alteration.
+* Agents, that take roles in Activities or have responsibility for those Activities. An agent may be physical (a person, for example), digital (a piece of software), an organization, or anything else that may be held accountable for an Activity.
+* Derivation, that describes how one entity's existence or characteristics are due to or derived in some measure from another entity. A specialized form of derivation is when one entity is a REVISION OF another entity.
+* Traceability, which is a variant of derivation that describes how an entity satisfies a need expressed by another entity. For example, a piece of software may SATISFY a requirement.
 
-### Where to Browse the Data Model
+The PROV model is more expressive than we currently need to meet ARCOS needs. However, as the program progresses, we may leverage other PROV expression. We might for example use _Roles_ that describe the function that an entity played in an Activity; and _Plans_ that describe a process used to guide or control an Activity.
+
+### RACK-specific Modeling Concepts
+
+In RACK, we specialize the entity and relationship classes in this model to the ARCOS domain. Below, we describe these classes and the attributes available to describe each class.
+
+#### Entity Classes and Attributes
+
+#### Relationship Classes
+
+## Where to Browse the Data Model
+
 
 ## Installing RACK-in-a-Box on Your System
 
