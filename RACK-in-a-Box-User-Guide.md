@@ -1,6 +1,22 @@
-# RACK-in-a-Box
-
 ## Introduction
+
+RACK is a research-grade entity-relational database that uses a data model tuned to the domain of the DARPA ARCOS program. RACK provides a data ingestion interface primarily for use by ARCOS TA1 performers; a query interface for use by TA3 performers; and a data model browsing interface for use by all ARCOS performers. While RACK aims to fully support the needs of the ARCOS program, we emphasize that RACK is _not_ intended to be production-ready software. 
+
+RACK-in-a-Box is a fully functional version of RACK, deployable in a Docker container. We use containers because
+they allow easy deployment of packaged applications including all required libraries and dependencies, without requiring additional effort by the user to install the RACK system.
+
+This User Guide describes
+
+ * the data model supported by RACK
+ * how to install and verify installation of RACK-in-a-box
+ * sample data included in the RACK-in-a-Box distribution for exploration and testing
+ * sample queries included in the RACK-in-a-Box distribution for instructional purposes 
+
+### Data Ingest Application Programming Interface
+
+### Query Application Programming Interface
+
+### Data Model Browsing Interface
 
 ## The RACK Data Model
 
