@@ -9,18 +9,14 @@ This User Guide describes
 
  * the data model supported by RACK
  * how to install and verify installation of RACK-in-a-box
+ * how to use the various APIs supported by RACK-in-a-Box
  * sample data included in the RACK-in-a-Box distribution for exploration and testing
  * sample queries included in the RACK-in-a-Box distribution for instructional purposes 
-
-### Data Ingest Application Programming Interface
-
-### Query Application Programming Interface
-
-### Data Model Browsing Interface
 
 ## The RACK Data Model
 
 ### Basic Modeling Concepts
+RACK uses the entity-relationship (E-R) modeling paradigm for all data stored in the RACK system. The foundational data model is the W3C-PROV model 
 
 ### Entity Classes and Attributes
 
@@ -37,6 +33,14 @@ This User Guide describes
 ### Installation Instructions
 
 ### Testing Instructions
+
+## Using RACK-in-a-Box APIs
+
+### Using the Data Ingest Application Programming Interface
+
+### Using the Query Application Programming Interface
+
+### Using the Data Model Browsing Interface
 
 ## Examples
 
