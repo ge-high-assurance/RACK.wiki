@@ -42,3 +42,46 @@ CODE_FILE <-satisfies- REQUIREMENT <-verifies- TEST_CASE <-confirms- TEST_RESULT
 For each system (or selected System) find all Hazards associated with the System. 
 
 SYSTEM <-governs- REQUIREMENT [<-satisfies- REQUIREMENT (0..*)] <-mitigates- HAZARD
+
+## Query ideas
+
+These were my ideas for queries that we might want to include in an initial example. Some of these queries won't be able to be answered given the fidelity of the current ontology.
+
+### Ordering
+
+These might not all be mistakes but they could be information someone would want to audit
+
+* Requirements that have changed after being tested
+* Requirements that changed after files that changed
+* Files changed after test reports generated
+
+### Coverage (Gaps)
+
+We could produce queries that show the links between these concepts or list instances where there are no links
+
+* High-level requirements should be covered by low-level requirements
+* Source files should have tests
+* Tests should have reports/results
+* Hazards should be mitigated by requirements
+
+### Independence
+
+* Show combinations of requirements, tests, source files written by the same person
+
+### User inspection
+
+* Show changes made to the system by a particular user in a particular time window
+* Show changes made by users working for a particular organization
+* Show changes made outside of working hours
+
+### Software
+
+* Find libraries used in the system that are affected by known CVEs
+* Find sources files written in C that don't have a Valgrind test report
+* Verify that a subset of source files are built with a specific set of compiler flags
+* Show all libraries used by the system
+
+### Certification Standard
+
+* Show all requirements associated with a particular certification standard
+* Show subset of source files affected by a particular standard
