@@ -16,7 +16,9 @@ This User Guide describes
 ## The RACK Data Model
 
 ### Basic Modeling Concepts
-RACK uses the entity-relationship (E-R) modeling paradigm for all data stored in the RACK system. The foundational data model is the W3C-PROV model 
+RACK uses the entity-relationship (E-R) modeling paradigm for all data stored in the RACK system. The foundational data model is the W3C-PROV model
+
+![PROVmodel](/images/PROVbasics.png)
 
 ### Entity Classes and Attributes
 
