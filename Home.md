@@ -6,8 +6,8 @@
 <details>
   <summary>RACK-in-a-Box: Documentation and Release Plans</summary>
 
-  ## RACK-in-a-Box User Documentation :construction:
+  ## :memo: RACK-in-a-Box User Documentation :construction:
 
-  ## Future RACK-in-a-Box Release Feature Lists and Release Schedule :clock10:
+  ## :clock10: RACK-in-a-Box Release Feature Lists and Release Schedule
 
 </details>
