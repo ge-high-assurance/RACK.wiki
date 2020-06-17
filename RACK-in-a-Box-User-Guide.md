@@ -36,7 +36,17 @@ The PROV model is more expressive than we currently need to meet ARCOS needs. Ho
 
 ### RACK-specific Modeling Concepts
 
-In RACK, we specialize the entity and relationship classes in this model to the ARCOS domain. Below, we describe these classes and the attributes available to describe each class.
+In RACK, we specialize the entity and relationship classes in this model to the ARCOS domain. Below, we describe these classes and the attributes available to describe each class. The current RACK ontology includes data models for
+
+* Analysis
+* Hazards
+* Requirements
+* Review
+* SACM?
+* Structure and development processes for software
+* System
+* Testing
+
 
 #### Entity Classes and Attributes
 
