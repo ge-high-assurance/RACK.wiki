@@ -39,6 +39,22 @@ The PROV model is more expressive than we currently need to meet ARCOS needs. Ho
 In RACK, we specialize the entity and relationship classes in this model to the ARCOS domain. Below, we describe these classes and the attributes available to describe each class. The current RACK ontology includes data models for
 
 * Analysis
+ANALYSIS_REPORT is a type of ENTITY.
+	uniqueIdentifer describes ANALYSIS_REPORT with values of type string.
+	
+	result describes ANALYSIS_REPORT with values of type ANALYSIS_RESULT.
+	ANALYSIS_RESULT is a class, must be one of {Passed, Failed, Indeterminate}.
+	
+	analyzes describes ANALYSIS_REPORT with values of type ENTITY.
+	analyzes is a type of wasDerivedFrom.
+	
+	producedBy describes ANALYSIS_REPORT with values of type ANALYSIS.
+	producedBy is a type of wasGeneratedBy.
+
+ANALYSIS is a type of ACTIVITY.
+	performedBy (note "Entity that is responsible for producing an analysis, could be a person or a tool. ") describes ANALYSIS with values of type AGENT.
+	performedBy is a type of wasAssociatedWith.
+
 * Hazards
 * Requirements
 * Review
