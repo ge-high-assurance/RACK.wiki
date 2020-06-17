@@ -38,17 +38,27 @@ The PROV model is more expressive than we currently need to meet ARCOS needs. Ho
 
 In RACK, we specialize the entity and relationship classes in this model to the ARCOS domain. Below, we describe these classes and the attributes available to describe each class. The current RACK ontology includes data models for
 <details>
+
   <summary>Analysis</summary>
+
   _Analysis_ is an ACTIVITY, performed by an Agent, that analyzes an entity and produces a result that is an _analysis reports_ that include _analysis results_.
   
 </details>
+
 <details>
+
   <summary>Hazards</summary>
+
   A _Hazard_ is an ENTITY present in one or more _Source_ entities. Each _Hazard_ is the result of a _Hazard_identification_ ACTIVITY authored by an AGENT.
+
 </details>
+
 <details>
+
   <summary>Requirements</summary>
+
   A _Requirement_ is an ENTITY described as a string, _createdBy_ a _Requirement Development_ ACTIVITY by an _author_ who may _reference_ other entities (such as safety standards). Each _Requirement_ _governs_ some other ENTITY, and _satisfies_ (perhaps in part) a higher level requirement or some other ENTITY. A _Requirement_ may _mitigate_ a _Hazard_.  
+
 </details>
 
 * Requirements
