@@ -6,7 +6,7 @@ HAZARD <-mitigates- REQUIREMENT
 ### HazardMitigationsFull 
 For each (or selected Hazard) find all Mitigating Requirements, for each mitigating requirmements find decomposed requirements (recursive)
 
-HAZARD <-mitigates- REQUIREMENT [<-satisfies- REQUIREMENT]
+HAZARD <-mitigates- REQUIREMENT [<-satisfies- REQUIREMENT(0..*)]
 
 ### RequirementVerification 
 For each (or selected Requirement) find all verifying TestCases, for each TestCase get each TestResult
@@ -30,6 +30,8 @@ REQUIREMENT <-satisfies- CODE_FILE
 
 ### CodeVerification 
 For each (or selected Code File) find all code files that implement the requirement, then for each requirement find the verifying TestCases, and for each TestCase get the TestResults.
+
+CODE_FILE <-satisfies- REQUIREMENT <-verifies- TEST_CASE <-confirms- TEST_RESULT
 
 ### SystemHazards 
 For each system (or selected System) find all Hazards associated with the System. 
