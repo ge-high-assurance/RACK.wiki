@@ -171,6 +171,7 @@ See details [here](https://github.com/ge-high-assurance/RACK/blob/master/ontolog
 ## Examples
 
 ### The Turnstile Example
+The Turnstile Example is a simple toy example that provide a "realistic" example of data that can be captured in RACK. The Turnstile Example describes a small system that you may see at an amusement park or other entertainment venue that counts the number people that going into and the number of people that leaving, keeping track of a census for the venue and preventing to many people from being admitted at once.
 
 ### Turnstile Data Examples for Exploration
 
