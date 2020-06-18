@@ -8,7 +8,7 @@
 
 ## Introduction
 
-**RACK** is a research-grade entity-relation database that uses a data model tuned to the domain of the DARPA ARCOS program. RACK provides a data ingestion interface primarily for use by ARCOS TA1 performers; a query interface for use by TA3 performers; and a data model browsing interface for use by all ARCOS performers. While RACK aims to fully support the needs of the ARCOS program, we emphasize that RACK is _not_ intended to be production-ready software, and its underlying data model is at present very preliminary.
+**RACK** is a research-grade entity-relation database that uses a data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program. RACK provides a data ingestion interface primarily for use by ARCOS TA1 performers; a query interface for use by TA3 performers; and a data model browsing interface for use by all ARCOS performers. While RACK aims to fully support the needs of the ARCOS program, we emphasize that RACK is _not_ intended to be production-ready software, and its underlying data model is at present very preliminary.
 
 **RACK-in-a-Box** is a fully functional version of RACK, deployable in a [Docker](https://www.docker.com/) container. We use [containers](https://en.wikipedia.org/wiki/List_of_Linux_containers) because they allow easy deployment of packaged applications including all required libraries and dependencies, without requiring additional effort by the user to install the RACK system.
 
@@ -23,26 +23,26 @@ This User Guide describes
 ## The RACK Data Model
 
 ### Underlying Modeling Concepts
-RACK uses the entity-relationship (E-R) modeling paradigm for all data stored in the RACK system. RACK leverages two distinct classes of models: _provenance_ models and _structural_ models.
+RACK uses the [entity-relationship (E-R) modeling](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) paradigm for all data stored in the RACK system. RACK leverages two distinct classes of models: _provenance_ models and _structural_ models.
 
 #### Provenance Modeling in RACK
 
-One part of the RACK data model deals with provenance: how and from where things documented in the RACK database came to be. This part of the RACK data model follows the W3C-PROV provenance model:
+One part of the RACK data model deals with provenance: how and from where things documented in the RACK database came to be. This part of the RACK data model follows the [W3C-PROV](https://www.w3.org/TR/prov-overview/) provenance model:
 
 ![PROVmodel](https://github.com/ge-high-assurance/RACK/wiki/images/PROVbasics.png)
 
 As shown in the figure above, the basic PROV model includes
 
-* Entities, that are physical, digital, or other _things_. RACK can describe the _provenance_ of these things, as well as associations between things.
-* Activities, that explain how entities come into existence, or how the attributes of those entities change over time. Activities include actions by individuals or computer systems, as well as processes that combine multiple actions to achieve creation or alteration of entities. Activities not only create or alter entities: they may also use entities as inputs to control or affect that creation of alteration.
-* Agents, that take roles in Activities or have responsibility for those Activities. An agent may be physical (a person, for example), digital (a piece of software), an organization, or anything else that may be held accountable for an Activity.
-* Derivation, that describes how one entity's existence or characteristics are due to or derived in some measure from another entity. A specialized form of derivation is when one entity is a REVISION OF another entity.
-* Traceability, which is a variant of derivation that describes how an entity satisfies a need expressed by another entity. For example, a piece of software may SATISFY a requirement.
+* **Entities**, that are physical, digital, or other _things_. RACK can describe the _provenance_ of these things, as well as associations between things.
+* **Activities**, that explain how entities come into existence, or how the attributes of those entities change over time. Activities include actions by individuals or computer systems, as well as processes that combine multiple actions to achieve creation or alteration of entities. Activities not only create or alter entities: they may also use entities as inputs to control or affect that creation of alteration.
+* **Agents**, that take roles in Activities or have responsibility for those Activities. An agent may be physical (a person, for example), digital (a piece of software), an organization, or anything else that may be held accountable for an Activity.
+* **Derivation**, that describes how one entity's existence or characteristics are due to or derived in some measure from another entity. A specialized form of derivation is when one entity is a REVISION OF another entity.
+* **Traceability**, which is a variant of derivation that describes how an entity satisfies a need expressed by another entity. For example, a piece of software may SATISFY a requirement.
 
-The PROV model is more expressive than we currently need to meet ARCOS needs. However, as the program progresses, we may leverage other PROV expression. We might for example use _Roles_ that describe the function that an entity played in an Activity; and _Plans_ that describe a process used to guide or control an Activity.
+The PROV model is more expressive than we currently need for ARCOS. However, as the program progresses, we may leverage other PROV expression. We might for example use **Roles** that describe the function that an entity played in an Activity; and **Plans** that describe a process used to guide or control an Activity.
 
 #### Structural Modeling in RACK
-Another part of the RACK data model deals with _structure_. Systems for which ARCOS may build assurance cases are complex structures with many interoperable components. Unlike with provenance, we know of no _de facto_ standard for describing the structures we see in the ARCOS domain. Instead, we fall back on basic entity-relationship modeling techniques.
+Another part of the RACK data model deals with _structure_. Systems for which ARCOS may build assurance cases are complex structures with many interoperable components. Unlike with provenance, we know of no _de facto_ standard for describing the structures we see in the ARCOS domain. Instead, we fall back on basic entity-relationship modeling techniques to define structures and composition.
 
 ### The RACK Entity-Relationship Model
 
