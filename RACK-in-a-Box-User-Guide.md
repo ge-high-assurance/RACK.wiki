@@ -51,6 +51,8 @@ In RACK, we specialize the entity and relationship classes in the above basic mo
 
   <summary>Analysis</summary>
 
+![AnalysisModel](https://github.com/ge-high-assurance/RACK/wiki/images/Analysis.png)
+
   _Analysis_ is an ACTIVITY, performed by an Agent, that analyzes an entity and produces a result that is an _analysis reports_ that include _analysis results_.
   
   See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/ontology/ANALYSIS.sadl).
