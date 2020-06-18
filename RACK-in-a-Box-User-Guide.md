@@ -4,7 +4,7 @@
 - [ ] Fill in the section on using the RACK APIs to ingest data and submit queries
 - [ ] Fill in the description section for the Turnstile example data
 - [ ] Fill in the description section for the Turnstile example queries
-- [ ] Add assignments for sections in this document to the Issues list
+- [x] Add assignments for sections in this document to the github Issues list
 
 ## Introduction
 
