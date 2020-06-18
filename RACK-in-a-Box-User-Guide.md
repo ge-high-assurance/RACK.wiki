@@ -1,9 +1,10 @@
 ## TODO List for this Document
-- [ ] Fill in link and instructions for interactively browsing the ontology
-- [ ] Fill in the section on how to install RACK (see outline in that section)
-- [ ] Fill in the section on using the RACK APIs to ingest data and submit queries
-- [ ] Fill in the description section for the Turnstile example data
-- [ ] Fill in the description section for the Turnstile example queries
+- [ ] Fill in link and instructions for interactively browsing the ontology [Andy]
+- [ ] Fill in the section on how to install RACK (see outline in that section) [John, Paul Meng; Paul Cuddihy for APIs]
+- [ ] Fill in the section on using the RACK APIs to ingest data and submit queries [Paul Cuddihy]
+- [ ] Expand on the ontology structure [Dan, Abha]
+- [ ] Fill in the description section for the Turnstile example data [Dan]
+- [ ] Fill in the description section for the Turnstile example queries [Paul Cuddihy]
 - [x] Add assignments for sections in this document to the github Issues list
 
 ## Introduction
@@ -50,6 +51,8 @@ In RACK, we specialize the entity and relationship classes in the above basic mo
 <details>
 
   <summary>Analysis</summary>
+
+![AnalysisModel](https://github.com/ge-high-assurance/RACK/wiki/images/Analysis.png)
 
   _Analysis_ is an ACTIVITY, performed by an Agent, that analyzes an entity and produces a result that is an _analysis reports_ that include _analysis results_.
   
