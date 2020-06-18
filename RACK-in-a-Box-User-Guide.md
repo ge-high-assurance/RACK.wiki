@@ -1,5 +1,9 @@
 ## TODO List for this Document
 - [ ] Fill in link and instructions for interactively browsing the ontology
+- [ ] Fill in the section on how to install RACK (see outline in that section)
+- [ ] Fill in the section on using the RACK APIs to ingest data and submit queries
+- [ ] Fill in the description section for the Turnstile example data
+- [ ] Fill in the description section for the Turnstile example queries
 - [ ] Add assignments for sections in this document to the Issues list
 
 ## Introduction
@@ -19,8 +23,12 @@ This User Guide describes
 
 ## The RACK Data Model
 
-### Basic Modeling Concepts
-RACK uses the entity-relationship (E-R) modeling paradigm for all data stored in the RACK system. The foundational data model is the W3C-PROV model:
+### Underlying Modeling Concepts
+RACK uses the entity-relationship (E-R) modeling paradigm for all data stored in the RACK system. RACK leverages two distinct classes of models: _provenance_ models and _structural_ models.
+
+#### Provenance Modeling in RACK
+
+One part of the RACK data model deals with provenance: how and from where things documented in the RACK database came to be. This part of the RACK data model follows the W3C-PROV provenance model:
 
 ![PROVmodel](https://github.com/ge-high-assurance/RACK/wiki/images/PROVbasics.png)
 
@@ -34,9 +42,12 @@ As shown in the figure above, the basic PROV model includes
 
 The PROV model is more expressive than we currently need to meet ARCOS needs. However, as the program progresses, we may leverage other PROV expression. We might for example use _Roles_ that describe the function that an entity played in an Activity; and _Plans_ that describe a process used to guide or control an Activity.
 
-### RACK-specific Modeling Concepts
+#### Structural Modeling in RACK
+Another part of the RACK data model deals with _structure_. Systems for which ARCOS may build assurance cases are complex structures with many interoperable components. Unlike with provenance, we know of no _de facto_ standard for describing the structures we see in the ARCOS domain. Instead, we fall back on basic entity-relationship modeling techniques.
 
-In RACK, we specialize the entity and relationship classes in this model to the ARCOS domain. Below, we describe these classes and the attributes available to describe each class. The current RACK ontology includes data models for
+### The RACK Entity-Relationship Model
+
+In RACK, we specialize the entity and relationship classes in the above basic models to the ARCOS domain. Below, we describe these classes and the attributes available to describe each class. The current RACK ontology includes data models for
 <details>
 
   <summary>Analysis</summary>
@@ -115,7 +126,6 @@ A _Test_ is an ENTITY that _Verifies_ another ENTITY (usually a _Requirement_). 
 
 See details [here](https://github.com/ge-high-assurance/RACK/blob/master/ontology/TESTING.sadl).
 </details>
-
 
 ## Where to Browse the Data Model
 
