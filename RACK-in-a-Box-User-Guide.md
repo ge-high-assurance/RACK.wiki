@@ -5,6 +5,7 @@
 - [ ] Expand on the ontology structure [Dan, Abha]
 - [ ] Fill in the description section for the Turnstile example data [Dan]
 - [ ] Fill in the description section for the Turnstile example queries [Paul Cuddihy]
+- [ ] Where is the WebSADL server to be hosted - talk to Mike Durling about this?
 - [x] Add assignments for sections in this document to the github Issues list
 
 ## Introduction
