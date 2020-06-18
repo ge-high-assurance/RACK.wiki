@@ -76,7 +76,7 @@ In RACK, we specialize the entity and relationship classes in the above basic mo
 
   <summary>Requirements</summary>
 
-![RequirementsModel](https://github.com/ge-high-assurance/RACK/wiki/images/Requirements.png)
+![RequirementsModel](https://github.com/ge-high-assurance/RACK/wiki/images/Requirement.png)
 
 
   A _Requirement_ is an ENTITY described as a string, _createdBy_ a _Requirement Development_ ACTIVITY by an _author_ who may _reference_ other entities (such as safety standards). Each _Requirement_ _governs_ some other ENTITY, and _satisfies_ (perhaps in part) a higher level requirement or some other ENTITY. A _Requirement_ may _mitigate_ a _Hazard_.  
