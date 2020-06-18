@@ -63,6 +63,8 @@ In RACK, we specialize the entity and relationship classes in the above basic mo
 
   <summary>Hazards</summary>
 
+![HazardModel](https://github.com/ge-high-assurance/RACK/wiki/images/Hazard.png)
+
   A _Hazard_ is an ENTITY present in one or more _Source_ entities. Each _Hazard_ is the result of a _Hazard_identification_ ACTIVITY authored by an AGENT.
 
   See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/ontology/HAZARD.sadl).
