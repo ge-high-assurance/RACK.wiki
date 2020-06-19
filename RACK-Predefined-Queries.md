@@ -9,9 +9,7 @@ For each (or selected Hazard) find all Mitigating Requirements, for each mitigat
 HAZARD <-mitigates- REQUIREMENT [<-satisfies- REQUIREMENT(0..*)]
 
 ### RequirementVerificationGap 
-For each (or selected Requirement) find all requirements that do not have verifying TestCases
-
-REQUIREMENT !<-verifies- TEST_CASE
+For each (or selected Requirement) find all requirements that do not have TestCase or have TestCase that are not run or have TestCase which failed
 
 ### RequirementVerification 
 For each (or selected Requirement) find all verifying TestCases, for each TestCase get each TestResult
