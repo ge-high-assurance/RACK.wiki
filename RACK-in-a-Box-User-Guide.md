@@ -62,6 +62,8 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 ![AnalysisModel](https://github.com/ge-high-assurance/RACK/wiki/images/Analysis.png)
 
   _Analysis_ is an ACTIVITY, performed by an Agent, that analyzes an entity and produces a result that is an _analysis reports_ that include _analysis results_.
+
+  **TODO** Add screen shot of ingest templates for this portion of the data model.
   
   See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/ANALYSIS.sadl).
 </details>
@@ -73,6 +75,8 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 ![HazardModel](https://github.com/ge-high-assurance/RACK/wiki/images/Hazard.png)
 
   A _Hazard_ is an ENTITY present in one or more _Source_ entities. Each _Hazard_ is the result of a _Hazard_identification_ ACTIVITY authored by an AGENT.
+
+  **TODO** Add screen shot of ingest templates for this portion of the data model.
 
   See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/HAZARD.sadl).
 
@@ -89,7 +93,9 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 
 The distinction between different levels of requirements is encoded directly in the structure of which elements satisfy that requirement. A low-level requirement is likely to be _satisfied_ by a **CODE_FILE** and is likely to _satisfy_ a higher-level **REQUIREMENT**.
 
-  See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/REQUIREMENTS.sadl).
+**TODO** Add screen shot of ingest templates for this portion of the data model.
+
+See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/REQUIREMENTS.sadl).
 </details>
 
 <details>
@@ -102,6 +108,9 @@ The distinction between different levels of requirements is encoded directly in 
   A _Review_ is and ACTIVITY conducted by an _Author_ and possibly _Reviewers_, governed by a review _Process_. The subject of the _Review_ is the thing _Reviewed_.
 
   A _Review Log_ documents the _Review_ of the thing _Reviewed_, and describes the _Review Result_, which is one of several possible outcomes. Each _Review Log_ is created by a _Review_.
+
+**TODO** Add screen shot of ingest templates for this portion of the data model.
+  
 
   See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/REVIEW.sadl).
 
@@ -125,8 +134,6 @@ The distinction between different levels of requirements is encoded directly in 
   This part of the ontology describes the structure of the software entities for which we store evidence. This structure information is meant as a framework off which we can hang that evidence, so we can easily find relevant evidence later, during assurance case construction.
 
   Software comes in both executable and source flavors. A _Package File_ is deployable as executable and comprised of one or more _Object File_s, while a _Code File_ is something from which a _Package File_ is built. A _Code File_ may satisfy _Requirements_, and is written in one or more _Languages_ (probably one, but you never know who might embed ASM code in C, for example), each possibly with a particular _Version_. A _Code File_ is created by an _Author_ AGENT.
-	
-  See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/SOFTWARE.sadl).
 
 #### Software Entities
 
@@ -155,6 +162,12 @@ tests, or any other entity in the ontology. This activity will be *associated* w
 * **BUILD** is the activity the can include connect many other software activities into a single high-level action. Many other activities are likely to be *informed by* a build activity. This could include the whole process of code-generation, compilation, linking executables, packaging, etc.
 * **PACKAGE** is the activity that assembles any number of software executables, source files, configuration files, documentation into a distributable archive.
 
+**TODO** Add screen shot of ingest templates for this portion of the data model.
+  
+  
+  See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/SOFTWARE.sadl).
+
+
 </details>
 
 <details>
@@ -165,6 +178,9 @@ tests, or any other entity in the ontology. This activity will be *associated* w
 
 
 A _System_ is a composable ENTITY that may be part of a larger ENTITY (also a _System). Each _System_ is produced by a _System Development_ ACTIVITY. A _System_ may require other entities to be present in order to work, and may provide entities as output. Each _System_ has _Interfaces_, each of which has _sources_ and _destinations_.
+
+**TODO** Add screen shot of ingest templates for this portion of the data model.
+
 
 See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/SYSTEM.sadl).
 
@@ -178,6 +194,9 @@ See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-On
 
 
 A _Test_ is an ENTITY that _Verifies_ another ENTITY (usually a _Requirement_). _Tests_ are generated by _Test Development_ ACTIVITIES that are conducted by AGENTs. _Tests_ are _Executed_ on ENTITIES (usually _Systems_) and generate _Test Results_ that include a _Status_ (Pass, Fail, Indeterminate) that _Confirms_ an ENTITY (usually a _Requirement_).
+
+**TODO** Add screen shot of ingest templates for this portion of the data model.
+ 
 
 See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/TESTING.sadl).
 </details>
