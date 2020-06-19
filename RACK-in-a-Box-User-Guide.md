@@ -43,7 +43,11 @@ As shown in the figure above, the basic PROV model includes
 * **Derivation**, that describes how one entity's existence or characteristics are due to or derived in some measure from another entity. A specialized form of derivation is when one entity is a REVISION OF another entity.
 * **Traceability**, which is a variant of derivation that describes how an entity satisfies a need expressed by another entity. For example, a piece of software may SATISFY a requirement.
 
+In this model all objects added to the system will need to be described by a domain-specific unique identifier string called **uniqueIdentifier**. All of the objects in the model will be instances of **ENTITY**, **AGENT**, **ACTIVITY**, or one of the subclasses of these three core classes as described below. In many case we find that the generic relationships at the PROV level have been specialized by these subclasses. This enables the data to be queried a various levels of generality.
+
 The full PROV model is more expressive than we currently need for ARCOS. However, as the program progresses, we may leverage other PROV expression. We might for example use **Roles** that describe the function that an entity played in an Activity; and **Plans** that describe a process used to guide or control an Activity.
+
+
 
 #### Structural Modeling in RACK
 Another part of the RACK data model deals with _structural_ relationships among entities. Systems for which ARCOS may build assurance cases are complex structures with many interoperable components. Unlike with provenance, we know of no _de facto_ standard for describing the structures we see in the ARCOS domain. Instead, we fall back on intuitive compositional relationships such as _isPartOf_.
