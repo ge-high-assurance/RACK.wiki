@@ -91,6 +91,14 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 
   A _Requirement_ is an ENTITY described as a string, _createdBy_ a _Requirement Development_ ACTIVITY by an _author_ who may _reference_ other entities (such as safety standards). Each _Requirement_ _governs_ some other ENTITY, and _satisfies_ (perhaps in part) a higher level requirement or some other ENTITY. A _Requirement_ may _mitigate_ a _Hazard_.  
 
+ The **governs** relation connects requirements to entities which are the subject of the requirement. These will typically be **SYSTEM** entities.
+
+ The **satisfies** relation connects requirements to higher-level requirements. These will typically be **REQUIREMENT** entities.
+
+ The **mitigates** relation connects requirements to the hazards being mitigated by the requirement. These will typically be **HAZARD** entities.
+
+ The **createdBy** relation connects requirements to the **REQUIREMENT_DEVELOPMENT** activity that generated them.
+
 The distinction between different levels of requirements is encoded directly in the structure of which elements satisfy that requirement. A low-level requirement is likely to be _satisfied_ by a **CODE_FILE** and is likely to _satisfy_ a higher-level **REQUIREMENT**.
 
 **TODO** Add screen shot of ingest templates for this portion of the data model.
