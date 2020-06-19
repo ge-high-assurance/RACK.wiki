@@ -89,7 +89,7 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 ![RequirementsModel](https://github.com/ge-high-assurance/RACK/wiki/images/Requirement.png)
 
 
-  A _Requirement_ is an ENTITY described as a string, _createdBy_ a _Requirement Development_ ACTIVITY by an _author_ who may _reference_ other entities (such as safety standards). Each _Requirement_ _governs_ some other ENTITY, and _satisfies_ (perhaps in part) a higher level requirement or some other ENTITY. A _Requirement_ may _mitigate_ a _Hazard_.  
+  A **REQUIREMENT** is an ENTITY in the system corresponding to requirements of the system at all levels of abstraction. Low-level requirements will be those directly satisfied by code files while higher-level requirements will be those satisfied by lower-level requirements. A requirement has a human-readable representation stored in the **text** property.
 
  The **governs** relation connects requirements to entities which are the subject of the requirement. These will typically be **SYSTEM** entities.
 
@@ -97,9 +97,17 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 
  The **mitigates** relation connects requirements to the hazards being mitigated by the requirement. These will typically be **HAZARD** entities.
 
- The **createdBy** relation connects requirements to the **REQUIREMENT_DEVELOPMENT** activity that generated them.
+ A **DATA_DICTIONARY_TERM** captures input and output elements of requirements. A human-readable representation of the term will be stored in the **text** property. These terms are linked to the requirements that use them as inputs with **consumedBy** and those that use them as outputs with **providedBy**. These terms help requirements to be linked at a finer granularity that a simple **satisfies** relation.
 
-The distinction between different levels of requirements is encoded directly in the structure of which elements satisfy that requirement. A low-level requirement is likely to be _satisfied_ by a **CODE_FILE** and is likely to _satisfy_ a higher-level **REQUIREMENT**.
+ The **createdBy** relation connects requirements and data dictionary terms to the **REQUIREMENT_DEVELOPMENT** activity that generated them.
+
+ A **REQUIREMENT_DEVELOPMENT** activity track all of the data associated with creating one or more requirements.
+
+ The **author** relation connects a requirement development activity to the authors agents.
+
+ The **referenced** relation connects a requirement development activity to the source materials used in development. There currently isn't a detailed class for these materials so they would need to be represented as a generic **ENTITY**.
+
+ The **governedBy** relation connects a requirement development activity to the process documents guiding the development of these requirements. There currently isn't a detailed class for these materials so they would need to be represented as a generic **ENTITY**.
 
 **TODO** Add screen shot of ingest templates for this portion of the data model.
 
