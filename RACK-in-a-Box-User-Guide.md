@@ -87,6 +87,8 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 
   A _Requirement_ is an ENTITY described as a string, _createdBy_ a _Requirement Development_ ACTIVITY by an _author_ who may _reference_ other entities (such as safety standards). Each _Requirement_ _governs_ some other ENTITY, and _satisfies_ (perhaps in part) a higher level requirement or some other ENTITY. A _Requirement_ may _mitigate_ a _Hazard_.  
 
+The distinction between different levels of requirements is encoded directly in the structure of which elements satisfy that requirement. A low-level requirement is likely to be _satisfied_ by a **CODE_FILE** and is likely to _satisfy_ a higher-level **REQUIREMENT**.
+
   See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/REQUIREMENTS.sadl).
 </details>
 
