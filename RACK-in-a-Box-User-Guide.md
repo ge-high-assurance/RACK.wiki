@@ -10,7 +10,7 @@
 
 ## Introduction
 
-**RACK** is a research-grade entity-relation database that uses a data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program. RACK provides a data ingestion interface primarily for use by ARCOS TA1 performers; a query interface for use by TA3 performers; and a data model browsing interface for use by all ARCOS performers. While RACK aims to fully support the needs of the ARCOS program, we emphasize that RACK is _not_ intended to be production-ready software, and its underlying data model is at present very preliminary.
+**RACK** is a research-grade database that uses a structured semantic data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program. RACK provides a data ingestion interface primarily for use by ARCOS TA1 performers; a query interface for use by TA3 performers; and a data model browsing interface for use by all ARCOS performers. While RACK aims to fully support the needs of the ARCOS program, we emphasize that RACK is _not_ intended to be production-ready software, and its underlying data model is at present very preliminary.
 
 **RACK-in-a-Box** is a fully functional version of RACK, deployable in a [Docker](https://www.docker.com/) container. We use [containers](https://en.wikipedia.org/wiki/List_of_Linux_containers) because they allow easy deployment of packaged applications including all required libraries and dependencies, without requiring additional effort by the user to install the RACK system.
 
@@ -24,8 +24,10 @@ This User Guide describes
 
 ## The RACK Data Model
 
-### Underlying Modeling Concepts
-RACK uses the [entity-relationship (E-R) modeling](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) paradigm for all data stored in the RACK system. RACK leverages two distinct classes of models: _provenance_ models and _structural_ models.
+### Logical Layer Data Model
+The logical layer of a data model describes data in terms of the domain, in the way that users would describe their data. RACK uses a specialization of a [_semantic data model_](https://en.wikipedia.org/wiki/Semantic_data_model) called the [entity-relationship (E-R) model](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) as its conceptual model framework. In this type of data model, there are _entities_ that often have _relationships_ with other _entities_, and both the entities and relationships may have _attributes_.
+
+RACK leverages two distinct sub-classes of logical model: _provenance_ models and _structural_ models.
 
 #### Provenance Modeling in RACK
 
@@ -41,14 +43,18 @@ As shown in the figure above, the basic PROV model includes
 * **Derivation**, that describes how one entity's existence or characteristics are due to or derived in some measure from another entity. A specialized form of derivation is when one entity is a REVISION OF another entity.
 * **Traceability**, which is a variant of derivation that describes how an entity satisfies a need expressed by another entity. For example, a piece of software may SATISFY a requirement.
 
-The PROV model is more expressive than we currently need for ARCOS. However, as the program progresses, we may leverage other PROV expression. We might for example use **Roles** that describe the function that an entity played in an Activity; and **Plans** that describe a process used to guide or control an Activity.
+The full PROV model is more expressive than we currently need for ARCOS. However, as the program progresses, we may leverage other PROV expression. We might for example use **Roles** that describe the function that an entity played in an Activity; and **Plans** that describe a process used to guide or control an Activity.
 
 #### Structural Modeling in RACK
-Another part of the RACK data model deals with _structure_. Systems for which ARCOS may build assurance cases are complex structures with many interoperable components. Unlike with provenance, we know of no _de facto_ standard for describing the structures we see in the ARCOS domain. Instead, we fall back on basic entity-relationship modeling techniques to define structures and composition.
+Another part of the RACK data model deals with _structural_ relationships among entities. Systems for which ARCOS may build assurance cases are complex structures with many interoperable components. Unlike with provenance, we know of no _de facto_ standard for describing the structures we see in the ARCOS domain. Instead, we fall back on intuitive compositional relationships such as _isPartOf_.
 
-### The RACK Entity-Relationship Model
+### Physical Layer Data Model
+The physical layer of a data model describes how data is represented. The aim of RACK is to prevent users from needing insight into our physical layer model, instead providing APIs that operate at the logical layer. At present, RACK aims to use the [Resource Data Framework (RDF)](https://www.w3.org/RDF/) triple store model, and may in future extend to a _polystore_ model that mixes RDF with a graph database.
 
-In RACK, we specialize the entity and relationship classes in the above basic models to the ARCOS domain. Below, we describe these classes and the attributes available to describe each class. The current RACK ontology includes data models for
+### Details of the RACK Logical Data Model
+
+The RACK data model is subdivided into modules. Interconnectivity within each module is intended to be rich, but interconnectivity between modules also exists. In the following sections, we describe each module's current definition.
+
 <details>
 
   <summary>Analysis</summary>
