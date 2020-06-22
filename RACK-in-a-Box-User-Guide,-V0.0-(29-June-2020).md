@@ -41,9 +41,9 @@ As shown in the figure above, the basic PROV model includes
 * **Derivation**, that describes how one entity's existence or characteristics are due to or derived in some measure from another entity. A specialized form of derivation is when one entity is a REVISION OF another entity.
 * **Traceability**, which is a variant of derivation that describes how an entity satisfies a need expressed by another entity. For example, a piece of software may SATISFY a requirement.
 
-In this model all objects added to the system will need to be described by a domain-specific unique identifier string called **uniqueIdentifier**. All of the objects in the model will be instances of **ENTITY**, **AGENT**, **ACTIVITY**, or one of the subclasses of these three core classes as described below. In many case we find that the generic relationships at the PROV level have been specialized by these subclasses. This enables the data to be queried a various levels of generality.
+In this model all objects added to the system will need to be described by a domain-specific unique identifier string called **uniqueIdentifier**. All of the objects in the model will be instances of **ENTITY**, **AGENT**, **ACTIVITY**, or one of the subclasses of these three core classes as described below. In many case we find that the generic relationships at the PROV level have been specialized by these subclasses. This enables the data to be queried at various levels of generality.
 
-The full PROV model is more expressive than we currently need for ARCOS. However, as the program progresses, we may leverage other PROV expression. We might for example use **Roles** that describe the function that an entity played in an Activity; and **Plans** that describe a process used to guide or control an Activity.
+The full PROV model is more expressive than we currently need for ARCOS. However, as the program progresses, we may leverage other PROV expressions. We might for example use **Roles** that describe the function that an entity played in an Activity; and **Plans** that describe a process used to guide or control an Activity.
 
 
 
@@ -123,7 +123,7 @@ See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RAC
 ![ReviewModel](https://github.com/ge-high-assurance/RACK/wiki/images/Review.png)
 
 
-  A _Review_ is and ACTIVITY conducted by an _Author_ and possibly _Reviewers_, governed by a review _Process_. The subject of the _Review_ is the thing _Reviewed_.
+  A _Review_ is an ACTIVITY conducted by an _Author_ and possibly _Reviewers_, governed by a review _Process_. The subject of the _Review_ is the thing _Reviewed_.
 
   A _Review Log_ documents the _Review_ of the thing _Reviewed_, and describes the _Review Result_, which is one of several possible outcomes. Each _Review Log_ is created by a _Review_.
 
@@ -151,7 +151,7 @@ See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RAC
 
   This part of the ontology describes the structure of the software entities for which we store evidence. This structure information is meant as a framework off which we can hang that evidence, so we can easily find relevant evidence later, during assurance case construction.
 
-  Software comes in both executable and source flavors. A _Package File_ is deployable as executable and comprised of one or more _Object File_s, while a _Code File_ is something from which a _Package File_ is built. A _Code File_ may satisfy _Requirements_, and is written in one or more _Languages_ (probably one, but you never know who might embed ASM code in C, for example), each possibly with a particular _Version_. A _Code File_ is created by an _Author_ AGENT.
+  Software comes in both executable and source flavors. A _Package File_ is deployable as executable and comprised of one or more _Object File_, while a _Code File_ is something from which a _Package File_ is built. A _Code File_ may satisfy _Requirements_, and is written in one or more _Languages_ (probably one, but you never know who might embed ASM code in C, for example), each possibly with a particular _Version_. A _Code File_ is created by an _Author_ AGENT.
 
 #### Software Entities
 
