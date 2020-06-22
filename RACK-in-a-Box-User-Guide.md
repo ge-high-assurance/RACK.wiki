@@ -236,6 +236,8 @@ See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-On
 
 ## Using RACK-in-a-Box APIs
 
+### Bringing up RiB and Getting Ready for Use
+
 ### Using the Data Ingest Application Programming Interface
 
 ### Using the Query Application Programming Interface
