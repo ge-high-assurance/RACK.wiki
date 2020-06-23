@@ -320,7 +320,7 @@ Furthermore, the first hazard has been analyzed further to identify two conditio
 
 <summary>Turnstile System Requirements</summary>
 
-The Turnstile Example provides various example requirements. System Level, High-level Software and Low-Level Software requirements are all represented in this example. In addition, Data Dictionary Terms are included that provide relationships between requirements at a given level. Tracing in included to higher level requirement.
+The Turnstile Example provides various example requirements. System Level, High-level Software and Low-Level Software requirements are all represented in the example. In addition, Data Dictionary Terms are included to provide relationships between requirements at a given level. Examples of tracing to higher level requirement are included.
 
 </details>
 
@@ -329,6 +329,14 @@ The Turnstile Example provides various example requirements. System Level, High-
 <summary>Turnstile System Testing</summary>
 
 The Turnstile Example provides examples of testing evidence. This evidence is provided without any source materials; only evidence data is provided. This data includes tests and traces to tested requirements, test results, and test execution.
+
+</details>
+
+<details>
+
+<summary>Turnstile System Software</summary>
+
+The Turnstile Example provides examples of software evidence. Example of this evidence include source files with tracing to requirements, Execuables with tracing to Build details, including object and packaging files.
 
 </details>
 
