@@ -306,7 +306,7 @@ This internal block definition diagram show the basic flow of information in the
 
 <summary>Turnstile System Hazards</summary>
 
-![TurnstileHazards](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileHazards.png)
+![TurnstileSystemHazards](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileSystemHazards.png)
 
 There are two hazards that have been identified in this example:
 * The System could crash resulting in a situation where an unknown number of persons are in the venue
