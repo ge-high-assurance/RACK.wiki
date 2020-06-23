@@ -31,7 +31,7 @@ RACK leverages two distinct sub-classes of logical model: _provenance_ models an
 
 One part of the RACK data model deals with provenance: how and from where things documented in the RACK database came to be. This part of the RACK data model follows the [W3C-PROV](https://www.w3.org/TR/prov-overview/) provenance model:
 
-![PROVmodel](https://github.com/ge-high-assurance/RACK/wiki/images/PROVbasics.png)
+![PROVmodel](images/PROVbasics.png)
 
 As shown in the figure above, the basic PROV model includes
 
@@ -237,6 +237,7 @@ See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-On
 ## Using RACK-in-a-Box APIs
 
 ### Bringing up RiB and Getting Ready for Use
+paul test
 
 ### Using the Data Ingest Application Programming Interface
 
