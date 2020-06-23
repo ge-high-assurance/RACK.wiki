@@ -52,7 +52,7 @@ You have successfully set up a new connection that will not interfere with the p
 
 This version of RACK-in-a-Box uses a series of ingestion templates that are run in order.  Each ingests a small subset of data, and presumes that previous data has been loaded.   For example, when loading test cases, it is presumed that requirements are already loaded.  If the requirement referenced by the test case is not found, an error will be thrown.  There are many different strategies for ingestion, and future versions may be built with different types of dependencies and constraints.
 
-Get ready to load data by locating this folder in git using a tool (e.g. Windows Explorer) that will allow you to drag and drop files into your SPARQLgraph web browser launched in RACK-in-a-Box: [RACK-Ontology\models\TurnstileSystem\Data](..\RACK-Ontology\models\TurnstileSystem\Data)
+Get ready to load data by locating this folder in git using a tool (e.g. Windows Explorer) that will allow you to drag and drop files into your SPARQLgraph web browser launched in RACK-in-a-Box: [RACK-Ontology/models/TurnstileSystem/Data](https://github.com/ge-high-assurance/RACK/tree/master/RACK-Ontology/models/TurnstileSystem/Data)
 
 
 
