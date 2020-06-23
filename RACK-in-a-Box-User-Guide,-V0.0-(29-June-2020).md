@@ -306,6 +306,19 @@ Furthermore, the first hazard has been analyzed further to identify two conditio
 
 </details>
 
+### Turnstile Data Examples for Exploration
+
+The Turnstile Example has the following examples (Ontology Class):
+* System Architecture (SYSTEM)
+* System Interfaces (INTERFACE)
+* System Requirements (REQUIREMENT)
+* High-Level Software Requirements (REQUIREMENT and DATA_DICTIONARY_TERM)
+* Low-Level Software Requirements (REQUIREMENT and DATA_DICTIONARY_TERM)
+* Software Architecture (SYSTEM)
+* Software Implementation (SOFTWARE) 
+* System Hazards (HAZARD)
+* Software Testing (TEST, TEST_RESULT, TEST_EXECUTION) 
+
 ## Turnstile Pre-defined Query Examples
 
 
