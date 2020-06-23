@@ -235,10 +235,24 @@ See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-On
 
 ### Testing Instructions
 
-## Using RACK-in-a-Box APIs
-
 ### Bringing up RiB and Getting Ready for Use
-paul test
+**TODO** include:
+- [ ] launching SPARQLgraph and the optional battery demo
+- [ ] finding the port number for REST API calls
+
+## Using SPARQLgraph for Testing and Exploring
+
+Your first option for exploring RACK-in-a-Box and testing inputs and outputs may be the SPARQLgraph application described in the [installation instructions](#Installing-RACK-in-a-box-on-your-system).
+
+SPARQLgraph is part of the [SemTK opensource project](https://github.com/ge-semtk/semtk) and has its own [Hello world wiki page](https://github.com/ge-semtk/semtk/wiki/Hello-World-SPARQLgraph).  It is a thin web client which can be used to perform many of the REST API operations available in RACK-in-a-Box.   Most will find it useful to start with this application to test queries and input files, then move to use the REST API to integrate applications later.  Therefore, this documentation will start with walk-throughs using SPARQLgraph, and address the use of the REST API later.
+
+After reviewing the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki), choose one of these pages to try out RACK-in-a-box.
+
+- [ TA1 SPARQLgraph demo ] (ta1-sparqlgraph-demo)
+
+- [ TA3 SPARQLgraph demo ] (ta1-sparqlgraph-demo)
+
+## Using RACK-in-a-Box APIs
 
 ### Using the Data Ingest Application Programming Interface
 
