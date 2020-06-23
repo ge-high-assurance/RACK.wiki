@@ -254,6 +254,16 @@ After reviewing the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki)
 
 ## Using RACK-in-a-Box APIs
 
+REST calls in RACK-in-a-box are performed with SemTK, whose REST API is documented on its wiki [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook).
+
+To try REST calls, you must first follow the instructions for the installation method of your choice, and get the appropriate IP address.  This is the IP address you can substitute for "host" or "localhost" or the IP address that might appear in any of the documentation.
+
+The REST cookbook contains links to python and javascript examples.   You may also be familiar with using [PostMan](https://www.postman.com) or [curl](https://en.wikipedia.org/wiki/CURL).   The REST services in RACK-in-a-Box support [swagger](https://swagger.io/).   For example, a good place to start is (http://localhost:12058/swagger-ui.html)[http://localhost:12058/swagger-ui.html]
+
+`
+Remember to substitute the correct IP address for localhost
+`
+
 ### Using the Data Ingest Application Programming Interface
 
 ### Using the Query Application Programming Interface
@@ -296,15 +306,28 @@ This internal block definition diagram show the basic flow of information in the
 
 <summary>Turnstile System Hazards</summary>
 
-![TurnstileHazards](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileHazards.png)
+![TurnstileSystemHazards](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileSystemHazards.png)
 
-There are two hazards that have been identified for in simple example:
+There are two hazards that have been identified in this example:
 * The System could crash resulting in a situation where an unknown number of persons are in the venue
-* The System could allow the venue to exceed capacity resulting in a situation where leading to an unsafe condition in the event of an emergency.
+* The System could allow the venue to exceed capacity resulting in a situation
 
 Furthermore, the first hazard has been analyzed further to identify two conditions that could lead to this hazard, a integer overflow condition and an integer overflow condition.
 
 </details>
+
+### Turnstile Data Examples for Exploration
+
+The Turnstile Example has the following examples (Ontology Class):
+* System Architecture (SYSTEM)
+* System Interfaces (INTERFACE)
+* System Requirements (REQUIREMENT)
+* High-Level Software Requirements (REQUIREMENT and DATA_DICTIONARY_TERM)
+* Low-Level Software Requirements (REQUIREMENT and DATA_DICTIONARY_TERM)
+* Software Architecture (SYSTEM)
+* Software Implementation (SOFTWARE) 
+* System Hazards (HAZARD)
+* Software Testing (TEST, TEST_RESULT, TEST_EXECUTION) 
 
 ## Turnstile Pre-defined Query Examples
 
