@@ -248,9 +248,9 @@ SPARQLgraph is part of the [SemTK opensource project](https://github.com/ge-semt
 
 After reviewing the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki), choose one of these pages to try out RACK-in-a-box.
 
-- [ TA1 SPARQLgraph demo ] (ta1-sparqlgraph-demo)
+- [ TA1 SPARQLgraph demo ](ta1-sparqlgraph-demo)
 
-- [ TA3 SPARQLgraph demo ] (ta1-sparqlgraph-demo)
+- [ TA3 SPARQLgraph demo ](ta1-sparqlgraph-demo)
 
 ## Using RACK-in-a-Box APIs
 
