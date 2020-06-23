@@ -148,13 +148,17 @@ See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RAC
 
   <summary>Structure of Software</summary>
 
-![SoftwareModel](https://github.com/ge-high-assurance/RACK/wiki/images/Software.png)
-
-
   This part of the ontology describes the structure of the software entities for which we store evidence. This structure information is meant as a framework off which we can hang that evidence, so we can easily find relevant evidence later, during assurance case construction.
 
   Software comes in both executable and source flavors. A _Package File_ is deployable as executable and comprised of one or more _Object File_, while a _Code File_ is something from which a _Package File_ is built. A _Code File_ may satisfy _Requirements_, and is written in one or more _Languages_ (probably one, but you never know who might embed ASM code in C, for example), each possibly with a particular _Version_. A _Code File_ is created by an _Author_ AGENT.
 
+Software ontology object properties:
+
+![SoftwareRelations](https://github.com/ge-high-assurance/RACK/wiki/images/SoftwareRelations.png)
+
+Software ontology subclassing:
+
+![SoftwareSubclasses](https://github.com/ge-high-assurance/RACK/wiki/images/SoftwareSubclasses.png)
 #### Software Entities
 
 * **CODE_FILE** represents a single file-system object containing uncompiled source code. These entities can exist to *satisfy* various **REQUIREMENT**s. They can be implemented in one or more programming *language*s. Their authorship can be *attributed* to one or more **AGENT**s. These files are typically used by **COMPILE** and **CODE_GEN** activities.
