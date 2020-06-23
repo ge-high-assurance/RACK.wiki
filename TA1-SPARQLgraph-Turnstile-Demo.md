@@ -32,7 +32,7 @@ The first step to reloading data is to set up a separate data graph.  This will 
 
 Choose **Connection->Load** from the menu, and you will see a dialog that looks like this:
 
-![SPARQLgraph main](images/SPARQLgraph-conn-load1.png)
+[[images/SPARQLgraph-conn-load1.png]]
 
 `
 If you do not see any connection in the left panel, please hit "cancel" and follow the instructions above for "If you do not see the model.."  Then try again.
