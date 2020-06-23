@@ -16,8 +16,7 @@ A quick summary of constructs and terms you'll want to understand about SPARQLgr
 
 When you start SPARQLgraph, your screen should look like this:
 
-![SPARQLgraph main](images/SPARQLgraph-main.png)
-
+[[images/SPARQLgraph-main.PNG]]
 
 If you do not see the model in the left pane, or simply want to try a query before you get started, follow these steps:
 * choose **Nodegroup->Load from store...** from the menu
@@ -32,7 +31,7 @@ The first step to reloading data is to set up a separate data graph.  This will 
 
 Choose **Connection->Load** from the menu, and you will see a dialog that looks like this:
 
-[[images/SPARQLgraph-conn-load1.png]]
+[[images/SPARQLgraph-conn-load1.PNG]]
 
 `
 If you do not see any connection in the left panel, please hit "cancel" and follow the instructions above for "If you do not see the model.."  Then try again.
