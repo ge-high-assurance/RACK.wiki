@@ -63,7 +63,7 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 
 ![AnalysisModel](https://github.com/ge-high-assurance/RACK/wiki/images/Analysis.png)
 
-  _Analysis_ is an ACTIVITY, performed by an Agent, that analyzes an entity and produces a result that is an _analysis reports_ that include _analysis results_.
+  _Analysis_ is a sub-class of ACTIVITY. Each instance of Analysis is performed by an instance of the AGENT class; takes as input an instance of the ENTITY class; and produces as output an instance of _analysis report_, which is a sub-class of ENTITY, and includes _analysis results_.
 
   **TODO** Add screen shot of ingest templates for this portion of the data model.
   
