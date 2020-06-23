@@ -1,1 +1,33 @@
-text
+This demo will show you how to
+
+* set up a connection using the RACK model graph and your own data graph
+* load the Turnstile example data into your own graph
+* run a query
+
+Before diving into this demo, you may want to spend some time with the [Hello World SPARQLgraph](https://github.com/ge-semtk/semtk/wiki/Hello-World-SPARQLgraph) demo to get a general sense of how SPARQLgraph interacts with a triplestore.
+
+A quick summary of constructs and terms you'll want to understand about SPARQLgraph:
+* it works on top of a semantic triplestore, in this installation we use [Apache Fuskeki Server](https://jena.apache.org/documentation/fuseki2/fuseki-main.html), but this is very likely to be replaced in later versions of RACK-in-a-Box.
+* it manages "connections" to the triplestore, which include at least one graph that holds the ontology model and one that holds data
+* it manages queries (SELECT, INSERT, and others) through a construct called "nodegroups", which are displayed graphically on the main screen
+* nodegroups can be stored in the nodegroup store, or as json files
+
+## Viewing the Turnstile Demo
+
+When you start SPARQLgraph, your screen should look like this:
+![SPARQLgraph main](images/SPARQLgraph-main.png)
+
+
+If you do not see the model in the left pane, or simply want to try a query before you get started, follow these steps:
+* choose **Nodegroup->Load from store...** from the menu
+* click on any entry that starts with "TA3"
+* hit the "OK" button
+* you may be asked to save the connection locally.  Hit "Save" to store this connection to the RACK data in your browser for use by the load dialog discussed below.
+* back on the main SPARQLgraph screen, hit "Run" and scroll down to see results
+
+## Setting up a Temporary Graph Connection
+
+The first step to reloading data is to set up a separate data graph.  This will be a namespace where you can load a separate copy of the data.  Later, you can use this technique to load different data to your own graph.
+
+Choose **Connection->Load** from the menu, and you will see a dialog that looks like this:
+![SPARQLgraph main](images/SPARQLgraph-conn-load1.png)
