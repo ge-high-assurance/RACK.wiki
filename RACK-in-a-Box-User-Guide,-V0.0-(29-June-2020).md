@@ -57,13 +57,16 @@ The physical layer of a data model describes how data is represented. The aim of
 
 The RACK data model is subdivided into modules. Interconnectivity within each module is intended to be rich, but interconnectivity between modules also exists. In the following sections, we describe each module's current definition.
 
+In the diagrams below, elements shown in tan are base PROV classes, while elements in blue are our specializations for ARCOS. In our diagrams, and in some of our narrative descriptions of them, we use informal wording to describe our data model. While intended to be more intuitive than a formal meta-model description, it is also somewhat less precise. For example, we may say that a _Requirement_ is an _ENTITY_, when in a formal description, we would instead say that each instance of the Requirement class is an instance of the ENTITY super-class.
+
+
 <details>
 
   <summary>Analysis</summary>
 
 ![AnalysisModel](https://github.com/ge-high-assurance/RACK/wiki/images/Analysis.png)
 
-  _Analysis_ is a sub-class of ACTIVITY. Each instance of Analysis is thus an instance of ACTIVITY, and is performed by an instance of the AGENT class. Each Analysis instance produces an instance of _Analysis Report_. Analysis report is a a sub-class of ENTITY. Each _Analysis Report_ instance analyzes an instance of ENTITY, and has as a result an instance of _analysis result_.
+  _Analysis_ is a sub-class of ACTIVITY. Each instance of Analysis is performed by an instance of the AGENT class. Each Analysis instance produces an instance of _Analysis Report_. Analysis report is a sub-class of ENTITY. Each _Analysis Report_ instance analyzes an instance of ENTITY, and has as a result an instance of _analysis result_.
 
   **TODO** Add screen shot of ingest templates for this portion of the data model.
   
@@ -76,7 +79,7 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 
 ![HazardModel](https://github.com/ge-high-assurance/RACK/wiki/images/Hazard.png)
 
-  A _Hazard_ is an ENTITY present in one or more _Source_ entities. Each _Hazard_ is the result of a _Hazard_identification_ ACTIVITY authored by an AGENT.
+  _Hazard_ is a sub-class of ENTITY. A Hazard instance has as its source an instance of ENTITY. _Hazard Identification_ is a sub-class of ACTIVITY. Each instance of Hazard Identification is authored by an instance of AGENT. Not shown yet in this model is the relationship class that connects the Hazard class to the Hazard Identification class.
 
   **TODO** Add screen shot of ingest templates for this portion of the data model.
 
@@ -90,8 +93,7 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 
 ![RequirementsModel](https://github.com/ge-high-assurance/RACK/wiki/images/Requirement.png)
 
-
-  A **REQUIREMENT** is an ENTITY in the system corresponding to requirements of the system at all levels of abstraction. Low-level requirements will be those directly satisfied by code files while higher-level requirements will be those satisfied by lower-level requirements. A requirement has a human-readable representation stored in the **text** property.
+  *Requirement* is a sub-class of ENTITY, and may represent a requirement at any level of abstraction. For example, a low-level requirements may be satisfied by a code files, while a higher-level requirement may be  satisfied by lower-level requirements. A requirement instance has a human-readable representation of the requirement it models, stored in the *text* attribute.
 
  The **governs** relation connects requirements to entities which are the subject of the requirement. These will typically be **SYSTEM** entities.
 
@@ -103,7 +105,7 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 
  The **createdBy** relation connects requirements and data dictionary terms to the **REQUIREMENT_DEVELOPMENT** activity that generated them.
 
- A **REQUIREMENT_DEVELOPMENT** activity track all of the data associated with creating one or more requirements.
+ A **REQUIREMENT_DEVELOPMENT** activity tracks all of the data associated with creating one or more requirements.
 
  The **author** relation connects a requirement development activity to the authors agents.
 
