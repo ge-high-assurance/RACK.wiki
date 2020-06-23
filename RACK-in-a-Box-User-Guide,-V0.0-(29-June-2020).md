@@ -298,9 +298,9 @@ This internal block definition diagram show the basic flow of information in the
 
 ![TurnstileHazards](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileHazards.png)
 
-There are two hazards that have been identified for in simple example:
+There are two hazards that have been identified in this example:
 * The System could crash resulting in a situation where an unknown number of persons are in the venue
-* The System could allow the venue to exceed capacity resulting in a situation where leading to an unsafe condition in the event of an emergency.
+* The System could allow the venue to exceed capacity resulting in a situation
 
 Furthermore, the first hazard has been analyzed further to identify two conditions that could lead to this hazard, a integer overflow condition and an integer overflow condition.
 
