@@ -247,9 +247,9 @@ See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-On
 ## Examples
 
 ### The Turnstile Example
-The Turnstile Example is a simple example that provides a small set of "realistic" evidence that can be captured in RACK. The Turnstile Example describes a small system that you may see at a security gate or other venue: it counts the number people that going in and the number of people that leaving, keeping track of a census for the venue and preventing too many people from being admitted at once.
+The Turnstile Example is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate: it counts the number people that going in and the number of people that leaving, keeping track of a census for the venue and prevents too many people from being admitted at into the venue.
 
-This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite.
+This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. 
 
 ### Turnstile Data Examples for Exploration
 The Turnstile Example has the following examples (Ontology Class):
@@ -259,7 +259,7 @@ The Turnstile Example has the following examples (Ontology Class):
 * High-Level Software Requirements (REQUIREMENT and DATA_DICTIONARY_TERM)
 * Low-Level Software Requirements (REQUIREMENT and DATA_DICTIONARY_TERM)
 * Software Architecture (SYSTEM)
-* TBD: Software Implementation (SOFTWARE) 
+* Software Implementation (SOFTWARE) 
 * System Hazards (HAZARD)
 * Software Testing (TEST, TEST_RESULT, TEST_EXECUTION) 
 
