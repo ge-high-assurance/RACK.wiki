@@ -34,7 +34,7 @@ Choose **Connection->Load** from the menu, and you will see a dialog that looks 
 [[images/SPARQLgraph-conn-load1.PNG]]
 
 `
-If you do not see any connection in the left panel, please hit "cancel" and follow the instructions above for "If you do not see the model.."  Then try again.
+NOTE: If you do not see any connection in the left panel, please hit "cancel" and follow the instructions above for "If you do not see the model.."  Then try again.
 `
 
 This dialog shows your named connections in the left panel, with fields at the right for configuring and building new connections.  The most important features of a connection are the graph names and SPARQL endpoint(s) that specify where your ontology model and data are loaded.
@@ -53,6 +53,37 @@ You have successfully set up a new connection that will not interfere with the p
 This version of RACK-in-a-Box uses a series of ingestion templates that are run in order.  Each ingests a small subset of data, and presumes that previous data has been loaded.   For example, when loading test cases, it is presumed that requirements are already loaded.  If the requirement referenced by the test case is not found, an error will be thrown.  There are many different strategies for ingestion, and future versions may be built with different types of dependencies and constraints.
 
 Get ready to load data by locating this folder in git using a tool (e.g. Windows Explorer) that will allow you to drag and drop files into your SPARQLgraph web browser launched in RACK-in-a-Box: [RACK-Ontology/models/TurnstileSystem/Data](https://github.com/ge-high-assurance/RACK/tree/master/RACK-Ontology/models/TurnstileSystem/Data)
+
+`
+NOTE: the link above is a sample.  You'll need to clone to your file system (check the branch!) and open that folder on your machine.
+`
+
+Next, return to SPARQLgraph and:
+* make sure your test connection "RACK test data" is shown at the top of the Query screen
+* choose **Nodegroup->Load from store...** from the menu
+* pick the first TA1 nodegroup
+
+Your dialog will look like this:
+
+[[images/SPARQLgraph-ngstore1.PNG]]
+
+Hit "OK" and you will see another dialog.  
+
+[[images/SPARQLgraph-newconn-dialog.PNG]]
+
+Choose **Keep Current**
+
+`
+NOTE: Nodegroups in the store also contain default connection information.   Since you want to operate on your new connection, you will always want to "Keep the current connection" and not load the connection stored with the nodegroup.
+
+Until you get used to htis, it is good to check that "RACK test data" is still shown at the top of the Query screen.
+
+If it is not, then repeat the Connection->Load procedure above to reload your test connection, and repeat this pull from the nodegroup store.
+`
+
+
+
+
 
 
 
