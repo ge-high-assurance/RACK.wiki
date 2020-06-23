@@ -15,6 +15,7 @@ A quick summary of constructs and terms you'll want to understand about SPARQLgr
 ## Viewing the Turnstile Demo
 
 When you start SPARQLgraph, your screen should look like this:
+
 ![SPARQLgraph main](images/SPARQLgraph-main.png)
 
 
@@ -30,4 +31,21 @@ If you do not see the model in the left pane, or simply want to try a query befo
 The first step to reloading data is to set up a separate data graph.  This will be a namespace where you can load a separate copy of the data.  Later, you can use this technique to load different data to your own graph.
 
 Choose **Connection->Load** from the menu, and you will see a dialog that looks like this:
+
 ![SPARQLgraph main](images/SPARQLgraph-conn-load1.png)
+
+`
+If you do not see any connection in the left panel, please hit "cancel" and follow the instructions above for "If you do not see the model.."  Then try again.
+`
+
+This dialog shows your named connections in the left panel, with fields at the right for configuring and building new connections.  The most important features of a connection are the graph names and SPARQL endpoint(s) that specify where your ontology model and data are loaded.
+
+These steps will create a new connection that shares the RACK ontology model, but has a clean data graph:
+* on the left pane, hit "copy"
+* enter a name like "RACK test data"
+* click the "1" next to "data" about halfway down the right pane.  This will show the connection to your data.
+* change the "Graph:" entry for this data connection to "http://my/data"
+* hit "Submit"
+
+You have successfully set up a new connection.
+
