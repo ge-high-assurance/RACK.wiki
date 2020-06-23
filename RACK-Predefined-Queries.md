@@ -13,7 +13,7 @@
 * Hazards traced to Tests (recursive)
 
 ### SemTK Test Result Queries
-* TBD
+* Requirements with failed test results
 
 ### Other Queries
 
