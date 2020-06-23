@@ -336,7 +336,7 @@ The Turnstile Example provides examples of testing evidence. This evidence is pr
 
 <summary>Turnstile System Software</summary>
 
-The Turnstile Example provides examples of software evidence. Example of this evidence include source files with tracing to requirements, Execuables with tracing to Build details, including object and packaging files.
+The Turnstile Example provides examples of software evidence. Example of this evidence include source files with tracing to requirements, an Executable with tracing to Build details, including object and packaging information.
 
 </details>
 
