@@ -263,23 +263,48 @@ After reviewing the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki)
 ## Examples
 
 ### The Turnstile Example
-The Turnstile Example is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate: it counts the number people that going in and the number of people that leaving, keeping track of a census for the venue and prevents too many people from being admitted at into the venue.
+The Turnstile Example is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate: it counts the number people that going in and the number of people that leaving, keeping track of a census for the venue and prevents too many people from being admitted at into the venue. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. 
+
+<details>
+
+<summary>Turnstile System Components</summary>
 
 ![TurnstileBDD](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileBDD.png)
 
-This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. 
+This block definition diagram show the basic components of the Turnstile System:
+* Ingate is the physical gate that is used to meter the flow of people into the venue
+* Outgate is the physical gate that counts the flow of people leaving the venue
+* CounterApplication is the software that manages the running census
+* Display is a simple display to show the count of people in the venue
 
-### Turnstile Data Examples for Exploration
-The Turnstile Example has the following examples (Ontology Class):
-* System Architecture (SYSTEM)
-* System Interfaces (INTERFACE)
-* System Requirements (REQUIREMENT)
-* High-Level Software Requirements (REQUIREMENT and DATA_DICTIONARY_TERM)
-* Low-Level Software Requirements (REQUIREMENT and DATA_DICTIONARY_TERM)
-* Software Architecture (SYSTEM)
-* Software Implementation (SOFTWARE) 
-* System Hazards (HAZARD)
-* Software Testing (TEST, TEST_RESULT, TEST_EXECUTION) 
+</details>
+
+<details>
+
+<summary>Turnstile System Interfaces</summary>
+
+![TurnstileIBD](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileIBD.png)
+
+This internal block definition diagram show the basic flow of information in the Turnstile System:
+* Ingate provides a signal that has the count of the people entering the venue
+* Outgate provides a signal that has the count of the people exiting the venue
+* CounterApplication provides a signal that has the count of the people in the venue
+
+</details>
+
+<details>
+
+<summary>Turnstile System Hazards</summary>
+
+![TurnstileHazards](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileHazards.png)
+
+There are two hazards that have been identified for in simple example:
+* The System could crash resulting in a situation where an unknown number of persons are in the venue
+* The System could allow the venue to exceed capacity resulting in a situation where leading to an unsafe condition in the event of an emergency.
+
+Furthermore, the first hazard has been analyzed further to identify two conditions that could lead to this hazard, a integer overflow condition and an integer overflow condition.
+
+</details>
 
 ## Turnstile Pre-defined Query Examples
 
