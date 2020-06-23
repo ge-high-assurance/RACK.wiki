@@ -273,7 +273,7 @@ Remember to substitute the correct IP address for localhost
 ## Examples
 
 ### The Turnstile Example
-The Turnstile Example is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate: it counts the number people that going in and the number of people that leaving, keeping track of a census for the venue and prevents too many people from being admitted at into the venue. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. 
+The Turnstile Example is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data for this example comes pre-loaded into the RACK Server, this allows users to start exploring data and queries immediately without having to provide data. Additionally, CSV files for the Turnstile Example as well as ingestion templates are included as part of the RACK-in-a-box to allows users to start exploring data import into RACK.
 
 <details>
 
@@ -313,6 +313,22 @@ There are two hazards that have been identified in this example:
 * The System could allow the venue to exceed capacity resulting in a situation
 
 Furthermore, the first hazard has been analyzed further to identify two conditions that could lead to this hazard, a integer overflow condition and an integer overflow condition.
+
+</details>
+
+<details>
+
+<summary>Turnstile System Requirements</summary>
+
+The Turnstile Example provides various example requirements. System Level, High-level Software and Low-Level Software requirements are all represented in this example. In addition, Data Dictionary Terms are included that provide relationships between requirements at a given level. Tracing in included to higher level requirement.
+
+</details>
+
+<details>
+
+<summary>Turnstile System Testing</summary>
+
+The Turnstile Example provides examples of testing evidence. This evidence is provided without any source materials; only evidence data is provided. This data includes tests and traces to tested requirements, test results, and test execution.
 
 </details>
 
