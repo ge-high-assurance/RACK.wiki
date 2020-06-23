@@ -1,3 +1,20 @@
+###  SemTK Structural Queries 
+
+* System structure (recursive)
+* Interface structure (not recursive)
+* Requirement decomposition (recursive)
+* Hazard structure (and link to System) (recursive)
+
+### SemTK Test Case Queries
+
+* Requirements with Tests (not recursive)
+* Requirements without Tests (not recursive)
+* Requirements traced to Tests (recursive)
+* Hazards traced to Tests (recursive)
+
+### SemTK Test Result Queries
+* TBD
+
 ###  HazardMitigations 
 For each (or selected Hazard) find all Mitigating Requirements
 
