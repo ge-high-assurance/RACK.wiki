@@ -15,6 +15,8 @@
 ### SemTK Test Result Queries
 * TBD
 
+### Other Queries
+
 ###  HazardMitigations 
 For each (or selected Hazard) find all Mitigating Requirements
 
