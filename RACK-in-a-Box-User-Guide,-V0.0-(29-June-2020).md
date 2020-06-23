@@ -258,7 +258,7 @@ REST calls in RACK-in-a-box are performed with SemTK, whose REST API is document
 
 To try REST calls, you must first follow the instructions for the installation method of your choice, and get the appropriate IP address.  This is the IP address you can substitute for "host" or "localhost" or the IP address that might appear in any of the documentation.
 
-The REST cookbook contains links to python and javascript examples.   You may also be familiar with using [PostMan](https://www.postman.com) or [curl](https://en.wikipedia.org/wiki/CURL).   The REST services in RACK-in-a-Box support [swagger](https://swagger.io/).   For example, a good place to start is (http://localhost:12058/swagger-ui.html)[http://localhost:12058/swagger-ui.html]
+The REST cookbook contains links to python and javascript examples.   You may also be familiar with using [PostMan](https://www.postman.com) or [curl](https://en.wikipedia.org/wiki/CURL).   The REST services in RACK-in-a-Box support [swagger](https://swagger.io/).   For example, a good place to start is [http://localhost:12058/swagger-ui.html](http://localhost:12058/swagger-ui.html)
 
 `
 Remember to substitute the correct IP address for localhost
