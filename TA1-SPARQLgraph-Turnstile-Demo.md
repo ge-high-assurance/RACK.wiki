@@ -33,9 +33,9 @@ Choose **Connection->Load** from the menu, and you will see a dialog that looks 
 
 [[images/SPARQLgraph-conn-load1.PNG]]
 
-`
+```
 NOTE: If you do not see any connection in the left panel, please hit "cancel" and follow the instructions above for "If you do not see the model.."  Then try again.
-`
+```
 
 This dialog shows your named connections in the left panel, with fields at the right for configuring and building new connections.  The most important features of a connection are the graph names and SPARQL endpoint(s) that specify where your ontology model and data are loaded.
 
@@ -54,11 +54,13 @@ This version of RACK-in-a-Box uses a series of ingestion templates that are run 
 
 Get ready to load data by locating this folder in git using a tool (e.g. Windows Explorer) that will allow you to drag and drop files into your SPARQLgraph web browser launched in RACK-in-a-Box: [RACK-Ontology/models/TurnstileSystem/Data](https://github.com/ge-high-assurance/RACK/tree/master/RACK-Ontology/models/TurnstileSystem/Data)
 
-`
+```
 NOTE: the link above is a sample.  You'll need to clone to your file system (check the branch!) and open that folder on your machine.
-`
+```
 
-Next, return to SPARQLgraph and:
+### Load a CSV using a nodegroup
+
+In SPARQLgraph:
 * make sure your test connection "RACK test data" is shown at the top of the Query screen
 * choose **Nodegroup->Load from store...** from the menu
 * pick the first TA1 nodegroup
@@ -73,14 +75,49 @@ Hit "OK" and you will see another dialog.
 
 Choose **Keep Current**
 
-`
-NOTE: Nodegroups in the store also contain default connection information.   Since you want to operate on your new connection, you will always want to "Keep the current connection" and not load the connection stored with the nodegroup.
+```
+NOTE: Nodegroups in the store also contain default connection information.   Since you want to operate on your new connection, you will always want to "Keep the current connection" and not load the connection stored with the nodegroup.  
 
-Until you get used to htis, it is good to check that "RACK test data" is still shown at the top of the Query screen.
+Until you get used to this, it is good to verify that "RACK test data" is still shown at the top of the Query screen. If it is not, then repeat the Connection->Load procedure above to reload your test connection, and repeat this pull from the nodegroup store.
+```
 
-If it is not, then repeat the Connection->Load procedure above to reload your test connection, and repeat this pull from the nodegroup store.
-`
+Now switch to the Import tab in SPARQLgraph, and you'll see a screen like this:
 
+[[SPARQLgraph-importtab1.PNG]]
+
+Using your local operating system tools and the Data folder located using the instructions above, drag SYSTEM.csv to the dropzone marked "Drop CSV file" and hit "Import".
+
+### Repeat for different data types
+
+In a final implementation of RACK, different processes and organizations will ingest a small subset of the total data.  Many will use the standard ingestion template and some will have custom templates to match their file formats.  In this example, we simulate many types of data from different sources, and each is ingested separately.
+
+To load the entire Turnstile example, locate each csv in the data directory and each TA1 nodegroup in the store:
+* nodegroup: "TA1 ingest1 system" and csv: SYSTEM.csv
+* nodegroup: "TA1 ingest2 interface" and csv: INTERFACE.csv
+* repeat in numeric order
+
+For each pair, repeat the steps above:
+* make sure "RACK test data" connection is being used
+* load the nodegroup from the store, hitting "Keep current" connection
+* go the import tab
+* drag the CSV
+* hit import
+
+When you have completed the load, you may wish to try the [ TA3 SPARQLgraph turnstile demo ](ta3-sparqlgraph-turnstile-demo) to query data.
+
+### Scripting loads
+
+The steps described above are meant as a demo.  In actual implementations of RACK loads can be scripted with python, javascript, or java as described in the [SemTK REST cookbook](https://github.com/ge-semtk/semtk/wiki/REST-cookbook) or by using standalone jars and a scripting language such as bash or bat using the jars described in [SemTK standalone executables](https://github.com/ge-semtk/semtk/wiki/Standalone-Executables).
+
+Large CSV files may overload a web browser, necessitating the use of the scripts and jars.
+
+### Errors
+
+If you attempt to load bad data, you will receive an error table and no ingestion will occur.  The table will show each row that failed ingestion and give at least one specific error message for a cell that failed.
+
+The most common types of errors are:
+* type parsing errors - a value can not be parsed to the indicated type, such as integer or date
+* URILookup errors - attempting to link to a value that does not exist (e.g. while ingesting a test, referencing a requirement that has not been loaded)
 
 
 

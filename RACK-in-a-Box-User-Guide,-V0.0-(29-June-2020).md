@@ -250,7 +250,7 @@ After reviewing the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki)
 
 - [ TA1 SPARQLgraph turnstile demo ](ta1-sparqlgraph-turnstile-demo)
 
-- [ TA3 SPARQLgraph turnstile demo ](ta1-sparqlgraph-turnstile-demo)
+- [ TA3 SPARQLgraph turnstile demo ](ta3-sparqlgraph-turnstile-demo)
 
 ## Using RACK-in-a-Box APIs
 
