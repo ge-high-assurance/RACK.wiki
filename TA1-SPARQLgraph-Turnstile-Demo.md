@@ -16,7 +16,7 @@ A quick summary of constructs and terms you'll want to understand about SPARQLgr
 
 When you start SPARQLgraph, your screen should look like this:
 
-[[images/SPARQLgraph-main.PNG]]
+![images/SPARQLgraph-main.png](images/SPARQLgraph-main.png)
 
 If you do not see the model in the left pane, or simply want to try a query before you get started, follow these steps:
 * choose **Nodegroup->Load from store...** from the menu
@@ -31,7 +31,7 @@ The first step to reloading data is to set up a separate data graph.  This will 
 
 Choose **Connection->Load** from the menu, and you will see a dialog that looks like this:
 
-[[images/SPARQLgraph-conn-load1.PNG]]
+![images/SPARQLgraph-conn-load1.png](images/SPARQLgraph-conn-load1.png)
 
 ```
 NOTE: If you do not see any connection in the left panel, please hit "cancel" and follow the instructions above for "If you do not see the model.."  Then try again.
@@ -67,11 +67,11 @@ In SPARQLgraph:
 
 Your dialog will look like this:
 
-[[images/SPARQLgraph-ngstore1.PNG]]
+![images/SPARQLgraph-ngstore1.png](images/SPARQLgraph-ngstore1.png)
 
 Hit "OK" and you will see another dialog.  
 
-[[images/SPARQLgraph-newconn-dialog.PNG]]
+![images/SPARQLgraph-newconn-dialog.png](images/SPARQLgraph-newconn-dialog.png)
 
 Choose **Keep Current**
 
@@ -83,7 +83,7 @@ Until you get used to this, it is good to verify that "RACK test data" is still 
 
 Now switch to the Import tab in SPARQLgraph, and you'll see a screen like this:
 
-[[SPARQLgraph-importtab1.PNG]]
+![images/SPARQLgraph-importtab1.png](images/SPARQLgraph-importtab1.png)
 
 Using your local operating system tools and the Data folder located using the instructions above, drag SYSTEM.csv to the dropzone marked "Drop CSV file" and hit "Import".
 
