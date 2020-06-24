@@ -264,6 +264,8 @@ The REST cookbook contains links to python and javascript examples.   You may al
 
 > Remember to substitute the correct IP address for localhost
 
+### Try out the REST API
+
 To learn more, you may want to try out this [REST API Swagger Demo](rest-api-swagger-demo).
 
 ### Using the Data Ingest Application Programming Interface
