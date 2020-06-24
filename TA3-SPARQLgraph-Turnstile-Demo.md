@@ -25,18 +25,41 @@ Choose **Nodegroup->Load from store...** from the SPARQLgraph menu, and you will
 ![SPARQLgraph-ngstore1.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-ngstore1.png)
 
 Now load a nodegroup with these steps:
-* click on any entry that starts with "TA3"
+* click on any entry that starts with "TA3," starting with "TA3 Hazard Structure"
 * hit the "OK" button
 * you may be asked to save the connection locally.  Hit "Save" to store this connection to the RACK data in your browser for use by the load dialog discussed below
 * if you are prompted with "Nodegroup is from a different SPARQL connection," choose "From file"
 
-You will see a graphical representation of the nodegroup which can be used to run a SELECT query.
+You will see a graphical representation of the nodegroup which can be used to run a SELECT query.  After you load "TA3 Hazard Structure" your screen will look like this:
+
+![SPARQLgraph-hazard.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-hazard.png)
 
 ## Run a Query
 
 Back on the main SPARQLgraph screen, hit "Run" and scroll down to see results.
 
+### Runtime constraints
+
+When you run a query with which contains runtime constraints, the first step will be a dialog that looks like this:
+
+![SPARQLgraph-rtconstraints.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-rtconstraints.png)
+
+This is allowing you to narrow the values for "hazard".  You may ignore this dialog or try it out:
+* keep the default "=" to search only for information about hazards equal to a particular id
+* hit the ">>" button to ask SPARQLgraph to generate a query to find all existing values.  Choose one.
+* hit "Run" to continue
+
+> NOTE: The Turnstile data set may only contain one hazard.  So this step is a demonstration only.
+
+
+### Results
+
 Tables of results returned by SELECT queries contain a row for every unique permutation of values.
+
+Results may be saved using the link provided at the top-left of the results, or the drop down at the top-right of the results.
+
+![SPARQLgraph-hazard-results.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-hazard-results.png)
+
 
 ### Feature preview: CONSTRUCT
 
@@ -44,9 +67,7 @@ You may select "construct" from the drop-down under the nodegroup canvas (instea
 
 > NOTE: this is a pre-release of the CONSTRUCT feature which will receive further testing and enhancements
 
-### Save
 
-Results may be saved using the link provided at the top-left of the results, or the drop down at the top-right of the results.
 
 ## Repeat for All Queries
 
