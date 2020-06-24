@@ -1,22 +1,30 @@
 ## Getting Started with the demo
 
+This page presents RACK-specific demos of a much larger system that is more fully documented on the SemTK [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook).  Swagger is one of the many ways a REST API can be explored.
+
 To get started with swagger:
 * launch a web browser outside of your RACK-in-a-Box VM or docker image
 * check the instructions with your installation instructions to find out how to get the correct IP address
 
 > In all the examples below, **"localhost"** must be replaced with **your IP address**
 
-To summarize the information found in the [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook), a call sequence for a SELECT query looks like this:
+
+To summarize for this demo, a typical call sequence for a SELECT query looks like this:
 * **dispatch** a query, and recieve a jobId
 * **wait** for the jobId to complete, pinging at a frequency that works in your environment
 * **retrieve results or message** once your job hits 100% complete
 
-The **retrieve results** step is different depending on what type of original request was issued.  Examples of results include:
-* a **table** of SELECT results
-* a **status message** for a failed SELECT query
-* **JSON** CONSTRUCT query results
-* a **status message** for a successful ingestion
-* a **table** of ingestion errors
+The **retrieve results** step is different depending on what type of original request was issued, and whether it succeeded or failed.  
+
+| query type | success | failure |
+| ---- | ---- | ---- |
+| /dispatchSelect* | /getResultsTable | status message |
+| /dispatchConstruct* | /getResultsJsonLd | status message |
+| /ingest* | status message | /getResultsTable |
+
+Note that a **status message** will be recieved as part of the typical process of waiting for job completion.  It may also be retrieved using /jobStatusMessage.
+
+The rest of this demo will show the details of running a typical SELECT query
 
 ### Launch a SELECT Query
 
@@ -58,10 +66,129 @@ This response indicates that:
 * the job launch succeeded
 * there is a JobId
 
-Copy your JobId (which will be different than the one shown "req_1edd26ec-04f2-4393-b1a2-4cb5a01b2ed0").
+Copy your JobId for the next step.
 
 
 
+### Waiting for Completion
+
+When you run this demo by hand, your job will complete before you have the chance to check it.  Nevertheless, an application might ping every few seconds, or it might have a status bar and want a response every 10% of completion.
+
+These are achieved with **waitForPercentOrMsec**
+
+Scroll down your swagger page and click on this entry and hit "Try it out".
+
+Fill in the parameters with:
+* your jobId from the **dispatch** step (which will be different than the one shown here "req_1edd26ec-04f2-4393-b1a2-4cb5a01b2ed0")
+* the maximum number of milliseconds to wait, we'll use 10
+* the maximum completion percent, we'll use 100
+
+The screen will look like this (but with your jobId):
+
+![swagger-12058-wait.png](https://github.com/ge-high-assurance/RACK/wiki/images/swagger-12058-wait.png)
+
+When you hit execute you will recieve back:
+
+```
+{
+  "message": "operations succeeded.",
+  "status": "success",
+  "simpleresults": {
+    "percentComplete": "100",
+    "statusMessage": "",
+    "status": "Success"
+  }
+}
+```
+These can be interpretted as:
+* the wait succeeded
+* the job 
+    * is 100% complete
+    * issued no status message
+    * was successful
+
+### Retrieving results
+
+For a SELECT query, results are in table form.  The previous step confirmed that the job is completed without error.  Therefore, in the same manner which was used to use /waitForPercentOrMsec, scroll to **/nodeGroupExecution/getResultsTable** and issue a "Try it now" with the same job id.
+
+You will see these results, which corresponds to the table with 8 rows and 4 columns.  The calling software is responsible for parsing and displaying this JSON, using the API support tools listed on the  [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook).
+
+
+```
+{
+  "message": "operations succeeded.",
+  "table": {
+    "@table": {
+      "col_names": [
+        "testcase",
+        "req",
+        "hazard",
+        "source"
+      ],
+      "rows": [
+        [
+          "TC-1-1",
+          "HLR-1",
+          "H-1.2",
+          "H-1"
+        ],
+        [
+          "TC-1-2",
+          "HLR-1",
+          "H-1.2",
+          "H-1"
+        ],
+        [
+          "TC-1-3",
+          "HLR-1",
+          "H-1.2",
+          "H-1"
+        ],
+        [
+          "TC-1-4",
+          "HLR-1",
+          "H-1.2",
+          "H-1"
+        ],
+        [
+          "TC-1-1",
+          "HLR-1",
+          "H-1.2",
+          "TurnStileSystem"
+        ],
+        [
+          "TC-1-2",
+          "HLR-1",
+          "H-1.2",
+          "TurnStileSystem"
+        ],
+        [
+          "TC-1-3",
+          "HLR-1",
+          "H-1.2",
+          "TurnStileSystem"
+        ],
+        [
+          "TC-1-4",
+          "HLR-1",
+          "H-1.2",
+          "TurnStileSystem"
+        ]
+      ],
+      "type": "TABLE",
+      "col_type": [
+        "literal",
+        "literal",
+        "literal",
+        "literal"
+      ],
+      "col_count": 4,
+      "row_count": 8
+    }
+  },
+  "status": "success"
+}
+```
 
 
 
