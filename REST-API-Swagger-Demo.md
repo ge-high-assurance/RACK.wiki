@@ -1,6 +1,6 @@
-## Getting Started with the demo
-
 This page presents RACK-specific demos of a much larger system that is more fully documented on the SemTK [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook).  Swagger is one of the many ways a REST API can be explored.
+
+## Getting Started
 
 To get started with swagger:
 * launch a web browser outside of your RACK-in-a-Box VM or docker image
@@ -9,10 +9,10 @@ To get started with swagger:
 > In all the examples below, **"localhost"** must be replaced with **your IP address**
 
 
-To summarize for this demo, a typical call sequence for a SELECT query looks like this:
-* **dispatch** a query, and recieve a jobId
-* **wait** for the jobId to complete, pinging at a frequency that works in your environment
-* **retrieve results or message** once your job hits 100% complete
+To summarize, a typical call sequence for a SELECT query looks like this:
+1. **dispatch** a query, and recieve a jobId
+1. **wait** for the jobId to complete, pinging at a frequency that works in your environment
+1. **retrieve results or message** once your job hits 100% complete
 
 The **retrieve results** step is different depending on what type of original request was issued, and whether it succeeded or failed.  
 
@@ -24,7 +24,7 @@ The **retrieve results** step is different depending on what type of original re
 
 Note that a **status message** will be recieved as part of the typical process of waiting for job completion.  It may also be retrieved using /jobStatusMessage.
 
-The rest of this demo will show the details of running a typical SELECT query
+The rest of this demo will use swagger to show the step-by-step process of running a typical SELECT query.
 
 ### Launch a SELECT Query
 
