@@ -232,6 +232,7 @@ See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-On
 ### System Requirements
 
 ### Installation Instructions
+See details [here](https://github.com/ge-high-assurance/RACK-box).
 
 ### Testing Instructions
 
