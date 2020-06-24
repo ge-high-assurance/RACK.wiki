@@ -33,9 +33,7 @@ Choose **Connection->Load** from the menu, and you will see a dialog that looks 
 
 ![SPARQLgraph-conn-load1.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-conn-load1.png)
 
-```
-NOTE: If you do not see any connection in the left panel, please hit "cancel" and follow the instructions above for "If you do not see the model.."  Then try again.
-```
+> NOTE: If you do not see any connection in the left panel, please hit "cancel" and follow the instructions above for "If you do not see the model.."  Then try again.
 
 This dialog shows your named connections in the left panel, with fields at the right for configuring and building new connections.  The most important features of a connection are the graph names and SPARQL endpoint(s) that specify where your ontology model and data are loaded.
 
@@ -54,9 +52,8 @@ This version of RACK-in-a-Box uses a series of ingestion templates that are run 
 
 Get ready to load data by locating this folder in git using a tool (e.g. Windows Explorer) that will allow you to drag and drop files into your SPARQLgraph web browser launched in RACK-in-a-Box: [RACK-Ontology/models/TurnstileSystem/Data](https://github.com/ge-high-assurance/RACK/tree/master/RACK-Ontology/models/TurnstileSystem/Data)
 
-```
-NOTE: the link above is a sample.  You'll need to clone to your file system (check the branch!) and open that folder on your machine.
-```
+
+> NOTE: the link above is a sample.  You'll need to clone to your file system (check the branch!) and open that folder on your machine.
 
 ### Load a CSV using a nodegroup
 
@@ -75,11 +72,11 @@ Hit "OK" and you will see another dialog.
 
 Choose **Keep Current**
 
-```
-NOTE: Nodegroups in the store also contain default connection information.   Since you want to operate on your new connection, you will always want to "Keep the current connection" and not load the connection stored with the nodegroup.  
 
-Until you get used to this, it is good to verify that "RACK test data" is still shown at the top of the Query screen. If it is not, then repeat the Connection->Load procedure above to reload your test connection, and repeat this pull from the nodegroup store.
-```
+> NOTE: Nodegroups in the store also contain default connection information.   Since you want to operate on your new connection, you will always want to "Keep the current connection" and not load the connection stored with the nodegroup.  
+> 
+> Until you get used to this, it is good to verify that "RACK test data" is still shown at the top of the Query screen. If it is not, then repeat the Connection->Load procedure above to reload your test connection, and repeat this pull from the nodegroup store.
+
 
 Now switch to the Import tab in SPARQLgraph, and you'll see a screen like this:
 
@@ -94,7 +91,7 @@ In a final implementation of RACK, different processes and organizations will in
 To load the entire Turnstile example, locate each csv in the data directory and each TA1 nodegroup in the store:
 * nodegroup: "TA1 ingest1 system" and csv: SYSTEM.csv
 * nodegroup: "TA1 ingest2 interface" and csv: INTERFACE.csv
-* repeat in numeric order
+* repeat in numeric order using the csv filename indicated in the nodegroup name
 
 For each pair, repeat the steps above:
 * make sure "RACK test data" connection is being used
