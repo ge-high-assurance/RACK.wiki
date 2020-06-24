@@ -80,7 +80,7 @@ Scroll down your swagger page and click on this entry and hit "Try it out".
 
 Fill in the parameters with:
 * your jobId from the **dispatch** step (which will be different than the one shown here "req_1edd26ec-04f2-4393-b1a2-4cb5a01b2ed0")
-* the maximum number of milliseconds to wait, we'll use 10
+* the maximum number of milliseconds to wait, we'll use 10000 (10 seconds)
 * the maximum completion percent, we'll use 100
 
 The screen will look like this (but with your jobId):
