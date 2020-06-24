@@ -254,15 +254,17 @@ After reviewing the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki)
 
 ## Using RACK-in-a-Box APIs
 
+During this first release of RACK-in-the-Box, it is likely most users will want to use SPARQLgraph drag-and-drop interface to experiment with data and queries.  As the program proceeds, the underlying REST API can be used for tighter programmatic integration.
+
 REST calls in RACK-in-a-box are performed with SemTK, whose REST API is documented on its wiki [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook).
 
 To try REST calls, you must first follow the instructions for the installation method of your choice, and get the appropriate IP address.  This is the IP address you can substitute for "host" or "localhost" or the IP address that might appear in any of the documentation.
 
 The REST cookbook contains links to python and javascript examples.   You may also be familiar with using [PostMan](https://www.postman.com) or [curl](https://en.wikipedia.org/wiki/CURL).   The REST services in RACK-in-a-Box support [swagger](https://swagger.io/).   For example, a good place to start is [http://localhost:12058/swagger-ui.html](http://localhost:12058/swagger-ui.html)
 
-`
-Remember to substitute the correct IP address for localhost
-`
+> Remember to substitute the correct IP address for localhost
+
+To learn more, you may want to try out this [REST API Swagger Demo](rest-api-swagger-demo).
 
 ### Using the Data Ingest Application Programming Interface
 
