@@ -22,10 +22,34 @@ This User Guide describes
 
 ## The RACK Data Model
 
+### Data Model Diagrams
+
 ### Logical Layer Data Model
 The logical layer of a data model describes data in terms of the domain, in the way that users would describe their data. RACK uses a specialization of a [_semantic data model_](https://en.wikipedia.org/wiki/Semantic_data_model) called the [entity-relationship (E-R) model](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) as its conceptual model framework. In this type of data model, there are _entities_ that often have _relationships_ with other _entities_, and both the entities and relationships may have _attributes_.
 
 RACK leverages two distinct sub-classes of logical model: _provenance_ models and _structural_ models.
+
+#### Understanding the diagrams
+
+The diagrams below give a visual representation of the data model using a graph representation.
+
+* **Nodes** in the graph represent classes of data that can be stored in the database.
+* The attributes that can be associated with instances of those classes are listed on those nodes.
+* **Solid edges** in the graph represent named relationships between instances of these classes.
+* **Dashed edges** capture the sub-classing relationships between classes. When presenting the larger portions of the ontology the subclassing relationships are omitted to keep the graph understandable.
+* **Blue** nodes are classes being defined in the current diagram
+* **Yellow** nodes are classes that are already defined and are imported into the current graph. Notably any attributes or relationships specific to an imported node are not displayed.
+
+![DiagramExample](DiagramExample.png)
+
+In this isolated example we can see that:
+
+* *HAZARD* is a class of data that can be stored
+* *HAZARD* is a subclass of *ENTITY*
+* *HAZARD* has a *source* relationship to other *ENTITY* data
+* *HAZARD* has a *definition* attribute
+* *HAZARD* is being defined in this section
+* *ENTITY* is already defined as is imported from an earlier section
 
 #### Provenance Modeling in RACK
 
