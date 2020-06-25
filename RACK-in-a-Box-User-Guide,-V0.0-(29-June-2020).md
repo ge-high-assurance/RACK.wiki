@@ -1,6 +1,7 @@
 ## TODO List for this Document
 - [ ] Move the "Installation" section to the top, use sub-pages for Ontology, Turnstile Model, Queries [Dave]
 - [ ] Explain color in diagrams, replace / differentiate "is-a" by color / dashed line to indicate sub-class where needed. And relabel it as "subClassOf" [Dave]
+- [ ] Harmonize queries [Dan, Paul]
 - [ ] Fill in the section on how to install RACK (see outline in that section) [John, Paul Meng]
 - [ ] Expand on the ontology structure [Dan, Abha, Eric]
 - [ ] Fill in the description section for the Turnstile example queries [Paul Cuddihy]
