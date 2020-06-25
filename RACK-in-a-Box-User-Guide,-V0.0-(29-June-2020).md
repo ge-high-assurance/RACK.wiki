@@ -220,8 +220,6 @@ A _Test_ is an ENTITY that _Verifies_ another ENTITY (usually a _Requirement_). 
 See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/TESTING.sadl).
 </details>
 
-## Where to Browse the Data Model
-
 
 ## Installing RACK-in-a-Box on Your System
 
@@ -266,12 +264,6 @@ The REST cookbook contains links to python and javascript examples.   You may al
 ### Try out the REST API
 
 To learn more, you may want to try out this [REST API Swagger Demo](rest-api-swagger-demo).
-
-### Using the Data Ingest Application Programming Interface
-
-### Using the Query Application Programming Interface
-
-### Using the Data Model Browsing Interface
 
 ## Examples
 
