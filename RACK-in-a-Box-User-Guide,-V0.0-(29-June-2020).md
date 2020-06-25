@@ -37,8 +37,7 @@ See details [here](https://github.com/ge-high-assurance/RACK-box).
 
 ## RACK Data Model
 
-[![](https://github.com/ge-high-assurance/RACK/wiki/images/keep-calm-and-follow-the-link-5.png)](https://github.com/ge-high-assurance/RACK/wiki/rack-data-model)
-[![](<img src="https://github.com/ge-high-assurance/RACK/wiki/images/keep-calm-and-follow-the-link-5.png" width="300" />](https://github.com/ge-high-assurance/RACK/wiki/rack-data-model)
+[![](<img src="https://github.com/ge-high-assurance/RACK/wiki/images/keep-calm-and-follow-the-link-5.png" width="100" />](https://github.com/ge-high-assurance/RACK/wiki/rack-data-model)
 
 
 ## Using SPARQLgraph for Testing and Exploring
