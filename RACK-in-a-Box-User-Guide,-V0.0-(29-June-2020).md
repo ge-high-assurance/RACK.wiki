@@ -40,7 +40,7 @@ The diagrams below give a visual representation of the data model using a graph 
 * **Blue** nodes are classes being defined in the current diagram
 * **Yellow** nodes are classes that are already defined and are imported into the current graph. Notably any attributes or relationships specific to an imported node are not displayed.
 
-![DiagramExample](DiagramExample.png)
+![DiagramExample](images/DiagramExample.png)
 
 In this isolated example we can see that:
 
