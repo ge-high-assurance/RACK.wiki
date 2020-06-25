@@ -68,89 +68,10 @@ The REST cookbook contains links to python and javascript examples.   You may al
 
 To learn more, you may want to try out this [REST API Swagger Demo](rest-api-swagger-demo).
 
-## Examples
+## Example Data and Query Set
 
-### The Turnstile Example
 The Turnstile Example is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data for this example comes pre-loaded into the RACK Server, this allows users to start exploring data and queries immediately without having to provide data. Additionally, CSV files for the Turnstile Example as well as ingestion templates are included as part of the RACK-in-a-box to allows users to start exploring data import into RACK.
 
-<details>
-
-<summary>Turnstile System Components</summary>
-
-![TurnstileBDD](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileBDD.png)
-
-This block definition diagram show the basic components of the Turnstile System:
-* Ingate is the physical gate that is used to meter the flow of people into the venue
-* Outgate is the physical gate that counts the flow of people leaving the venue
-* CounterApplication is the software that manages the running census
-* Display is a simple display to show the count of people in the venue
-
-</details>
-
-<details>
-
-<summary>Turnstile System Interfaces</summary>
-
-![TurnstileIBD](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileIBD.png)
-
-This internal block definition diagram show the basic flow of information in the Turnstile System:
-* Ingate provides a signal that has the count of the people entering the venue
-* Outgate provides a signal that has the count of the people exiting the venue
-* CounterApplication provides a signal that has the count of the people in the venue
-
-</details>
-
-<details>
-
-<summary>Turnstile System Hazards</summary>
-
-![TurnstileSystemHazards](https://github.com/ge-high-assurance/RACK/wiki/images/TurnstileSystemHazards.png)
-
-There are two hazards that have been identified in this example:
-* The System could crash resulting in a situation where an unknown number of persons are in the venue
-* The System could allow the venue to exceed capacity resulting in a situation
-
-Furthermore, the first hazard has been analyzed further to identify two conditions that could lead to this hazard, a integer overflow condition and an integer overflow condition.
-
-</details>
-
-<details>
-
-<summary>Turnstile System Requirements</summary>
-
-The Turnstile Example provides various example requirements. System Level, High-level Software and Low-Level Software requirements are all represented in the example. In addition, Data Dictionary Terms are included to provide relationships between requirements at a given level. Examples of tracing to higher level requirement are included.
-
-</details>
-
-<details>
-
-<summary>Turnstile System Testing</summary>
-
-The Turnstile Example provides examples of testing evidence. This evidence is provided without any source materials; only evidence data is provided. This data includes tests and traces to tested requirements, test results, and test execution.
-
-</details>
-
-<details>
-
-<summary>Turnstile System Software</summary>
-
-The Turnstile Example provides examples of software evidence. Example of this evidence include source files with tracing to requirements, an Executable with tracing to Build details, including object and packaging information.
-
-</details>
-
-### Turnstile Data Examples for Exploration
-
-The Turnstile Example has the following examples (Ontology Class):
-* System Architecture (SYSTEM)
-* System Interfaces (INTERFACE)
-* System Requirements (REQUIREMENT)
-* High-Level Software Requirements (REQUIREMENT and DATA_DICTIONARY_TERM)
-* Low-Level Software Requirements (REQUIREMENT and DATA_DICTIONARY_TERM)
-* Software Architecture (SYSTEM)
-* Software Implementation (SOFTWARE) 
-* System Hazards (HAZARD)
-* Software Testing (TEST, TEST_RESULT, TEST_EXECUTION) 
-
-## Turnstile Pre-defined Query Examples
+[<img src="https://github.com/ge-high-assurance/RACK/wiki/images/keep-calm-and-follow-the-link-5.png" width="100" />](https://github.com/ge-high-assurance/RACK/wiki/turnstile-example)
 
 
