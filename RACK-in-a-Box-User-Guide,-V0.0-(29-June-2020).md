@@ -1,9 +1,6 @@
 ## TODO List for this Document
-- [ ] Fill in link and instructions for interactively browsing the ontology [Andy]
-- [ ] Fill in the section on how to install RACK (see outline in that section) [John, Paul Meng; Paul Cuddihy for APIs]
-- [ ] Fill in the section on using the RACK APIs to ingest data and submit queries [Paul Cuddihy]
+- [ ] Fill in the section on how to install RACK (see outline in that section) [John, Paul Meng]
 - [ ] Expand on the ontology structure [Dan, Abha, Eric]
-- [ ] Fill in the description section for the Turnstile example data [Dan]
 - [ ] Fill in the description section for the Turnstile example queries [Paul Cuddihy]
 
 ## Introduction
