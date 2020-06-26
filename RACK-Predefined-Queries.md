@@ -31,28 +31,17 @@ TA3 Trace Requirements to Tests	|	Recursively show all requirements which satisf
 
 <summary>Future Queries</summary>
 
-###  HazardMitigations 
-For each (or selected Hazard) find all Mitigating Requirements
+These are queries should be available in future versions. All these queries should be able to be created with the fidelity of the current ontology.
 
-HAZARD <-mitigates- REQUIREMENT
+###  HazardMitigations 
+For each (or selected Hazard) find all Mitigating Entities
+
+HAZARD <-mitigates- ENTITY
 
 ### HazardMitigationsFull 
-For each (or selected Hazard) find all Mitigating Requirements, for each mitigating requirmements find decomposed requirements (recursive)
+For each (or selected Hazard) find all Mitigating Entities, for each mitigating entity find decomposed entities (recursive)
 
-HAZARD <-mitigates- REQUIREMENT [<-satisfies- REQUIREMENT(0..*)]
-
-### RequirementVerificationGap 
-For each (or selected Requirement) find all requirements that do not have TestCase or have TestCase that are not run or have TestCase which failed
-
-### RequirementVerification 
-For each (or selected Requirement) find all verifying TestCases, for each TestCase get each TestResult
-
-REQUIREMENT <-verifies- TEST_CASE <-confirms- TEST_RESULT
-
-### RequirementDecomposition 
-For each (or selected Requirement) find all decomposing Requirements
-
-REQUIREMENT [<-satisfies- REQUIREMENT(0..*]
+HAZARD <-mitigates- ENTITY[<-satisfies- ENTITY(0..*)]
 
 ### UpStreamRequirement 
 For each (or selected Requirement) find all consumed Data Dictionary Terms, for each Data Dictionary Term then find all producing Requirements.
@@ -72,7 +61,7 @@ CODE_FILE <-satisfies- REQUIREMENT <-verifies- TEST_CASE <-confirms- TEST_RESULT
 ### SystemHazards 
 For each system (or selected System) find all Hazards associated with the System. 
 
-SYSTEM <-governs- REQUIREMENT [<-satisfies- REQUIREMENT (0..*)] <-mitigates- HAZARD
+SYSTEM <-governs- REQUIREMENT [<-satisfies- ENTITY (0..*)] -mitigates-> HAZARD
 
 </details>
 
@@ -80,12 +69,10 @@ SYSTEM <-governs- REQUIREMENT [<-satisfies- REQUIREMENT (0..*)] <-mitigates- HAZ
 
 <summary>Query Ideas</summary>
 
+These are some ideas for queries that may be useful to have available. Some of these queries idea may not be able to be created with the fidelity of the current ontology, but that may change as RACK matures.
 
-These were my ideas for queries that we might want to include in an initial example. Some of these queries won't be able to be answered given the fidelity of the current ontology.
-
-### Ordering
-
-These might not all be mistakes but they could be information someone would want to audit
+### Ordering of Entity Generation
+Perform queries that identify entities that were create/modified after source Entity. While these might not all be mistakes but they could be information someone would want to audit and a large number of these may provide indication of the quality of the development process.
 
 * Requirements that have changed after being tested
 * Requirements that changed after files that changed
@@ -93,19 +80,19 @@ These might not all be mistakes but they could be information someone would want
 
 ### Coverage (Gaps)
 
-We could produce queries that show the links between these concepts or list instances where there are no links
+Queries that show the links between these concepts or list instances where there are no links
 
-* High-level requirements should be covered by low-level requirements
-* Source files should have tests
-* Tests should have reports/results
-* Hazards should be mitigated by requirements
+* High-level requirements that are not satisfied by low-level requirements
+* Source files without tests
+* Tests without reports/results
+* Hazards without mitigation.
 
 ### Independence
-
-* Show combinations of requirements, tests, source files written by the same person
+Queries that show the same person fulfilled multiple roles during the development that should have been performed with independence 
+* Source files that where written by the same person as the test that verify the requirements 
 
 ### User inspection
-
+Queries that identify the changes by a person.
 * Show changes made to the system by a particular user in a particular time window
 * Show changes made by users working for a particular organization
 * Show changes made outside of working hours
@@ -117,9 +104,10 @@ We could produce queries that show the links between these concepts or list inst
 * Verify that a subset of source files are built with a specific set of compiler flags
 * Show all libraries used by the system
 
-### Certification Standard
-
+### Input Version
+Queries that identify entities that were or were not developed to a version of a source
 * Show all requirements associated with a particular certification standard
 * Show subset of source files affected by a particular standard
+* Show all software that was developed to a prior version of a standard.
 
 </details>
