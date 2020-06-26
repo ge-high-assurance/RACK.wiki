@@ -34,6 +34,10 @@ TA3 Trace Requirements to Tests	|	Recursively show all requirements which satisf
 These are queries should be available in future versions. All these queries should be able to be created with the fidelity of the current ontology.
 
 ###  HazardMitigations 
+Find all Hazards that do not have any mitigation.
+
+HAZARD <-mitigates- !ENTITY
+###  HazardMitigations 
 For each (or selected Hazard) find all Mitigating Entities
 
 HAZARD <-mitigates- ENTITY
@@ -72,20 +76,11 @@ SYSTEM <-governs- REQUIREMENT [<-satisfies- ENTITY (0..*)] -mitigates-> HAZARD
 These are some ideas for queries that may be useful to have available. Some of these queries idea may not be able to be created with the fidelity of the current ontology, but that may change as RACK matures.
 
 ### Ordering of Entity Generation
-Perform queries that identify entities that were create/modified after source Entity. While these might not all be mistakes but they could be information someone would want to audit and a large number of these may provide indication of the quality of the development process.
+Queries that identify entities that were create/modified after source Entity. While these might not all be mistakes but they could be information someone would want to audit and a large number of these may provide indication of the quality of the development process.
 
 * Requirements that have changed after being tested
 * Requirements that changed after files that changed
 * Files changed after test reports generated
-
-### Coverage (Gaps)
-
-Queries that show the links between these concepts or list instances where there are no links
-
-* High-level requirements that are not satisfied by low-level requirements
-* Source files without tests
-* Tests without reports/results
-* Hazards without mitigation.
 
 ### Independence
 Queries that show the same person fulfilled multiple roles during the development that should have been performed with independence 
