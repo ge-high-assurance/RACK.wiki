@@ -1,6 +1,6 @@
 ## RACK-in-a-Box current release queries
 
-###  SemTK Structural Queries 
+###  Structural Queries 
 
 Query Name | Description
 ---------- | -----------
@@ -9,7 +9,7 @@ TA3 Hazard structure| Find sources
 TA3 Interface structure	| Find system source and destination for interface
 TA3 Requirement decomposition	|	Recursively show all requirements satisfied by an original
 
-### SemTK Test Case Queries
+### Test Case Queries
 
 Query Name | Description
 ---------- | -----------
@@ -18,14 +18,14 @@ TA3 Requirements with failed test result|	Find requirements with test failures
 TA3 Requirements without Tests	|	Find requirements without a verifying test case
 TA3 Testcase without requirement	|	Find any test case that doesn't verify a requirement
 
-### SemTK Test Result Queries
+### Test Result Queries
 
 Query Name | Description
 ---------- | -----------
 TA3 Trace Hazards to Tests	|	Trace hazard down to test case
 TA3 Trace Requirements to Tests	|	Recursively show all requirements which satisfy and verify a test case
 
-## Other Queries
+## Future Queries
 
 ###  HazardMitigations 
 For each (or selected Hazard) find all Mitigating Requirements
