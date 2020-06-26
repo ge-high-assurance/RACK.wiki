@@ -36,9 +36,9 @@ See details [here](https://github.com/ge-high-assurance/RACK-box).
 
 ## RACK Data Model
 
-To explore the RACK data model,
+Explore the RACK data model [here](https://github.com/ge-high-assurance/RACK/wiki/rack-data-model).
 
-[<img src="https://github.com/ge-high-assurance/RACK/wiki/images/keep-calm-and-follow-the-link-5.png" width="100" />](https://github.com/ge-high-assurance/RACK/wiki/rack-data-model)
+<!-- [<img src="https://github.com/ge-high-assurance/RACK/wiki/images/keep-calm-and-follow-the-link-5.png" width="100" />](https://github.com/ge-high-assurance/RACK/wiki/rack-data-model) -->
 
 
 ## Using SPARQLgraph for Testing and Exploring
@@ -73,8 +73,8 @@ To learn more, you may want to try out this [REST API Swagger Demo](rest-api-swa
 
 The Turnstile Example is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data for this example comes pre-loaded into the RACK Server, this allows users to start exploring data and queries immediately without having to provide data. Additionally, CSV files for the Turnstile Example as well as ingestion templates are included as part of the RACK-in-a-box to allows users to start exploring data import into RACK.
 
-For details on the Turnstile example,
+View details of the Turnstile example [here](https://github.com/ge-high-assurance/RACK/wiki/turnstile-example).
 
-[<img src="https://github.com/ge-high-assurance/RACK/wiki/images/keep-calm-and-follow-the-link-5.png" width="100" />](https://github.com/ge-high-assurance/RACK/wiki/turnstile-example)
+<!-- [<img src="https://github.com/ge-high-assurance/RACK/wiki/images/keep-calm-and-follow-the-link-5.png" width="100" />](https://github.com/ge-high-assurance/RACK/wiki/turnstile-example) -->
 
 
