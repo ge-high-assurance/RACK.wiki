@@ -1,10 +1,3 @@
-## TODO List for this Document
-- [ ] Explain color in diagrams, replace / differentiate "is-a" by color / dashed line to indicate sub-class where needed. And relabel it as "subClassOf" [Eric]
-- [ ] Harmonize queries [Dan, Paul]
-- [ ] Fill in the section on how to install RACK (see outline in that section) [John, Paul Meng]
-- [ ] Expand on the ontology structure [Dan, Abha, Eric]
-- [ ] Fill in the description section for the Turnstile example queries [Paul Cuddihy]
-
 ## Introduction
 
 **RACK** is a research-grade database that uses a structured semantic data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program. RACK provides a data ingestion interface primarily for use by ARCOS TA1 performers; a query interface for use by TA3 performers; and a data model browsing interface for use by all ARCOS performers. While RACK aims to fully support the needs of the ARCOS program, we emphasize that RACK is _not_ intended to be production-ready software, and its underlying data model is at present very preliminary.
