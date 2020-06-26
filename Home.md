@@ -7,7 +7,7 @@
   <summary>RACK-in-a-Box: Documentation and Release Plans</summary>
 
   ## :memo: RACK-in-a-Box User Guide Releases
-  [User Guide](https://github.com/ge-high-assurance/RACK/wiki/RACK-in-a-Box-User-Guide,-V0.0-(29-June-2020))
+  [User Guide V0.0 (29-June-2020)](https://github.com/ge-high-assurance/RACK/wiki/RACK-in-a-Box-User-Guide,-V0.0-(29-June-2020))
 
   ## :memo: :construction: RACK-in-a-Box Release Notes :construction:
 
