@@ -25,7 +25,11 @@ Query Name | Description
 TA3 Trace Hazards to Tests	|	Trace hazard down to test case
 TA3 Trace Requirements to Tests	|	Recursively show all requirements which satisfy and verify a test case
 
-## Future Queries
+***
+
+<details>
+
+<summary>Future Queries</summary>
 
 ###  HazardMitigations 
 For each (or selected Hazard) find all Mitigating Requirements
@@ -70,7 +74,12 @@ For each system (or selected System) find all Hazards associated with the System
 
 SYSTEM <-governs- REQUIREMENT [<-satisfies- REQUIREMENT (0..*)] <-mitigates- HAZARD
 
-## Query ideas
+</details>
+
+<details>
+
+<summary>Query Ideas</summary>
+
 
 These were my ideas for queries that we might want to include in an initial example. Some of these queries won't be able to be answered given the fidelity of the current ontology.
 
@@ -112,3 +121,5 @@ We could produce queries that show the links between these concepts or list inst
 
 * Show all requirements associated with a particular certification standard
 * Show subset of source files affected by a particular standard
+
+</details>
