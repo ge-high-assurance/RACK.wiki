@@ -32,7 +32,7 @@ Now load a nodegroup with these steps:
 
 You will see a graphical representation of the nodegroup which can be used to run a SELECT query.  After you load "TA3 Hazard Structure" your screen will look like this:
 
-![SPARQLgraph-hazard.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-hazard.png)
+![SPARQLgraph-hazards.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-hazards.png)
 
 ## Run a Query
 
