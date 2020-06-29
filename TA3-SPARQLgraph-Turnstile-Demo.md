@@ -11,7 +11,7 @@ A quick summary of constructs and terms you'll want to understand about SPARQLgr
 
 When you start SPARQLgraph, your screen should look like this:
 
-![SPARQLgraph-main.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-main.png)
+![SPARQLgraph-main.png](images/SPARQLgraph-main.png)
 
 If you do not see the model in the left pane, it will appear after you load your first nodegroup.
 
@@ -22,7 +22,7 @@ The demo will proceed by loading "nodegroups" from the nodegroup store.  Each no
 
 Choose **Nodegroup->Load from store...** from the SPARQLgraph menu, and you will see a the nodegroup store dialog.
 
-![SPARQLgraph-ngstore1.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-ngstore1.png)
+![SPARQLgraph-ngstore1.png](images/SPARQLgraph-ngstore1.png)
 
 Now load a nodegroup with these steps:
 * click on any entry that starts with "TA3," starting with "TA3 Hazard Structure"
@@ -32,7 +32,7 @@ Now load a nodegroup with these steps:
 
 You will see a graphical representation of the nodegroup which can be used to run a SELECT query.  After you load "TA3 Hazard Structure" your screen will look like this:
 
-![SPARQLgraph-hazards.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-hazards.png)
+![SPARQLgraph-hazards.png](images/SPARQLgraph-hazards.png)
 
 ## Run a Query
 
@@ -42,7 +42,7 @@ Back on the main SPARQLgraph screen, hit "Run" and scroll down to see results.
 
 When you run a query with which contains runtime constraints, the first step will be a dialog that looks like this:
 
-![SPARQLgraph-rtconstraints.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-rtconstraints.png)
+![SPARQLgraph-rtconstraints.png](images/SPARQLgraph-rtconstraints.png)
 
 This is allowing you to narrow the values for "hazard".  You may ignore this dialog or try it out:
 * keep the default "=" to search only for information about hazards equal to a particular id
@@ -58,7 +58,7 @@ Tables of results returned by SELECT queries contain a row for every unique perm
 
 Results may be saved using the link provided at the top-left of the results, or the drop down at the top-right of the results.
 
-![SPARQLgraph-hazard-results.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-hazard-results.png)
+![SPARQLgraph-hazard-results.png](images/SPARQLgraph-hazard-results.png)
 
 
 ### Feature preview: CONSTRUCT
@@ -72,4 +72,3 @@ You may select "construct" from the drop-down under the nodegroup canvas (instea
 ## Repeat for All Queries
 
 This process may be repeated by pulling the other TA3 queries from the nodegroup store and running them.   Descriptions of the queries is found on the [RACK Predefined Queries page](rack-predefined-queries)
-

@@ -16,20 +16,17 @@ This User Guide describes
 ## Installing RACK-in-a-Box on Your System
 
 ### Overview
-RACK-in-a-Box can be installed either as a virtual machine or as a Docker container. 
+RACK-in-a-Box can be installed either as a virtual machine image or as a Docker container. 
 
 ### System Requirements and Installation Instructions
 
-See [instructions](https://github.com/ge-high-assurance/RACK-box/blob/master/README-release.md) for installing RACK-in-a-Box as a virtual machine.
+See [instructions](README-release.md) for installing RACK-in-a-Box as a virtual machine.
 
-See [instructions](https://github.com/ge-high-assurance/RACK-box/blob/master/README-docker.md) for installing RACK-in-a-Box as a Docker container.
+See [instructions](README-docker.md) for installing RACK-in-a-Box as a Docker container.
 
 ## RACK Data Model
 
-Explore the RACK data model [here](https://github.com/ge-high-assurance/RACK/wiki/rack-data-model).
-
-<!-- [<img src="https://github.com/ge-high-assurance/RACK/wiki/images/keep-calm-and-follow-the-link-5.png" width="100" />](https://github.com/ge-high-assurance/RACK/wiki/rack-data-model) -->
-
+Explore the RACK data model [here](RACK-data-model).
 
 ## Using SPARQLgraph for Testing and Exploring
 
@@ -53,8 +50,6 @@ To try REST calls, you must first follow the instructions for the installation m
 
 The REST cookbook contains links to python and javascript examples.   You may also be familiar with using [PostMan](https://www.postman.com) or [curl](https://en.wikipedia.org/wiki/CURL).   The REST services in RACK-in-a-Box support [swagger](https://swagger.io/).   For example, a good place to start is [http://localhost:12058/swagger-ui.html](http://localhost:12058/swagger-ui.html)
 
-> Remember to substitute the correct IP address for localhost
-
 ### Try out the REST API
 
 To learn more, you may want to try out this [REST API Swagger Demo](rest-api-swagger-demo).
@@ -63,8 +58,4 @@ To learn more, you may want to try out this [REST API Swagger Demo](rest-api-swa
 
 The Turnstile Example is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data for this example comes pre-loaded into the RACK Server, this allows users to start exploring data and queries immediately without having to provide data. Additionally, CSV files for the Turnstile Example as well as ingestion templates are included as part of the RACK-in-a-box to allows users to start exploring data import into RACK.
 
-View details of the Turnstile example [here](https://github.com/ge-high-assurance/RACK/wiki/turnstile-example).
-
-<!-- [<img src="https://github.com/ge-high-assurance/RACK/wiki/images/keep-calm-and-follow-the-link-5.png" width="100" />](https://github.com/ge-high-assurance/RACK/wiki/turnstile-example) -->
-
-
+View details of the Turnstile example [here](Turnstile-Example).

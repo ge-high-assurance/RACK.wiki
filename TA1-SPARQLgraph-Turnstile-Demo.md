@@ -16,7 +16,7 @@ A quick summary of constructs and terms you'll want to understand about SPARQLgr
 
 When you start SPARQLgraph, your screen should look like this:
 
-![SPARQLgraph-main.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-main.png)
+![SPARQLgraph-main.png](images/SPARQLgraph-main.png)
 
 If you do not see the model in the left pane, or simply want to try a query before you get started, follow these steps:
 * choose **Nodegroup->Load from store...** from the menu
@@ -31,7 +31,7 @@ The first step to reloading data is to set up a separate data graph.  This will 
 
 Choose **Connection->Load** from the menu, and you will see a dialog that looks like this:
 
-![SPARQLgraph-conn-load1.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-conn-load1.png)
+![SPARQLgraph-conn-load1.png](images/SPARQLgraph-conn-load1.png)
 
 > NOTE: If you do not see any connection in the left panel, please hit "cancel" and follow the instructions above for "If you do not see the model.."  Then try again.
 
@@ -64,11 +64,11 @@ In SPARQLgraph:
 
 Your dialog will look like this:
 
-![SPARQLgraph-ngstore1.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-ngstore1.png)
+![SPARQLgraph-ngstore1.png](images/SPARQLgraph-ngstore1.png)
 
 Hit "OK" and you will see another dialog.  
 
-![SPARQLgraph-newconn-dialog.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-newconn-dialog.png)
+![SPARQLgraph-newconn-dialog.png](images/SPARQLgraph-newconn-dialog.png)
 
 Choose **Keep Current**
 
@@ -80,7 +80,7 @@ Choose **Keep Current**
 
 Now switch to the Import tab in SPARQLgraph, and you'll see a screen like this:
 
-![SPARQLgraph-importtab1.png](https://github.com/ge-high-assurance/RACK/wiki/images/SPARQLgraph-importtab1.png)
+![SPARQLgraph-importtab1.png](images/SPARQLgraph-importtab1.png)
 
 Using your local operating system tools and the Data folder located using the instructions above, drag SYSTEM.csv to the dropzone marked "Drop CSV file" and hit "Import".
 
@@ -115,9 +115,3 @@ If you attempt to load bad data, you will receive an error table and no ingestio
 The most common types of errors are:
 * type parsing errors - a value can not be parsed to the indicated type, such as integer or date
 * URILookup errors - attempting to link to a value that does not exist (e.g. while ingesting a test, referencing a requirement that has not been loaded)
-
-
-
-
-
-

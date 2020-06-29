@@ -32,13 +32,13 @@ Remembering to substitute localhost for the appropriate IP, try `http://localhos
 
 After you reach the page and expand **node-group-execution-rest-controller**, your screen will look like this:
 
-![swagger-12058-main.png](https://github.com/ge-high-assurance/RACK/wiki/images/swagger-12058-main.png)
+![swagger-12058-main.png](images/swagger-12058-main.png)
 
 Scroll down to find **/nodeGroupExecution/dispatchSelectById** and hit the **try it out** button.
 
 You should see a screen like this:
 
-![swagger-dispatch-select-1.png](https://github.com/ge-high-assurance/RACK/wiki/images/swagger-dispatch-select-1.png)
+![swagger-dispatch-select-1.png](images/swagger-dispatch-select-1.png)
 
 Paste the following code into the **requestBody** field:
 
@@ -68,8 +68,6 @@ This response indicates that:
 
 Copy your JobId for the next step.
 
-
-
 ### Waiting for Completion
 
 When you run this demo by hand, your job will complete before you have the chance to check it.  Nevertheless, an application might ping every few seconds, or it might have a status bar and want a response every 10% of completion.
@@ -85,7 +83,7 @@ Fill in the parameters with:
 
 The screen will look like this (but with your jobId):
 
-![swagger-12058-wait.png](https://github.com/ge-high-assurance/RACK/wiki/images/swagger-12058-wait.png)
+![swagger-12058-wait.png](images/swagger-12058-wait.png)
 
 When you hit execute you will recieve back:
 
@@ -112,7 +110,6 @@ These can be interpretted as:
 For a SELECT query, results are in table form.  The previous step confirmed that the job is completed without error.  Therefore, in the same manner which was used to use /waitForPercentOrMsec, scroll to **/nodeGroupExecution/getResultsTable** and issue a "Try it now" with the same job id.
 
 You will see these results, which corresponds to the table with 8 rows and 4 columns.  The calling software is responsible for parsing and displaying this JSON, using the API support tools listed on the  [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook).
-
 
 ```
 {
@@ -189,8 +186,3 @@ You will see these results, which corresponds to the table with 8 rows and 4 col
   "status": "success"
 }
 ```
-
-
-
-
-

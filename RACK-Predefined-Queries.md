@@ -25,11 +25,7 @@ Query Name | Description
 TA3 Trace Hazards to Tests	|	Trace hazard down to test case
 TA3 Trace Requirements to Tests	|	Recursively show all requirements which satisfy and verify a test case
 
-***
-
-<details>
-
-<summary>Future Queries</summary>
+## Future Queries
 
 These are queries should be available in future versions. All these queries should be able to be created with the fidelity of the current ontology.
 
@@ -67,11 +63,7 @@ For each system (or selected System) find all Hazards associated with the System
 
 SYSTEM <-governs- REQUIREMENT [<-satisfies- ENTITY (0..*)] -mitigates-> HAZARD
 
-</details>
-
-<details>
-
-<summary>Query Ideas</summary>
+## Query Ideas
 
 These are some ideas for queries that may be useful to have available. Some of these queries idea may not be able to be created with the fidelity of the current ontology, but that may change as RACK matures.
 
@@ -104,5 +96,3 @@ Queries that identify entities that were or were not developed to a version of a
 * Show all requirements associated with a particular certification standard
 * Show subset of source files affected by a particular standard
 * Show all software that was developed to a prior version of a standard.
-
-</details>
