@@ -35,11 +35,11 @@ Now you are ready to run RiB. You should be able to
 docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:0.0
 ```
 
-You may find it helpful to monitor the RiB's console output in
+You may find it helpful to monitor RiB's console output in
 case problems occur.  Click the right mouse button on Docker's whale
 icon in the system tray and select "Dashboard".  When the Dashboard
 window appears, it will display the currently running containers.
-Click on the RiB's container and its logs will appear in the
+Click on RiB's container and its logs will appear in the
 Dashboard window.
 
 In addition, the Dashboard will let you click on a CLI icon to open a
@@ -48,7 +48,7 @@ filesystem and processes.  The Dashboard also has stop and trashcan
 icons you can click to stop and/or delete the container when you don't
 need to run this version of RiB any more.
 
-## Step 4: Viewing the RiB welcome page on Container
+## Step 4: Viewing the RiB welcome page on the Container
 
 Type "localhost" in your web browser's address bar, hit Enter, and you
 should see RiB's welcome page appear in your browser.  The
@@ -90,7 +90,7 @@ image instead of the original rack-box image whenever you want or even
 share your image with others by pushing the image to your own Docker
 repository.
 
-## Reinitialize the RiB database
+## :godmode: Reinitialize the RiB database
 
 If you are working closely with the RACK ontology developers and want
 to update the pre-seeded RACK database without waiting for new RiB
