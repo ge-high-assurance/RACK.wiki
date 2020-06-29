@@ -16,16 +16,13 @@ This User Guide describes
 ## Installing RACK-in-a-Box on Your System
 
 ### Overview
-RACK-in-a-Box can be installed either as a virtual machine image or as a Docker container. 
+RACK-in-a-Box can be installed either as a virtual machine or as a Docker container. 
 
 ### System Requirements and Installation Instructions
-See details [here](https://github.com/ge-high-assurance/RACK-box).
 
-### Bringing up RiB and Getting Ready for Use
-**TODO** include:
-- [ ] launching SPARQLgraph
-- [ ] finding the port number for REST API calls
+See [instructions](https://github.com/ge-high-assurance/RACK-box/blob/master/README-release.md) for installing RACK-in-a-Box as a virtual machine.
 
+See [instructions](https://github.com/ge-high-assurance/RACK-box/blob/master/README-docker.md) for installing RACK-in-a-Box as a Docker container.
 
 ## RACK Data Model
 
