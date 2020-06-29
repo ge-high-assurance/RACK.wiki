@@ -41,7 +41,7 @@ Before you begin exploring the sample data provided with RiB, you may want to re
 
 While SPARQLgraph provides a drag-and-drop interface to experiment with data and queries, we provide an underlying REST API for programmatic interactions with RiB. REST calls in RiB are performed with SemTK, documented on the [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook). To try REST calls, you must first follow the instructions for the installation method of your choice:
 
-- [PostMan](https://www.postman.com) or [curl](https://en.wikipedia.org/wiki/CURL)
+- [PostMan](https://www.postman.com)
 
 - [curl](https://en.wikipedia.org/wiki/CURL)
 
