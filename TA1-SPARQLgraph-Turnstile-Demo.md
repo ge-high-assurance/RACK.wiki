@@ -41,7 +41,7 @@ These steps will create a new connection that shares the RACK ontology model, bu
 * on the left pane, hit "copy"
 * enter a name like "RACK test data"
 * click the "1" next to "data" about halfway down the right pane.  This will show the connection to your data.
-* change the "Graph:" entry for this data connection to **http:&#8203;//my/data**
+* change the "Graph:" entry for this data connection to **http:\//my/data**
 * hit "Submit"
 
 You have successfully set up a new connection that will not interfere with the preloaded Turnstile data.
