@@ -63,7 +63,7 @@ Results may be saved using the link provided at the top-left of the results, or 
 
 ### Feature preview: CONSTRUCT
 
-You may select "construct" from the drop-down under the nodegroup canvas (instead of "select distinct") and hit "Run" again to preview an upcoming feature that returns [JSON-LD](https://json-ld.org) which is rendered by [visJs](https://https://visjs.org/)
+You may select "construct" from the drop-down under the nodegroup canvas (instead of "select distinct") and hit "Run" again to preview an upcoming feature that returns [JSON-LD](https://json-ld.org) which is rendered by [visJs](https://visjs.org/)
 
 > NOTE: this is a pre-release of the CONSTRUCT feature which will receive further testing and enhancements
 
