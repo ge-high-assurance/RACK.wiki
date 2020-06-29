@@ -13,13 +13,11 @@ This User Guide describes
 
 ## Installing RiB on Your System
 
-### System Requirements and Installation Instructions
-
 RiB runs on Windows, Linux, and MacOS host platforms. We know of no significant resource requirements or version contraints (assuming that your host platform is reasonably current). 
 
 Note that there is are significant differences between using a Docker container and a VM. Docker containers are faster to transfer and easy to execute, but they do not conveniently allow for session state to easily be retained from one use to the next. In contrast, VM images tend to be very large and somewhat more complex to bring up, but they _do_ allow for saving state and resuming with no lost context. We provide both options. See the section on _How to Save your changes in Docker_ [here](README-docker) for instructions on how to save state if you choose our Docker distribution.
 
-See [instructions](README-release) for installing RACK-in-a-Box as a virtual machine.
+See [instructions](README-VM) for installing RACK-in-a-Box as a virtual machine.
 
 See [instructions](README-docker) for installing RACK-in-a-Box as a Docker container.
 
