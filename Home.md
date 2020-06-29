@@ -19,6 +19,7 @@
 
 ## RACK User's Guide
 The RACK User's Guide includes (we hope) all you need to know to prepare for, obtain, install, run, and use RACK in its easy-to-use software appliance form, RACK-in-a-Box (RiB). Versions of the guide corresponding to releases will be named appropriately and available here:
+
 [RACK-in-a-Box User's Guide for ARCOS Performers - for release V0.0](RACK-in-a-Box-User-Guide-V0.0)
 
 ## RiB Release Notes
