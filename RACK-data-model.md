@@ -1,13 +1,11 @@
-## The RACK Data Model
+# The RACK Data Model
 
-### Data Model Diagrams
-
-### Logical Layer Data Model
+## Logical Layer Data Model
 The logical layer of a data model describes data in terms of the domain, in the way that users would describe their data. RACK uses a specialization of a [_semantic data model_](https://en.wikipedia.org/wiki/Semantic_data_model) called the [entity-relationship (E-R) model](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) as its conceptual model framework. In this type of data model, there are _entities_ that often have _relationships_ with other _entities_, and both the entities and relationships may have _attributes_.
 
 RACK leverages two distinct sub-classes of logical model: _provenance_ models and _structural_ models.
 
-#### Understanding the diagrams
+### Understanding the diagrams
 
 The diagrams below give a visual representation of the data model using a graph representation.
 
@@ -29,7 +27,7 @@ In this isolated example we can see that:
 * *HAZARD* is being defined in this section
 * *ENTITY* is already defined as is imported from an earlier section
 
-#### Provenance Modeling in RACK
+### Provenance Modeling in RACK
 
 One part of the RACK data model deals with provenance: how and from where things documented in the RACK database came to be. This part of the RACK data model follows the [W3C-PROV](https://www.w3.org/TR/prov-overview/) provenance model:
 
@@ -47,12 +45,10 @@ In this model all objects added to the system are described by a domain-specific
 
 The full PROV model is more expressive than we currently need for ARCOS. However, as the program progresses, we may leverage other PROV expressions. We might for example use **Roles** that describe the function that an entity played in an Activity; and **Plans** that describe a process used to guide or control an Activity.
 
-
-
-#### Structural Modeling in RACK
+### Structural Modeling in RACK
 Another part of the RACK data model deals with _structural_ relationships among entities. Systems for which ARCOS may build assurance cases are complex structures with many interoperable components. Unlike with provenance, we know of no _de facto_ standard for describing the structures we see in the ARCOS domain. Instead, we fall back on intuitive compositional relationships such as _isPartOf_.
 
-### Physical Layer Data Model
+## Physical Layer Data Model
 The physical layer of a data model describes how data is represented. The aim of RACK is to prevent users from needing insight into our physical layer model, instead providing APIs that operate at the logical layer. At present, RACK aims to use the [Resource Data Framework (RDF)](https://www.w3.org/RDF/) triple store model, and may in future extend to a _polystore_ model that mixes RDF with a graph database.
 
 ### Details of the RACK Logical Data Model
@@ -61,7 +57,7 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 
 In the diagrams below, elements shown in tan are base PROV classes, while elements in blue are our specializations for ARCOS. In our diagrams, and in some of our narrative descriptions of them, we use informal wording to describe our data model. While intended to be more intuitive than a formal meta-model description, it is also somewhat less precise. For example, we may say that a _Requirement_ is an _ENTITY_, when in a formal description, we would instead say that each instance of the Requirement class is an instance of the ENTITY super-class.
 
-## Analysis
+#### Analysis
 
 ![AnalysisModel](images/Analysis.png)
 
@@ -71,7 +67,7 @@ In the diagrams below, elements shown in tan are base PROV classes, while elemen
   
   See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/ANALYSIS.sadl).
 
-## Hazards
+#### Hazards
 
 ![HazardModel](images/Hazard.png)
 
@@ -81,7 +77,7 @@ In the diagrams below, elements shown in tan are base PROV classes, while elemen
 
   See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/HAZARD.sadl).
 
-## Requirements
+#### Requirements
 
 ![RequirementsModel](images/Requirement.png)
 
@@ -109,7 +105,7 @@ In the diagrams below, elements shown in tan are base PROV classes, while elemen
 
 See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/REQUIREMENTS.sadl).
 
-## Reviews
+#### Reviews
 
 ![ReviewModel](images/Review.png)
 
@@ -122,11 +118,11 @@ See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RAC
 
   See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/REVIEW.sadl).
 
-## Assurance Arguments
+#### Assurance Arguments
 
   An _Argument Package_ is comprised of _Argumentation Elements_. This part of our ontology is still in development.
 
-## Structure of Software
+#### Structure of Software
 
   This part of the ontology describes the structure of the software entities for which we store evidence. This structure information is meant as a framework off which we can hang that evidence, so we can easily find relevant evidence later, during assurance case construction.
 
@@ -136,7 +132,7 @@ The Software ontology object properties are shown in this diagram. Due to the hi
 
 ![SoftwareRelations](images/SoftwareRelations.png)
 
-#### Software Entities
+##### Software Entities
 
 * **CODE_FILE** represents a single file-system object containing uncompiled source code. These entities can exist to *satisfy* various **REQUIREMENT**s. They can be implemented in one or more programming *language*s. Their authorship can be *attributed* to one or more **AGENT**s. These files are typically used by **COMPILE** and **CODE_GEN** activities.
 * **OBJECT_FILE** represents the output targets of various compilation activities. These files are typically machine-readable and targeted at a specific architecture. A **COMPILE** activity is the most likely source of this entity.
@@ -146,7 +142,7 @@ The Software ontology object properties are shown in this diagram. Due to the hi
 * **PACKAGE_FILE** represents bundles of software, documentation, and configuration files suitable for distribution to end-users.
 * **CONFIG_FILE** represents both the human and machine-readable configuration information that can be used to influence any of the activities captured in the software structure. It can also represent configuration data used for testing or deployment of the system.
 
-#### Software Agents
+##### Software Agents
 
 Software-specific agents will be programs that are run in the course of building, testing, or developing a software system. These agents are distinct from the system that is actually being developed; they exist as part of the development process itself.
 
@@ -154,7 +150,7 @@ Software-specific agents will be programs that are run in the course of building
 * **PACKAGER** agents will typically be *associated* with **PACKAGE** activities. These agents are responsible for assembling all of the artifacts needed to create a software package as found on various operating systems and software distribution tools.
 * **CODE_GENERATOR** agents will typically be *associated* with **CODE_GEN** activities. These agents correspond to code-generation tools that might be responsible for generating object model interfaces, parser generators, project skeleton generators, source-file preprocessors, etc.
 
-#### Software Activities
+##### Software Activities
 
 * **COMPILE** is the activity that uses **CODE_FILE**s in order to create **OBJECT_FILE**s. This will typically be *associated* with a **COMPILER**.
 * **CODE_DEVELOPMENT** is the activity of generating **CODE_FILES** and other entities. It can be informed by processes, requirements, 
@@ -167,7 +163,7 @@ tests, or any other entity in the ontology. This activity will be *associated* w
   
   See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/SOFTWARE.sadl).
 
-## System Structure
+#### System Structure
 
 ![SystemModel](images/System.png)
 
@@ -177,7 +173,7 @@ A _System_ is a composable ENTITY that may be part of a larger ENTITY (also a _S
 
 See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/SYSTEM.sadl).
 
-## Testing
+#### Testing
 
 ![TestingModel](images/Testing.png)
 

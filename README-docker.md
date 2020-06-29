@@ -1,4 +1,6 @@
-## Set up Docker
+# Installation Instructions for RiB Docker Containers
+
+## Step 1. Setting up Docker
 
 If you have not installed Docker on Windows 10 yet, here are Docker's
 instructions how to install it:
@@ -18,17 +20,22 @@ resource settings:
 3. Click the Apply & Restart button to restart Docker with the new
    resource settings.
 
-## Start the RACK box
+## Step 2: Obtaining RiB
 
-Now you are ready to run the RACK box.  Type the following commands to
-download and run the most up to date version of the RACK box:
+To get the RiB Docker container, type the following commands:
 
 ```
 docker pull interran/rack-box:0.0
+```
+
+## Step 3: Staring up RiB
+Now you are ready to run RiB. You should be able to
+
+```
 docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:0.0
 ```
 
-You may find it helpful to monitor the RACK box's console output in
+You may find it helpful to monitor the RiB's console output in
 case problems occur.  Click the right mouse button on Docker's whale
 icon in the system tray and select "Dashboard".  When the Dashboard
 window appears, it will display the currently running containers.
@@ -41,12 +48,14 @@ filesystem and processes.  The Dashboard also has stop and trashcan
 icons you can click to stop and/or delete the container when you don't
 need to run this version of the RACK box anymore.
 
+## Step 4: Viewing the RiB welcome page on Container
+
 Type "localhost" in your web browser's address bar, hit Enter, and you
-should see the RACK box's welcome page appear in your browser.  The
+should see RiB's welcome page appear in your browser.  The
 welcome page will have further instructions for how to use the RACK
 box.
 
-## Save your changes
+## Tutorial: How to Save your changes in Docker
 
 We need to discuss an important difference between Docker containers
 and virtual machines.  A Docker image like interran/rack-box:0.0 is

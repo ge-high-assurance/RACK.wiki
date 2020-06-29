@@ -1,4 +1,4 @@
-## The Turnstile v1.0 Example
+# A RiB Example: Turnstile v1.0
 
 ## Turnstile System Components
 
@@ -41,4 +41,3 @@ The Turnstile Example provides examples of testing evidence. This evidence is pr
 
 The Turnstile Example provides examples of software evidence. Example of this evidence include source files with tracing to requirements, an Executable with tracing to Build details, including object and packaging information.
 
-## Turnstile Pre-defined Query Examples
