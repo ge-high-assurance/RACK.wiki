@@ -8,7 +8,7 @@ instructions how to install it:
 https://docs.docker.com/docker-for-windows/install/
 
 You will need to increase the resources given to Docker in order to
-run the RACK box.  Click the right mouse button on Docker's whale icon
+run RiB.  Click the right mouse button on Docker's whale icon
 in the system tray and select "Settings".  When the Settings window
 appears, click on Resources and make the following changes to the
 resource settings:
@@ -39,21 +39,20 @@ You may find it helpful to monitor the RiB's console output in
 case problems occur.  Click the right mouse button on Docker's whale
 icon in the system tray and select "Dashboard".  When the Dashboard
 window appears, it will display the currently running containers.
-Click on the RACK box's container and its logs will appear in the
+Click on the RiB's container and its logs will appear in the
 Dashboard window.
 
 In addition, the Dashboard will let you click on a CLI icon to open a
 shell window where you can type commands to inspect the container's
 filesystem and processes.  The Dashboard also has stop and trashcan
 icons you can click to stop and/or delete the container when you don't
-need to run this version of the RACK box anymore.
+need to run this version of RiB any more.
 
 ## Step 4: Viewing the RiB welcome page on Container
 
 Type "localhost" in your web browser's address bar, hit Enter, and you
 should see RiB's welcome page appear in your browser.  The
-welcome page will have further instructions for how to use the RACK
-box.
+welcome page will have further instructions for how to use RiB.
 
 ## Tutorial: How to Save your changes in Docker
 
@@ -61,12 +60,12 @@ We need to discuss an important difference between Docker containers
 and virtual machines.  A Docker image like interran/rack-box:0.0 is
 immutable and read-only.  When you type "docker run", you are creating
 a new Docker container which has a filesystem copied from the Docker
-image.  If you upload some data to your RACK box, these changes are
+image.  If you upload some data to RiB, these changes are
 written only to the container's filesystem.  Your changes will
 disappear if you simply type "docker run" a second time because a
 second container with its own brand-new filesystem will start running.
 
-If you want to stop and start your RACK box often, virtual machines
+If you want to stop and start RiB often, virtual machines
 are more suitable than Docker containers for saving changes over a
 long period of time.  Docker containers are typically intended to be
 thrown away after one run.  A "docker container prune" or "docker
@@ -91,10 +90,10 @@ image instead of the original rack-box image whenever you want or even
 share your image with others by pushing the image to your own Docker
 repository.
 
-## Reinitialize the RACK database
+## Reinitialize the RiB database
 
 If you are working closely with the RACK ontology developers and want
-to update the preseeded RACK database without waiting for new RACK box
+to update the pre-seeded RACK database without waiting for new RiB
 releases, this procedure will give you administrative access to the
 Fuseki server so you can do whatever you want with the RACK database.
 
