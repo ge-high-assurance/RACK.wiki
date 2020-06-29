@@ -28,7 +28,7 @@ To get the RiB Docker container, type the following commands:
 docker pull interran/rack-box:0.0
 ```
 
-## Step 3: Staring up RiB
+## Step 3: Starting up RiB
 Now you are ready to run RiB. You should be able to
 
 ```
