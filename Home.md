@@ -30,8 +30,6 @@ V0.0 is the firsst release of RACK. This release is primarily intended to famili
 
 </details>
 
-### v0.0 Release Notes
-
 ## RiB Release Schedule and Upcoming Enhancements
 
 ### Release Schedule
