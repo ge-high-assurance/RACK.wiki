@@ -4,7 +4,7 @@
 
 Query Name | Description
 ---------- | -----------
-TA3 System Structure	|	Find system component structure
+TA3 System Structure	|	Find system component associated with the hazards
 TA3 Hazard structure| Find sources
 TA3 Interface structure	| Find system source and destination for interface
 TA3 Requirement decomposition	|	Recursively show all requirements satisfied by an original
