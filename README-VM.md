@@ -36,7 +36,7 @@ can proceed.
 </details>
 
 <details>
-  <summary>Caveat for Windows Users of VirtualBox</summary>
+  <summary>:rage3: Caveat for Windows Users of VirtualBox</summary>
   
 If you are following these instructions on a Window 10 system, there
 is a chance your system may be running under Microsoft's Hyper-V
