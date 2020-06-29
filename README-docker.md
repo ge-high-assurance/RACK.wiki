@@ -90,7 +90,7 @@ image instead of the original rack-box image whenever you want or even
 share your image with others by pushing the image to your own Docker
 repository.
 
-## :godmode: Reinitialize the RiB database
+## :godmode: (god mode) Reinitialize the RiB database
 
 If you are working closely with the RACK ontology developers and want
 to update the pre-seeded RACK database without waiting for new RiB
