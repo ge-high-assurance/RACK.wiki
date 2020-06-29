@@ -20,9 +20,9 @@ RACK-in-a-Box can be installed either as a virtual machine image or as a Docker 
 
 ### System Requirements and Installation Instructions
 
-See [instructions](README-release.md) for installing RACK-in-a-Box as a virtual machine.
+See [instructions](README-release) for installing RACK-in-a-Box as a virtual machine.
 
-See [instructions](README-docker.md) for installing RACK-in-a-Box as a Docker container.
+See [instructions](README-docker) for installing RACK-in-a-Box as a Docker container.
 
 ## RACK Data Model
 
@@ -36,9 +36,9 @@ SPARQLgraph is part of the [SemTK opensource project](https://github.com/ge-semt
 
 After reviewing the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki), choose one of these pages to try out RACK-in-a-box.
 
-- [ TA1 SPARQLgraph turnstile demo ](ta1-sparqlgraph-turnstile-demo)
+- [TA1 SPARQLgraph turnstile demo](TA1-SPARQLgraph-Turnstile-Demo)
 
-- [ TA3 SPARQLgraph turnstile demo ](ta3-sparqlgraph-turnstile-demo)
+- [TA3 SPARQLgraph turnstile demo](TA3-SPARQLgraph-Turnstile-Demo)
 
 ## Using RACK-in-a-Box APIs
 
