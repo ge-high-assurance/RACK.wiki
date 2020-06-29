@@ -23,7 +23,7 @@ See details [here](https://github.com/ge-high-assurance/RACK-box).
 
 ### Bringing up RiB and Getting Ready for Use
 **TODO** include:
-- [ ] launching SPARQLgraph and the optional battery demo
+- [ ] launching SPARQLgraph
 - [ ] finding the port number for REST API calls
 
 
