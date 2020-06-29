@@ -41,8 +41,6 @@ We plan 3 major releases of RACK during Phase 1 of ARCOS. Target dates for these
 
 In addition to these major releases, we expect a number of minor releases, each with full backward compatibility to other revisions within the relevant major release. These releases will correspond to urgent fixes, enhanced data models, and in some cases enhanced functionality. This document is a living catalog of planned enhancements for each major release of RACK
 
-### Release 0.0 Major Features
-
 ### Release v1.0 Major Features
 
 ### Release v2.0 Major Features
