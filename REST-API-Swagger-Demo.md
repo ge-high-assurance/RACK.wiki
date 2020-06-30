@@ -50,7 +50,7 @@ Paste the following code into the **requestBody** field:
 }
 ```
 
-and hit "Execute".  Scroll down to find a **responseBody** that looks like this:
+and hit "Execute" (the large blue button).  Scroll down to find a **responseBody** that looks like this:
 
 ```
 {
