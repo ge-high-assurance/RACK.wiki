@@ -22,7 +22,7 @@ resource settings:
 
 ## Step 2: Obtaining RiB
 
-To get the RiB Docker container, type the following commands:
+To get the RiB Docker container, first make sure that you have a docker account, you are logged in, and you have been added to the private RACK docker repo. Then open a command window and type the following commands:
 
 ```
 docker pull interran/rack-box:0.0
