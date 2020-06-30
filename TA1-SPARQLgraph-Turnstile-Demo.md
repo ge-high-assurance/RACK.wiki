@@ -14,6 +14,8 @@ A quick summary of constructs and terms you'll want to understand about SPARQLgr
 
 ## Viewing the Turnstile Demo
 
+You should be able to reach SPARQLgraph by reaching `http://<RACK_IN_A_BOX_IP>/sparqlGraph`.
+
 When you start SPARQLgraph, your screen should look like this:
 
 ![SPARQLgraph-main.png](images/SPARQLgraph-main.png)
