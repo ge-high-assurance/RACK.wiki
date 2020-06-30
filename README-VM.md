@@ -156,7 +156,7 @@ and "unzip" commands available for many Unix-like systems.
 <details>
 	<summary>VirtualBox Instructions</summary>
 
-If you want RiB for VirtualBox, you need to download two files: rack-box-virtualbox.z01 and rack-box-virtualbox.zip. After download, you will need to run zip first to put the split zip files back together into an
+If you want RiB for VirtualBox, you need to [download](https://github.com/ge-high-assurance/RACK/releases/) two files: rack-box-virtualbox.z01 and rack-box-virtualbox.zip. After download, you will need to run zip first to put the split zip files back together into an
 unsplit zip file, then run unzip to unpack the unsplit zip file as shown here. If you unzip the split zip file by
 mistake (don't do this) and see some "bad zipfile offset" messages, throw away the unpacked files and start over since the
 unpacked files won't be complete.
@@ -178,7 +178,7 @@ Archive:  rack-box-virtualbox-unsplit.zip
 <details>
 	<summary>Hyper-V Instructions</summary>
 
-If you want RiB for Hyper-V VM, you need to download both rack-box-hyperv.z01 and rack-box-hyperv.zip. After download, you will need to run zip first to put the split zip files back together into an
+If you want RiB for Hyper-V VM, you need to [download](https://github.com/ge-high-assurance/RACK/releases/) both rack-box-hyperv.z01 and rack-box-hyperv.zip. After download, you will need to run zip first to put the split zip files back together into an
 unsplit zip file, then run unzip to unpack the unsplit zip file as shown here. If you unzip the split zip file by
 mistake (don't do this) and see some "bad zipfile offset" messages, throw away the unpacked files and start over since the
 unpacked files won't be complete.
