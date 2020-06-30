@@ -117,9 +117,9 @@ supported by Microsoft and you can find easy to follow instructions
 for installing WSL on Windows 10
 [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
-Follow the instructions for installing WSL 1, not WSL 2.  Only the
-newest version of Windows 10, which you probably don't have yet,
-supports WSL 2.  That means you type the PowerShell command given in
+Follow the instructions for installing WSL 1. (Only the
+newest version of Windows 10,
+supports WSL 2.) Type the PowerShell command given in
 the instructions, restart your computer, skip the “Update to WSL 2”
 instructions, and jump to “Install your Linux distribution of choice”.
 Choose the “Ubuntu 18.04 LTS” link and click the Get button on the
