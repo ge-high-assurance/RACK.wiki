@@ -76,3 +76,12 @@ address was assigned to the VM's network adapter.
 
 Type that IP address in your web browser's address bar, hit Enter, and
 you should see the RACK box's welcome page appear in your browser.
+
+### View the RACK box's SPARQLGraph page in Release 0.0
+
+The RACK box's welcome page should have had a clickable link to the
+RACK box's SPARQLGraph page, but we made Release 0.0 before we
+realized that. You will have to click in your web browser's address bar,
+put the cursor at the end of the IP address, concatenate this string
+manually, /sparqlGraph/, and hit Enter.
+
