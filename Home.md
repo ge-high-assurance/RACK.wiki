@@ -54,7 +54,7 @@ Ontology to support
 - Support construction of Pre-condition & Post-condition
 - Ontology to support
    - Provenance model 
-   - Assurance case fragments (personalizable to DO-178C, for instance)
+   - Assurance case fragments (personalizable to DO-178C, DO-330 for instance)
    - System development process (curated according to DO-178C objective tables, for instance)
    - Confidence model (in a relationship or an entity) with ability to specify a "belief" function (avg., max., etc.)
    - Reviews results
