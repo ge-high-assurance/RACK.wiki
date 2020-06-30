@@ -54,6 +54,14 @@ Type "localhost" in your web browser's address bar, hit Enter, and you
 should see RiB's welcome page appear in your browser.  The
 welcome page will have further instructions for how to use RiB.
 
+### View the RACK box's SPARQLGraph page in Release 0.0
+
+The RACK box's welcome page should have had a clickable link to the
+RACK box's SPARQLGraph page, but we made Release 0.0 before we
+realized that. You will have to click in your web browser's address bar,
+put the cursor at the end of the address, concatenate this string
+manually, /sparqlGraph/, and hit Enter.
+
 ## Tutorial: How to Save your changes in Docker
 
 We need to discuss an important difference between Docker containers
