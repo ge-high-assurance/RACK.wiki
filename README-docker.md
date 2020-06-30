@@ -3,7 +3,7 @@
 ## Step 1. Setting up Docker
 
 If you have not installed Docker on Windows 10 yet, here are Docker's
-instructions how to install it:
+instructions on how to install it:
 
 https://docs.docker.com/docker-for-windows/install/
 
