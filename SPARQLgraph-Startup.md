@@ -21,4 +21,14 @@ To load the default RACK connection, pull **nodegroup->load from store...** menu
 
 ![SPARQLgraph-main.png](images/SPARQLgraph-ngstore1.png)
 
-Choose the first TA1 row and hit 
+Choose the first TA1 row and hit "OK".    You will see this dialog:
+
+![SPARQLgraph-conn-not-saved-dialog.png](images/SPARQLgraph-conn-not-saved-dialog.png)
+
+Hit "Save".
+
+You may want to hit the "Clear" button near the top right of your screen to remove the nodegroup.
+
+You are now at the default starting screen shown at the top of this page, and ready to run through demos.
+
+
