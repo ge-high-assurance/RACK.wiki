@@ -31,7 +31,7 @@ If you do not see the model in the left pane, or simply want to try a query befo
 
 The first step to reloading data is to set up a separate data graph.  This will be a namespace where you can load a separate copy of the data.  Later, you can use this technique to load different data to your own graph.
 
-Choose **Connection->Load** from the menu, and you will see a dialog that looks like this:
+Choose **File->Load** from the menu, and you will see a dialog that looks like this:
 
 ![SPARQLgraph-conn-load1.png](images/SPARQLgraph-conn-load1.png)
 
