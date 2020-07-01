@@ -27,7 +27,7 @@ There are two hazards that have been identified in this example:
 * The System could crash resulting in a situation where an unknown number of persons are in the venue
 * The System could allow the venue to exceed capacity resulting in a situation
 
-Furthermore, the first hazard has been analyzed further to identify two conditions that could lead to this hazard, a integer overflow condition and an integer overflow condition.
+Furthermore, the first hazard has been analyzed further to identify two conditions that could lead to this hazard, a integer underflow condition and an integer overflow condition.
 
 ## Turnstile System Requirements
 
