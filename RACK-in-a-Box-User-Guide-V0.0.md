@@ -31,7 +31,11 @@ Explore the RACK data model [here](RACK-data-model).
 
 <!-- SPARQLgraph is part of the [SemTK opensource project](https://github.com/ge-semtk/semtk) and has its own [Hello world wiki page](https://github.com/ge-semtk/semtk/wiki/Hello-World-SPARQLgraph).  It is a thin web client which can be used to perform many of the REST API operations available in RACK-in-a-Box.   Most will find it useful to start with this application to test queries and input files, then move to use the REST API to integrate applications later.  Therefore, this documentation will start with walk-throughs using SPARQLgraph, and address the use of the REST API later. -->
 
-Before you begin exploring the sample data provided with RiB, you may want to review the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki). Once you've finished, choose one of these pages to try out RACK-in-a-box:
+The first time you want to start up SPARQLgraph, check [SPARQLgraph-Startup](SPARQLgraph-Startup) for any setup and troubleshooting.
+
+Before you begin exploring the sample data provided with RiB, you may want to review the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki). 
+
+Once you've finished, choose one of these pages to try out RACK-in-a-box:
 
 - [TA1 SPARQLgraph turnstile demo](TA1-SPARQLgraph-Turnstile-Demo)
 
