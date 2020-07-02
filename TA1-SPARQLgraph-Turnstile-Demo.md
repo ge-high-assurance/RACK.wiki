@@ -14,7 +14,9 @@ A quick summary of constructs and terms you'll want to understand about SPARQLgr
 
 ## Viewing the Turnstile Demo
 
-You should be able to reach SPARQLgraph by reaching `http://<RACK_IN_A_BOX_IP>/sparqlGraph`.
+NOTE: If you used the RACK-in-a-box setup, you should be able to reach SPARQLgraph by reaching `http://<RACK_IN_A_BOX_IP>/sparqlGraph`.
+If you encounter issues, check under `Help > Check services...` that all services are reached. If not, check that the IPs are correct.
+You may need to restart the Docker/VM if those IP addresses are incorrect.
 
 When you start SPARQLgraph, your screen should look like this:
 
