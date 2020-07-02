@@ -1,14 +1,14 @@
-# Installation Instructions for RiB Docker Containers
+# Install a Docker RACK Box
 
-## Step 1. Setting up Docker
+## Step 1. Set up Docker
 
-If you have not installed Docker on Windows 10 yet, here are Docker's
-instructions on how to install it:
+If you have not set up Docker on your Windows 10 computer yet, follow
+Docker's instructions to install Docker for Windows:
 
 https://docs.docker.com/docker-for-windows/install/
 
 You will need to increase the resources given to Docker in order to
-run RiB.  Click the right mouse button on Docker's whale icon
+run a RACK box.  Click the right mouse button on Docker's whale icon
 in the system tray and select "Settings".  When the Settings window
 appears, click on Resources and make the following changes to the
 resource settings:
@@ -20,75 +20,79 @@ resource settings:
 3. Click the Apply & Restart button to restart Docker with the new
    resource settings.
 
-Sign in (or sign up) to Docker, and you have been added to the private RACK docker repo.
+Sign in (or sign up) to Docker and give us your Docker Hub account
+name so we can add your account to our private RACK Docker repository.
 
-## Step 2: Obtaining RiB
+## Step 2: Get a Docker RACK box
 
-To get the RiB Docker container, open a command window and type the following commands:
+If this is the very first time you are using Docker, you may want to
+test a very small "hello world" image to make sure Docker is working
+properly first.  Open a command window and type the following
+commands:
+
+```
+docker pull hello-world
+docker run hello-world
+```
+
+When you know Docker is working, type the following command to get a
+Docker RACK box on your computer:
 
 ```
 docker pull interran/rack-box:0.0
 ```
 
-## Step 3: Starting up RiB
-Now you are ready to run RiB. You should be able to
+## Step 3: Start your RACK box
+
+Now type the following command to start your own RACK box:
 
 ```
 docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:0.0
 ```
 
-You may find it helpful to monitor RiB's console output in
-case problems occur.  Click the right mouse button on Docker's whale
-icon in the system tray and select "Dashboard".  When the Dashboard
-window appears, it will display the currently running containers.
-Click on RiB's container and its logs will appear in the
-Dashboard window.
+You can troubleshoot some problems by monitoring your RACK box's logs.
+Click the right mouse button on Docker's whale icon in the system tray
+and select "Dashboard".  When the Dashboard window appears, it will
+display the currently running containers.  Click on your RACK box's
+container and its logs will appear in the Dashboard window.
 
-In addition, the Dashboard will let you click on a CLI icon to open a
-shell window where you can type commands to inspect the container's
-filesystem and processes.  The Dashboard also has stop and trashcan
-icons you can click to stop and/or delete the container when you don't
-need to run this version of RiB any more.
+In addition, you can click a CLI icon in the Dashboard to open a shell
+window inside the container.  You can type commands to inspect the
+container's filesystem and processes using the CLI.  You also can
+click stop and trashcan icons in the Dashboard to stop and/or delete
+the container when you don't want to run your RACK box any more.
 
-## Step 4: Viewing the RiB welcome page on the Container
+## Step 4: Visit your RACK box's welcome page
 
 Type "localhost" in your web browser's address bar, hit Enter, and you
-should see RiB's welcome page appear in your browser.  The
-welcome page will have further instructions for how to use RiB.
+should see your RACK box's welcome page appear in your browser.  The
+welcome page will tell you some things you can do with your RACK box.
 
-### View the RACK box's SPARQLGraph page in Release 0.0
+## Tutorial: How to save changes to your Docker RACK box
 
-The RACK box's welcome page should have had a clickable link to the
-RACK box's SPARQLGraph page, but we made Release 0.0 before we
-realized that. You will have to click in your web browser's address bar,
-put the cursor at the end of the address, concatenate this string
-manually, /sparqlGraph/, and hit Enter.
+Please be aware that Docker containers are designed to be
+shorter-lived than virtual machines.  A Docker image like
+interran/rack-box:0.0 is immutable and read-only.  When you type
+"docker run", you are starting up a new Docker container with a
+brand-new filesystem copied from the Docker image.  If you upload some
+data to your RACK box which makes some changes to the container's
+filesystem, those changes are deleted when you remove the container.
+Your changes will disappear if you simply type "docker run" a second
+time because you will start up a second container with its own
+brand-new filesystem.
 
-## Tutorial: How to Save your changes in Docker
+If you want to save changes to your RACK box over a long period of
+time, virtual machines are better than Docker containers.  You can
+stop a running Docker container and start it again, but Docker
+containers are typically intended to be thrown away after one run.  A
+"docker container prune" or "docker system prune" command will delete
+all stopped containers automatically.  Once you have stopped a Docker
+container, you will have to exercise some care not to let it be
+deleted.
 
-We need to discuss an important difference between Docker containers
-and virtual machines.  A Docker image like interran/rack-box:0.0 is
-immutable and read-only.  When you type "docker run", you are creating
-a new Docker container which has a filesystem copied from the Docker
-image.  If you upload some data to RiB, these changes are
-written only to the container's filesystem.  Your changes will
-disappear if you simply type "docker run" a second time because a
-second container with its own brand-new filesystem will start running.
-
-If you want to stop and start RiB often, virtual machines
-are more suitable than Docker containers for saving changes over a
-long period of time.  Docker containers are typically intended to be
-thrown away after one run.  A "docker container prune" or "docker
-system prune" command will delete all stopped containers
-automatically.  You still can stop a running Docker container and
-start it again, but please remember that Docker containers are
-designed to be shorter-lived than virtual machines.  Once you have
-stopped a Docker container, you will have to exercise some care not to
-let it be deleted.
-
-If you still want to make some changes and save these changes more
-permanently or share your changes with others, you can commit your
-changes with a "docker container commit" message:
+If you still want to save your changes more permanently or share your
+changes with others, you can save your changes in a new immutable
+Docker image with a "docker commit" command:
 
 ```
 docker container commit CONTAINER my-name/rack-box:0.1
@@ -100,12 +104,13 @@ image instead of the original rack-box image whenever you want or even
 share your image with others by pushing the image to your own Docker
 repository.
 
-## :godmode: (god mode) Reinitialize the RiB database
+## :godmode: Replace the RACK database (god mode)
 
 If you are working closely with the RACK ontology developers and want
-to update the pre-seeded RACK database without waiting for new RiB
-releases, this procedure will give you administrative access to the
-Fuseki server so you can do whatever you want with the RACK database.
+to update the pre-seeded RACK database without waiting for a new
+RACK-in-a-Box release, this procedure will give you administrative
+access to the Fuseki server so you can do whatever you want with the
+RACK database.
 
 1. Start your container.
 2. Open the Docker Dashboard by right clicking the Docker whale icon

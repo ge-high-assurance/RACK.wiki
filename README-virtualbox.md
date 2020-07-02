@@ -1,12 +1,13 @@
-## Disable Hyper-V and reboot if necessary
+# Install a VirtualBox RACK Box
 
-If you are following these instructions on a Window 10 system, there
-is a chance your system may be running under Microsoft's Hyper-V
-hypervisor.  Installing Docker Desktop on Windows 10, for example,
-will enable the Hyper-V hypervisor automatically.  If Hyper-V is
-running already, you will be able to install Oracle VirtualBox, start
-VirtualBox, and import the RACK box but you will get an error message
-when you try to run the RACK box:
+## Step 1: Disable Hyper-V and reboot if necessary
+
+If you have a Window 10 computer, there is a chance your computer may
+be running under Microsoft's Hyper-V hypervisor.  Installing Docker
+Desktop on Windows 10, for example, will enable the Hyper-V hypervisor
+automatically.  If Hyper-V is running already, you will be able to
+install Oracle VirtualBox, start VirtualBox, and import a RACK box but
+you will get an error message when you try to start your RACK box:
 
 ```
 Failed to open a session for the virtual machine rack-box.
@@ -15,12 +16,12 @@ VT-x is not available (VERR_VMX_NO_VMX).
 ```
 
 I'll give you a Windows PowerShell command to run as Administrator
-that will turn off the Hyper-V hypevisor at the next reboot.  You'll
-reboot your system after running the command and be able to run the
-RACK box without getting the VT-x error.  I'll also give you another
-Windows Powershell command to run as Administrator when you want to
-use Docker again.  After another reboot, Docker will work again
-although VirtualBox will have a VT-x error again.
+that will turn off the Hyper-V hypervisor at the next reboot.  Once
+you run the command and reboot your computer, you'll be able to start
+your RACK box without getting the VT-x error.  I'll also give you
+another Windows Powershell command to run as Administrator when you
+want to switch back to Docker.  After another reboot, Docker will work
+again although VirtualBox will have a VT-x error again.
 
 1. Open the Start Menu, expand the Windows PowerShell menu, right
    click on the Windows Powershell command, and select Run as
@@ -42,16 +43,17 @@ although VirtualBox will have a VT-x error again.
    harming either Docker or VirtualBox; one will stop working and the
    other will start working.
 
-## Install VirtualBox
+## Step 2: Install VirtualBox
 
-Look for Oracle VirtualBox in the Start Menu.  If you don't see it
-there, go to VirtualBox's [downloads
+If Oracle VirtualBox is not installed on your system, go to
+VirtualBox's [downloads
 page](https://www.virtualbox.org/wiki/Downloads), download the latest
 version (6.1.10 or later), and run the VirtualBox installer.
 
-## Import the RACK box
+## Step 3: Get a VirtualBox RACK box
 
-To import the RACK box, perform the following steps:
+To get a VirtualBox RACK box on your computer, perform the following
+steps:
 
 1. Download, zip back together, and unzip the
    rack-box-virtualbox-unsplit.zip archive somewhere on your computer.
@@ -63,26 +65,28 @@ To import the RACK box, perform the following steps:
 5. Keep clicking through the wizard to close the wizard and import the
    RACK box.
 
-## Change the RACK box's network adapter
+## Step 4: Change your RACK box's network adapter
 
-Once the operation is complete, you will find the imported VM with the
+Once the import is complete, you will find the imported VM with the
 name "rack-box" in VirtualBox's list of virtual machines.  Click on
-the VM's name (rack-box) to select it and then click on "Settings" to
-change the VM's network adapter's setting from NAT to Bridged.  If you
-keep using the NAT adapter, you will not be able to view the RACK
-box's welcome page in your browser.
+the VM's name to select it and then click on "Settings" to change the
+VM's network adapter's setting from NAT to Bridged.  If you keep using
+the NAT adapter, you will not be able to view the RACK box's welcome
+page in your browser.
 
-Change the first network adapter from NAT to Bridged and bind one of
-your existing network adapters to the bridged network adapter.  Close
+Change the first network adapter from NAT to Bridged and bind
+whichever one of your existing network adapters you are currently
+using to the bridged network adapter.  Close
 the Settings window to save the change.
 
-## Start the RACK box
+## Step 5: Start your RACK box
 
-Click on "Start" to start the VM running.  "Start" will pop up a new
-window and show you the virtual machine's console output while it is
-running (you will see all the boot and log messages in real time).
+In the VirtualBox window, click on "Start" to start the VM running.
+"Start" will pop up a new window and show you the virtual machine's
+console output while it is running (you will see all the boot and log
+messages in real time).
 
-## View the RACK box's welcome page
+## Step 6: Visit your RACK box's welcome page
 
 You will need to know which IP address the VM is using after it starts
 up.  If you can't find the IP address any other way, you can use the
@@ -95,4 +99,6 @@ VM window to log into the VM and print the IP address:
 5. Look for the IP address in the second adapter.
 
 Type that IP address in your web browser's address bar, hit Enter, and
-you should see the RACK box's welcome page appear in your browser.
+you should see your RACK box's welcome page appear in your browser.
+The welcome page will tell you some things you can do with your RACK
+box.
