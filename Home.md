@@ -26,7 +26,7 @@ The RACK User's Guide includes (we hope) all you need to know to prepare for, ob
 <details>
 	<summary>RACK v0.0 Release Notes - PLEASE READ</summary>
 
-V0.0 is the firsst release of RACK. This release is primarily intended to familiarize prospective users with RACK and its data model, data ingest API, and query API. A major goal of V0.0 is to solicit feedback from prospective users on what data they may want supported in our data model, on the expressivity of the query language, and on the usability of the data ingest interface.
+V0.0 is the first release of RACK. This release is primarily intended to familiarize prospective users with RACK and its data model, data ingest API, and query API. A major goal of V0.0 is to solicit feedback from prospective users on what data they may want supported in our data model, on the expressivity of the query language, and on the usability of the data ingest interface.
 
 </details>
 
