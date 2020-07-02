@@ -7,7 +7,7 @@ RACK leverages two distinct sub-classes of logical model: _provenance_ models an
 
 ### Understanding the diagrams
 
-The diagrams below give a visual representation of the data model using a graph representation.
+The diagrams below give a visual representation of the data model using a graph representation. In addition to the diagrams below, interactive browsing of the ontology is available through the folder RACK-Ontology/Graphs and the starting point is Project.svg.
 
 * **Nodes** in the graph represent classes of data that can be stored in the database.
 * The attributes that can be associated with instances of those classes are listed on those nodes.
