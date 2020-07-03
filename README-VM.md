@@ -1,15 +1,14 @@
-# Install a Virtual Machine RACK Box
+# Install a Virtual RACK Box
 
 After you follow these instructions, you will be able to run a RACK
-box as a virtual machine (VM) on a Linux, MacOS, or Windows computer.
+box in a virtual machine (VM) on a Linux, MacOS, or Windows computer.
 
-## Step 1: Install a hypervisor to run virtual machines 
+## Step 1: Install a hypervisor to run virtual machines
 
 You must install a hypervisor before your computer will be able to run
 a virtual machine.
 
-<details>
-	<summary>VirtualBox</summary>
+<details><summary>VirtualBox</summary>
 
 If Oracle VirtualBox is not installed on your system, go to
 VirtualBox's [downloads
@@ -18,13 +17,12 @@ version (6.1.10 or later), and run the VirtualBox installer.
 
 </details>
 
-<details>
-	<summary>Hyper-V</summary>
+<details><summary>Hyper-V</summary>
 
 If you have not set up Hyper-V on your Windows 10 computer yet, follow
 Microsoft's instructions to enable Hyper-V Manager:
 
-https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v
+<https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v>
 
 To start Hyper-V Manager, open your Start Menu, scoll down until you
 find Windows Administrative Tools, click it to expand it, look for
@@ -43,9 +41,8 @@ can proceed.
 
 </details>
 
-<details>
-  <summary>Caveat for Windows Users of VirtualBox</summary>
-  
+<details><summary>Caveat for Windows Users of VirtualBox</summary>
+
 If you have a Window 10 computer, there is a chance your computer may
 be running under Microsoft's Hyper-V hypervisor.  Installing Docker
 Desktop on Windows 10, for example, will enable the Hyper-V hypervisor
@@ -75,17 +72,17 @@ again although VirtualBox will have a VT-x error again.
    output which will say `hypervisorlaunchtype Auto` or
    `hypervisorlaunchtype off` or display some CPU virtualization
    technology information if Hyper-V isn't even installed.
-3. If you see `hypervisorlaunchtype Auto` in the output, type the
-   following command to disable the Hyper-V hypervisor so it won't
-   launch at the next reboot: `bcdedit /set hypervisorlaunchtype off`.
+3. If you see `hypervisorlaunchtype Auto` in the output, type `bcdedit
+   /set hypervisorlaunchtype off` to disable the Hyper-V hypervisor so
+   it won't launch at the next reboot.
 4. VirtualBox will start working after you reboot your system.
-5. When you want to switch back, type this to re-enable the hypervisor
-   so it will launch at the next reboot: `bcdedit /set
-   hypervisorlaunchtype auto`.
+5. When you want to switch back, type `bcdedit /set
+   hypervisorlaunchtype auto` to re-enable the hypervisor so it will
+   launch at the next reboot.
 6. Docker will start working after you reboot your system.  You can
-   toggle the `hypervisorlaunchtype` and reboot your system without
-   harming either Docker or VirtualBox; one will stop working and the
-   other will start working.
+   toggle the hypervisor auto launch setting and reboot your system
+   without harming either Docker or VirtualBox; one will stop working
+   and the other will start working.
 
 </details>
 
@@ -100,8 +97,7 @@ Windows computers.  Sometimes your computer may have an ancient zip
 program that lacks the necessary -s 0 and --out options (looking at
 you, Git Bash).
 
-<details>
-	<summary>Linux</summary>
+<details><summary>Linux</summary>
 
 On Linux computers, you may need to add the programs since some
 distributions don't include them by default.  On Debian and Ubuntu
@@ -111,8 +107,7 @@ nearly always be one-liners.
 
 </details>
 
-<details>
-  <summary>MacOS</summary>
+<details><summary>MacOS</summary>
 
 On Mac computers, you can add the commands using
 [Homebew](https://brew.sh/).  Type `homebrew install zip` and
@@ -120,8 +115,7 @@ On Mac computers, you can add the commands using
 
 </details>
 
-<details>
-	<summary>Windows</summary>
+<details><summary>Windows</summary>
 
 On Windows computers, you can install either Cygwin or a Linux
 distribution in Windows Subsystem for Linux (WSL).  I recommend
@@ -153,12 +147,11 @@ unzip` to add these programs.  By the way, your C drive will be
 mounted in /mnt/c so that’s where you will cd to find your downloaded
 split zip files.
 
-</details> 
+</details>
 
 ## Step 3: Get a RACK box
 
-<details>
-	<summary>VirtualBox</summary>
+<details><summary>VirtualBox</summary>
 
 If you want a VirtualBox RACK box, you will need to download [two
 files](https://github.com/ge-high-assurance/RACK/releases/): both
@@ -206,8 +199,7 @@ To import the RACK box into VirtualBox, perform the following steps:
 
 </details>
 
-<details>
-	<summary>Hyper-V</summary>
+<details><summary>Hyper-V</summary>
 
 If you want a Hyper-V RACK box, you will need to download [two
 files](https://github.com/ge-high-assurance/RACK/releases/): both
@@ -284,8 +276,7 @@ steps:
 
 ## Step 3: Change your RACK box's network adapter
 
-<details>
-	<summary>VirtualBox</summary>
+<details><summary>VirtualBox</summary>
 
 Once the import is complete, you will find the imported VM with the
 name "rack-box" in VirtualBox's list of virtual machines.  Click on
@@ -308,8 +299,7 @@ the Settings window to save the change.
 
 </details>
 
-<details>
-	<summary>Hyper-V</summary>
+<details><summary>Hyper-V</summary>
 
 Once the import is complete, you will find the imported VM with the
 name "rack-box" in Hyper-V Manager's Virtual Machines pane.  Click on
@@ -336,8 +326,7 @@ the External Switch.  Close the Settings window to save the change.
 
 ## Step 4. Start your RACK box
 
-<details>
-	<summary>VirtualBox</summary>
+<details><summary>VirtualBox</summary>
 
 In the VirtualBox window, click on "Start" to start the VM running.
 "Start" will pop up a new window and show you the virtual machine's
@@ -346,8 +335,7 @@ messages in real time).
 
 </details>
 
-<details>
-	<summary>Hyper-V</summary>
+<details><summary>Hyper-V</summary>
 
 In the Hyper-V Manager window, click on "Connect..." or "Start" to
 start the VM running.  You can choose between "Connect..." or "Start"
@@ -371,8 +359,7 @@ VM window to log into the VM and print the IP address:
 4. Type "ip a" at the shell prompt.
 5. Look for the IP address in the second adapter.
 
-<details>
-	<summary>Hyper-V</summary>
+<details><summary>Hyper-V</summary>
 
 The Hyper-V Manager will display information about the running
 virtual machine in the bottom of its window.  Find the Networking tab

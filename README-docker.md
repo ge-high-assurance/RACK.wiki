@@ -1,11 +1,14 @@
 # Install a Docker RACK Box
 
+After you follow these instructions, you will be able to run a RACK
+box in a Docker container on a Linux, MacOS, or Windows computer.
+
 ## Step 1. Set up Docker
 
-If you have not set up Docker on your Windows 10 computer yet, follow
-Docker's instructions to install Docker for Windows:
+If you have not set up Docker on your computer yet, follow Docker's
+instructions to install Docker:
 
-https://docs.docker.com/docker-for-windows/install/
+<https://docs.docker.com/get-docker/>
 
 You will need to increase the resources given to Docker in order to
 run a RACK box.  Click the right mouse button on Docker's whale icon
@@ -30,7 +33,7 @@ test a very small "hello world" image to make sure Docker is working
 properly first.  Open a command window and type the following
 commands:
 
-```
+```bash
 docker pull hello-world
 docker run hello-world
 ```
@@ -38,16 +41,16 @@ docker run hello-world
 When you know Docker is working, type the following command to get a
 Docker RACK box on your computer:
 
-```
-docker pull interran/rack-box:0.0
+```bash
+docker pull interran/rack-box:0.1
 ```
 
 ## Step 3: Start your RACK box
 
 Now type the following command to start your own RACK box:
 
-```
-docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:0.0
+```bash
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:0.1
 ```
 
 You can troubleshoot some problems by monitoring your RACK box's logs.
@@ -72,7 +75,7 @@ welcome page will tell you some things you can do with your RACK box.
 
 Please be aware that Docker containers are designed to be
 shorter-lived than virtual machines.  A Docker image like
-interran/rack-box:0.0 is immutable and read-only.  When you type
+interran/rack-box:0.1 is immutable and read-only.  When you type
 "docker run", you are starting up a new Docker container with a
 brand-new filesystem copied from the Docker image.  If you upload some
 data to your RACK box which makes some changes to the container's
@@ -94,7 +97,7 @@ If you still want to save your changes more permanently or share your
 changes with others, you can save your changes in a new immutable
 Docker image with a "docker commit" command:
 
-```
+```bash
 docker container commit CONTAINER my-name/rack-box:0.1
 ```
 
@@ -120,12 +123,14 @@ RACK database.
 4. Type these commands in the root shell which will forward port 12080
    to port 3030 in order to let you access the Fuseki server's
    administrative interface:
-```
-apt update
-apt install -y socat
-socat tcp-listen:12080,fork,reuseaddr tcp:localhost:3030
-```
-5. Visit http://localhost:12080 in your web browser.
+
+   ```bash
+   apt update
+   apt install -y socat
+   socat tcp-listen:12080,fork,reuseaddr tcp:localhost:3030
+   ```
+
+5. Visit <http://localhost:12080> in your web browser.
 6. Click on Manage Datasets.
 7. Delete the RACK database if that's what you want to do.
 8. Click on New to create a new database.  Call it RACK.

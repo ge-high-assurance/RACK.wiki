@@ -20,6 +20,6 @@ You also can read an offline copy of the RACK wiki converted to a single HTML fi
 
 - Read the [RACK Documentation](documentation.html) now.
 
-## RACK v0.0 Release Notes
+## RACK v0.1 Release Notes
 
-Release v0.0 of our RACK box is primarily intended to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  A major goal of v0.0 is to solicit feedback from prospective users on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
+Release v0.1 of our RACK box is primarily intended to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  A major goal of v0.1 is to solicit feedback from prospective users on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.

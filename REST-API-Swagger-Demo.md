@@ -1,20 +1,23 @@
+# REST API Swagger Demo
+
 This page presents RACK-specific demos of a much larger system that is more fully documented on the SemTK [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook).  Swagger is one of the many ways a REST API can be explored.
 
 ## Getting Started
 
 To get started with swagger:
+
 * launch a web browser outside of your RACK-in-a-Box VM or docker image
 * check the instructions with your installation instructions to find out how to get the correct IP address
 
 > In all the examples below, **"localhost"** must be replaced with **your IP address**
 
-
 To summarize, a typical call sequence for a SELECT query looks like this:
-1. **dispatch** a query, and recieve a jobId
-1. **wait** for the jobId to complete, pinging at a frequency that works in your environment
-1. **retrieve results or message** once your job hits 100% complete
 
-The **retrieve results** step is different depending on what type of original request was issued, and whether it succeeded or failed.  
+1. **dispatch** a query, and recieve a jobId
+2. **wait** for the jobId to complete, pinging at a frequency that works in your environment
+3. **retrieve results or message** once your job hits 100% complete
+
+The **retrieve results** step is different depending on what type of original request was issued, and whether it succeeded or failed.
 
 | query type | success | failure |
 | ---- | ---- | ---- |
@@ -42,7 +45,7 @@ You should see a screen like this:
 
 Paste the following code into the **requestBody** field:
 
-```
+```json
 {
   "nodeGroupId": "TA3 Hazard structure",
   "runtimeConstraints": "[{\"SparqlID\":\"?hazard\",\"Operator\":\"MATCHES\",\"Operands\":[\"H-1.2\"]}]",
@@ -52,7 +55,7 @@ Paste the following code into the **requestBody** field:
 
 and hit "Execute" (the large blue button).  Scroll down to find a **responseBody** that looks like this:
 
-```
+```json
 {
   "message": "operations succeeded.",
   "status": "success",
@@ -63,6 +66,7 @@ and hit "Execute" (the large blue button).  Scroll down to find a **responseBody
 ```
 
 This response indicates that:
+
 * the job launch succeeded
 * there is a JobId
 
@@ -77,6 +81,7 @@ These are achieved with **waitForPercentOrMsec**
 Scroll down your swagger page and click on this entry and hit "Try it out".
 
 Fill in the parameters with:
+
 * your jobId from the **dispatch** step (which will be different than the one shown here "req_1edd26ec-04f2-4393-b1a2-4cb5a01b2ed0")
 * the maximum number of milliseconds to wait, we'll use 10000 (10 seconds)
 * the maximum completion percent, we'll use 100
@@ -87,7 +92,7 @@ The screen will look like this (but with your jobId):
 
 When you hit execute you will recieve back:
 
-```
+```json
 {
   "message": "operations succeeded.",
   "status": "success",
@@ -98,12 +103,14 @@ When you hit execute you will recieve back:
   }
 }
 ```
+
 These can be interpretted as:
+
 * the wait succeeded
-* the job 
-    * is 100% complete
-    * issued no status message
-    * was successful
+* the job
+  * is 100% complete
+  * issued no status message
+  * was successful
 
 ### Retrieving results
 
@@ -111,7 +118,7 @@ For a SELECT query, results are in table form.  The previous step confirmed that
 
 You will see these results, which corresponds to the table with 8 rows and 4 columns.  The calling software is responsible for parsing and displaying this JSON, using the API support tools listed on the  [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook).
 
-```
+```json
 {
   "message": "operations succeeded.",
   "table": {

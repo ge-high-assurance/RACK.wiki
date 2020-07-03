@@ -1,10 +1,11 @@
-# A RiB Example: Turnstile v1.0
+# Turnstile Model v1.0
 
 ## Turnstile System Components
 
 ![TurnstileBDD](images/TurnstileBDD.png)
 
 This block definition diagram show the basic components of the Turnstile System:
+
 * Ingate is the physical gate that is used to meter the flow of people into the venue
 * Outgate is the physical gate that counts the flow of people leaving the venue
 * CounterApplication is the software that manages the running census
@@ -15,6 +16,7 @@ This block definition diagram show the basic components of the Turnstile System:
 ![TurnstileIBD](images/TurnstileIBD.png)
 
 This internal block definition diagram show the basic flow of information in the Turnstile System:
+
 * Ingate provides a signal that has the count of the people entering the venue
 * Outgate provides a signal that has the count of the people exiting the venue
 * CounterApplication provides a signal that has the count of the people in the venue
@@ -24,6 +26,7 @@ This internal block definition diagram show the basic flow of information in the
 ![TurnstileSystemHazards](images/TurnstileSystemHazards.png)
 
 There are two hazards that have been identified in this example:
+
 * The System could crash resulting in a situation where an unknown number of persons are in the venue
 * The System could allow the venue to exceed capacity resulting in a situation
 
@@ -40,4 +43,3 @@ The Turnstile Example provides examples of testing evidence. This evidence is pr
 ## Turnstile System Software
 
 The Turnstile Example provides examples of software evidence. Example of this evidence include source files with tracing to requirements, an Executable with tracing to Build details, including object and packaging information.
-

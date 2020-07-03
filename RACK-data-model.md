@@ -1,6 +1,7 @@
-# The RACK Data Model
+# RACK Data Model
 
 ## Logical Layer Data Model
+
 The logical layer of a data model describes data in terms of the domain, in the way that users would describe their data. RACK uses a specialization of a [_semantic data model_](https://en.wikipedia.org/wiki/Semantic_data_model) called the [entity-relationship (E-R) model](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) as its conceptual model framework. In this type of data model, there are _entities_ that often have _relationships_ with other _entities_, and both the entities and relationships may have _attributes_.
 
 RACK leverages two distinct sub-classes of logical model: _provenance_ models and _structural_ models.
@@ -46,9 +47,11 @@ In this model all objects added to the system are described by a domain-specific
 The full PROV model is more expressive than we currently need for ARCOS. However, as the program progresses, we may leverage other PROV expressions. We might for example use **Roles** that describe the function that an entity played in an Activity; and **Plans** that describe a process used to guide or control an Activity.
 
 ### Structural Modeling in RACK
+
 Another part of the RACK data model deals with _structural_ relationships among entities. Systems for which ARCOS may build assurance cases are complex structures with many interoperable components. Unlike with provenance, we know of no _de facto_ standard for describing the structures we see in the ARCOS domain. Instead, we fall back on intuitive compositional relationships such as _isPartOf_.
 
 ## Physical Layer Data Model
+
 The physical layer of a data model describes how data is represented. The aim of RACK is to prevent users from needing insight into our physical layer model, instead providing APIs that operate at the logical layer. At present, RACK aims to use the [Resource Data Framework (RDF)](https://www.w3.org/RDF/) triple store model, and may in future extend to a _polystore_ model that mixes RDF with a graph database.
 
 ### Details of the RACK Logical Data Model
@@ -61,45 +64,45 @@ In the diagrams below, elements shown in tan are base PROV classes, while elemen
 
 ![AnalysisModel](images/Analysis.png)
 
-  _Analysis_ is a sub-class of ACTIVITY. Each instance of Analysis is performed by an instance of the AGENT class. Each Analysis instance produces an instance of _Analysis Report_. Analysis report is a sub-class of ENTITY. Each _Analysis Report_ instance analyzes an instance of ENTITY, and has as a result an instance of _analysis result_.
+_Analysis_ is a sub-class of ACTIVITY. Each instance of Analysis is performed by an instance of the AGENT class. Each Analysis instance produces an instance of _Analysis Report_. Analysis report is a sub-class of ENTITY. Each _Analysis Report_ instance analyzes an instance of ENTITY, and has as a result an instance of _analysis result_.
 
-  **TODO** Add screen shot of ingest templates for this portion of the data model.
-  
-  See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/ANALYSIS.sadl).
+**TODO** Add screen shot of ingest templates for this portion of the data model.
+
+See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/ANALYSIS.sadl).
 
 #### Hazards
 
 ![HazardModel](images/Hazard.png)
 
-  _Hazard_ is a sub-class of ENTITY. A Hazard instance has as its source an instance of ENTITY. _Hazard Identification_ is a sub-class of ACTIVITY. Each instance of Hazard Identification is authored by an instance of AGENT. Not shown yet in this model is the relationship class that connects the Hazard class to the Hazard Identification class.
+_Hazard_ is a sub-class of ENTITY. A Hazard instance has as its source an instance of ENTITY. _Hazard Identification_ is a sub-class of ACTIVITY. Each instance of Hazard Identification is authored by an instance of AGENT. Not shown yet in this model is the relationship class that connects the Hazard class to the Hazard Identification class.
 
-  **TODO** Add screen shot of ingest templates for this portion of the data model.
+**TODO** Add screen shot of ingest templates for this portion of the data model.
 
-  See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/HAZARD.sadl).
+See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/HAZARD.sadl).
 
 #### Requirements
 
 ![RequirementsModel](images/Requirement.png)
 
-  *Requirement* is a sub-class of ENTITY, and may represent a requirement at any level of abstraction. For example, a low-level requirements may be satisfied by a code files, while a higher-level requirement may be  satisfied by lower-level requirements. A requirement instance has a human-readable representation of the requirement it models, stored in the *text* attribute.
+*Requirement* is a sub-class of ENTITY, and may represent a requirement at any level of abstraction. For example, a low-level requirements may be satisfied by a code files, while a higher-level requirement may be  satisfied by lower-level requirements. A requirement instance has a human-readable representation of the requirement it models, stored in the *text* attribute.
 
- The **governs** relation connects requirements to entities which are the subject of the requirement. These will typically be **SYSTEM** entities.
+The **governs** relation connects requirements to entities which are the subject of the requirement. These will typically be **SYSTEM** entities.
 
- The **satisfies** relation connects requirements to higher-level requirements. These will typically be **REQUIREMENT** entities.
+The **satisfies** relation connects requirements to higher-level requirements. These will typically be **REQUIREMENT** entities.
 
- The **mitigates** relation connects requirements to the hazards being mitigated by the requirement. These will typically be **HAZARD** entities.
+The **mitigates** relation connects requirements to the hazards being mitigated by the requirement. These will typically be **HAZARD** entities.
 
- A **DATA_DICTIONARY_TERM** captures input and output elements of requirements. A human-readable representation of the term will be stored in the **text** property. These terms are linked to the requirements that use them as inputs with **consumedBy** and those that use them as outputs with **providedBy**. These terms help requirements to be linked at a finer granularity that a simple **satisfies** relation.
+A **DATA_DICTIONARY_TERM** captures input and output elements of requirements. A human-readable representation of the term will be stored in the **text** property. These terms are linked to the requirements that use them as inputs with **consumedBy** and those that use them as outputs with **providedBy**. These terms help requirements to be linked at a finer granularity that a simple **satisfies** relation.
 
- The **createdBy** relation connects requirements and data dictionary terms to the **REQUIREMENT_DEVELOPMENT** activity that generated them.
+The **createdBy** relation connects requirements and data dictionary terms to the **REQUIREMENT_DEVELOPMENT** activity that generated them.
 
- A **REQUIREMENT_DEVELOPMENT** activity tracks all of the data associated with creating one or more requirements.
+A **REQUIREMENT_DEVELOPMENT** activity tracks all of the data associated with creating one or more requirements.
 
- The **author** relation connects a requirement development activity to the authors agents.
+The **author** relation connects a requirement development activity to the authors agents.
 
- The **referenced** relation connects a requirement development activity to the source materials used in development. There currently isn't a detailed class for these materials so they would need to be represented as a generic **ENTITY**.
+The **referenced** relation connects a requirement development activity to the source materials used in development. There currently isn't a detailed class for these materials so they would need to be represented as a generic **ENTITY**.
 
- The **governedBy** relation connects a requirement development activity to the process documents guiding the development of these requirements. There currently isn't a detailed class for these materials so they would need to be represented as a generic **ENTITY**.
+The **governedBy** relation connects a requirement development activity to the process documents guiding the development of these requirements. There currently isn't a detailed class for these materials so they would need to be represented as a generic **ENTITY**.
 
 **TODO** Add screen shot of ingest templates for this portion of the data model.
 
@@ -109,24 +112,23 @@ See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RAC
 
 ![ReviewModel](images/Review.png)
 
-  A _Review_ is an ACTIVITY conducted by an _Author_ and possibly _Reviewers_, governed by a review _Process_. The subject of the _Review_ is the thing _Reviewed_.
+A _Review_ is an ACTIVITY conducted by an _Author_ and possibly _Reviewers_, governed by a review _Process_. The subject of the _Review_ is the thing _Reviewed_.
 
-  A _Review Log_ documents the _Review_ of the thing _Reviewed_, and describes the _Review Result_, which is one of several possible outcomes. Each _Review Log_ is created by a _Review_.
+A _Review Log_ documents the _Review_ of the thing _Reviewed_, and describes the _Review Result_, which is one of several possible outcomes. Each _Review Log_ is created by a _Review_.
 
 **TODO** Add screen shot of ingest templates for this portion of the data model.
-  
 
-  See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/REVIEW.sadl).
+See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/REVIEW.sadl).
 
 #### Assurance Arguments
 
-  An _Argument Package_ is comprised of _Argumentation Elements_. This part of our ontology is still in development.
+An _Argument Package_ is comprised of _Argumentation Elements_. This part of our ontology is still in development.
 
 #### Structure of Software
 
-  This part of the ontology describes the structure of the software entities for which we store evidence. This structure information is meant as a framework off which we can hang that evidence, so we can easily find relevant evidence later, during assurance case construction.
+This part of the ontology describes the structure of the software entities for which we store evidence. This structure information is meant as a framework off which we can hang that evidence, so we can easily find relevant evidence later, during assurance case construction.
 
-  Software comes in both executable and source flavors. A _Package File_ is deployable as executable and comprised of one or more _Object File_, while a _Code File_ is something from which a _Package File_ is built. A _Code File_ may satisfy _Requirements_, and is written in one or more _Languages_ (probably one, but you never know who might embed ASM code in C, for example), each possibly with a particular _Version_. A _Code File_ is created by an _Author_ AGENT.
+Software comes in both executable and source flavors. A _Package File_ is deployable as executable and comprised of one or more _Object File_, while a _Code File_ is something from which a _Package File_ is built. A _Code File_ may satisfy _Requirements_, and is written in one or more _Languages_ (probably one, but you never know who might embed ASM code in C, for example), each possibly with a particular _Version_. A _Code File_ is created by an _Author_ AGENT.
 
 The Software ontology object properties are shown in this diagram. Due to the higher complexity of this ontology the subclassing relations are hidden from the diagram and are listed below the diagram.
 
@@ -153,21 +155,21 @@ Software-specific agents will be programs that are run in the course of building
 ##### Software Activities
 
 * **COMPILE** is the activity that uses **CODE_FILE**s in order to create **OBJECT_FILE**s. This will typically be *associated* with a **COMPILER**.
-* **CODE_DEVELOPMENT** is the activity of generating **CODE_FILES** and other entities. It can be informed by processes, requirements, 
+* **CODE_DEVELOPMENT** is the activity of generating **CODE_FILES** and other entities. It can be informed by processes, requirements,
 tests, or any other entity in the ontology. This activity will be *associated* with one or more developers.
 * **CODE_GEN** is the activity of running a **CODE_GEN** to produce concrete **CODE_FILE**s.
 * **BUILD** is the activity the can include connect many other software activities into a single high-level action. Many other activities are likely to be *informed by* a build activity. This could include the whole process of code-generation, compilation, linking executables, packaging, etc.
 * **PACKAGE** is the activity that assembles any number of software executables, source files, configuration files, documentation into a distributable archive.
 
 **TODO** Add screen shot of ingest templates for this portion of the data model.
-  
-  See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/SOFTWARE.sadl).
+
+See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/SOFTWARE.sadl).
 
 #### System Structure
 
 ![SystemModel](images/System.png)
 
-A _System_ is a composable ENTITY that may be part of a larger ENTITY (also a _System). Each _System_ is produced by a _System Development_ ACTIVITY. A _System_ may require other entities to be present in order to work, and may provide entities as output. Each _System_ has _Interfaces_, each of which has _sources_ and _destinations_.
+A _System_ is a composable ENTITY that may be part of a larger ENTITY (also a System). Each _System_ is produced by a _System Development_ ACTIVITY. A _System_ may require other entities to be present in order to work, and may provide entities as output. Each _System_ has _Interfaces_, each of which has _sources_ and _destinations_.
 
 **TODO** Add screen shot of ingest templates for this portion of the data model.
 

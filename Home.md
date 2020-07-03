@@ -17,7 +17,7 @@ prepare for, obtain, install, run, and use our RACK-in-a-Box software
 appliance (RiB).  Versions of the guide corresponding to releases will
 be named appropriately and available here:
 
-- [RACK-in-a-Box User's Guide for ARCOS Performers](RACK-in-a-Box-User-Guide-V0.0) - for release V0.0
+- [RACK-in-a-Box User's Guide for ARCOS Performers](RACK-in-a-Box-User-Guide-V0.0) - for release v0.0
 
 Release v0.0 of our RACK box is primarily intended to familiarize
 ARCOS users with RACK's data model, data ingestion interface, and
@@ -47,33 +47,33 @@ enhancements for each major release of RACK.
 
 ### Release v0.0 Major Features
 
-Ontology to support
-- System structure
-- Requirements
-- Test Cases
-- Test Results
-- Hazards
+- Ontology to support
+  - System structure
+  - Requirements
+  - Test Cases
+  - Test Results
+  - Hazards
 
 ### Release v1.0 Major Features
 
 - Refinement of Release v0.0
 - Support construction of Pre-condition & Post-condition
 - Ontology to support
-   - Provenance model 
-   - Assurance case fragments (personalizable to DO-178C, DO-330 for instance)
-   - System development process (curated according to DO-178C objective tables, for instance)
-   - Confidence model (in a relationship or an entity) with ability to specify a "belief" function (avg., max., etc.)
-   - Reviews results
-   - Analysis results (requirement analysis, static code analysis (binary execution related analysis), safety analysis)
+  - Provenance model
+  - Assurance case fragments (personalizable to DO-178C, DO-330 for instance)
+  - System development process (curated according to DO-178C objective tables, for instance)
+  - Confidence model (in a relationship or an entity) with ability to specify a "belief" function (avg., max., etc.)
+  - Reviews results
+  - Analysis results (requirement analysis, static code analysis, binary execution related analysis, safety analysis)
 
 ### Release v2.0 Major Features
 
 - Refinement of Release v1.0
 - Refinement of Confidence model (in a relationship or an entity)
 - Ontology to support
-   - Analysis results (worse case execution)
-   - Formal/structured language for requirements (i.e., extracted from requirements text; at least be able to extract the data dictionary)
-   - Evolution of evidence (i.e., updated results of test case, revision of x, SysML was updated; overall, what's been changed since last date)
+  - Analysis results (worse case execution)
+  - Formal/structured language for requirements (i.e., extracted from requirements text; at least be able to extract the data dictionary)
+  - Evolution of evidence (i.e., updated results of test case, revision of x, SysML was updated; overall, what's been changed since last date)
 
 ### Release v3.0 Major Features
 

@@ -1,11 +1,12 @@
-- [Home](Home)
-- [User's Guide](RACK-in-a-Box-User-Guide-V0.0)
-- [Install a Virtual Machine RACK Box](README-VM)
-- [Install a Docker RACK Box](README-docker)
-- [Explore RACK data model](RACK-data-model)
-- [Start SPARQLGraph](SPARQLgraph-Startup)
-- [Explore TA1 SPARQLgraph Turnstile Demo](TA1-SPARQLgraph-Turnstile-Demo)
-- [Explore TA3 SPARQLgraph Turnstile Demo](TA3-SPARQLgraph-Turnstile-Demo)
-- [Explore REST API Swagger Demo](REST-API-Swagger-Demo)
-- [Explore Turnstile Example](Turnstile-Example)
-- [View RACK Predefined Queries](RACK-Predefined-Queries)
+<!-- markdownlint-disable first-line-heading -->
+- [[Home]]
+- [[RACK-in-a-Box-User-Guide-V0.0]]
+- [[README-VM]]
+- [[README-docker]]
+- [[RACK-data-model]]
+- [[Turnstile-Example]]
+- [[SPARQLgraph-Startup]]
+- [[TA1-SPARQLgraph-Turnstile-Demo]]
+- [[TA3-SPARQLgraph-Turnstile-Demo]]
+- [[REST-API-Swagger-Demo]]
+- [[RACK-Predefined-Queries]]
