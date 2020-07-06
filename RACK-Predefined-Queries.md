@@ -27,7 +27,7 @@ TA3 Trace Requirements to Tests | Recursively show all requirements which satisf
 
 ## Future Queries
 
-These are queries should be available in future versions.  All these
+These queries should be available in future versions.  All these
 queries should be able to be created with the fidelity of the current
 ontology.
 
@@ -35,7 +35,7 @@ ontology.
 
 Find all Hazards that do not have any mitigation.
 
-HAZARD <-mitigates- !ENTITY
+HAZARD <-mitigates- ENTITY
 
 ## HazardMitigations
 
