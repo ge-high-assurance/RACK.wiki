@@ -58,6 +58,7 @@ enhancements for each major release of RACK.
 
 - Refinement of Release v0.0
 - Support construction of Pre-condition & Post-condition
+- Load script
 - Ontology to support
   - Provenance model
   - Assurance case fragments (personalizable to DO-178C, DO-330 for instance)
