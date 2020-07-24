@@ -2,7 +2,12 @@ This page is where I'm dumping some of the open questions I have on the ontology
 
 # Assorted properties
 
-How do we make it easy to store arbitrary data properties in the ontology? Do we allow arbitrary string key-value pairs? Do we make the keys to be some structured type so it's clear when a new attribute is being defined and when it is being used? Do we make lots of domain-specific data properties? Data properties are good because they have native support from the tools. Open-ended properties are good because TA1/3 can easily add them with out modifying the ontology.
+* How do we make it easy to store arbitrary data properties in the ontology?
+* Do we allow arbitrary string key-value pairs?
+* Do we make the keys to be some structured type so it's clear when a new attribute is being defined and when it is being used?
+* Do we make lots of domain-specific data properties?
+* Data properties are good because they have native support from the tools.
+* Open-ended properties are good because TA1/3 can easily add them with out modifying the ontology.
 
 # Tracking origin data
 
