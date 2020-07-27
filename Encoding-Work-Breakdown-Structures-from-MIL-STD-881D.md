@@ -20,5 +20,5 @@ This process of encoding the WBS of the systems is semi-automated via an Excel f
 
 An example of the encoding from Appendix A in SADL syntax is as follows. Note the use of "uniqueIdentifier", and the use of the "partOf" relationship describes the hierarchical structure.
 
+![MIL-STD-881D.png](images/MIL-STD-881D.png)
 
-![](https://github.com/ge-high-assurance/RACK.wiki.git/images/MIL-STD-881D.png)
