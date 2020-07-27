@@ -18,7 +18,7 @@
 * Support for querying on sub-properties
 
 **Data Ingestion**
-* data ingestion script
+* [data ingestion script](Command-line-script:-rack.py)
 * script to load in nodegroups (#84)
 
 **What is Pre-loaded in RiB**
