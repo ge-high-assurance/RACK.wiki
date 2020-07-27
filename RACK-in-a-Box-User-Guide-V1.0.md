@@ -8,6 +8,7 @@
 
 **Standards**
 * DO-178C
+* [MIL-STD-881D](Encoding-Work-Breakdown-Structures-from-MIL-STD-881D.md)
 
 **Boeing Data**
 * Initial representation of Boeing requirements (do not give any specific details)
