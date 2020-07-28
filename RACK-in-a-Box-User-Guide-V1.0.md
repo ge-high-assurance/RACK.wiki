@@ -1,4 +1,4 @@
-This release includes features that are broadly categorized into the following categories: extensions to the base ontology; incorporation of standards; and automation scripts.
+This release includes features that are broadly categorized into the following categories: extensions to the base ontology; incorporation of standards; and automation scripts. Please also reference [User Guide V0.0](../RACK-in-a-Box-User-Guide-V0.0) for a comprehensive view of all RACK features.
 
 **For "Base Ontology"**
 * Classes of documents, process documents [Dan]
