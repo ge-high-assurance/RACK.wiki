@@ -31,12 +31,10 @@ the expressivity of the query language.
 As with any data model, the RACK data model can be used in many ways. Because data providers might choose
 to use the RACK data model to store data under one set of assumptions, while data consumers might choose to
 query and interpret data under another set of assumptions, it's important to make sure that the RACK data
-model is used consistently. To that end, we offer a usage guide, the [__RACK Cookbook__](RACK-Cookbook), that suggests
+model is used consistently. To that end, we will offer a usage guide, the RACK Cookbook, that recommends
 usage for common situations that we expect may appear in ARCOS.
 
-Because we will almost certainly not cover all usage models in our initial Cookbook, nor get all of the details
-for usage correct the first time around, the RACK Cookbook aims
-to be a living document. Please feel free to contact us to discuss revisions and additions you'd like to see. Thanks!
+The RACK Cookbook is still under development at this time.
 
 ## RACK Release Schedule and Upcoming Enhancements
 
