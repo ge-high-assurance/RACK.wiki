@@ -12,7 +12,8 @@
 
 **SemTK**
 * Tooltips in SparqlGraph 
-* Support for querying on sub-properties 
+* Support for querying on sub-properties
+
 These are documented on the [SemTK wiki](https://github.com/ge-semtk/semtk/wiki#semtk-semantics-toolkit)
 
 **Data Ingestion**
