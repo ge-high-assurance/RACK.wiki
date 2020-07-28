@@ -1,4 +1,4 @@
-**TBD** list of what needs to be added; please remove the item from this list when you add the associated material. The material can be added here or as a separate document that is then linked. This list was generated from the Pre-Release 1 board
+This release includes features that are broadly categorized into the following categories: extensions to the base ontology; incorporation of standards; and automation scripts.
 
 **For "Base Ontology"**
 * Classes of documents, process documents [Dan]
