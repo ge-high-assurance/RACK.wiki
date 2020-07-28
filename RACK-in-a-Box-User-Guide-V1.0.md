@@ -11,8 +11,9 @@
 * [MIL-STD-881D](Encoding-Work-Breakdown-Structures-from-MIL-STD-881D)
 
 **SemTK**
-* Tooltips in SparqlGraph [Paul]
-* Support for querying on sub-properties [Paul]
+* Tooltips in SparqlGraph 
+* Support for querying on sub-properties 
+These are documented on the [SemTK wiki](https://github.com/ge-semtk/semtk/wiki#semtk-semantics-toolkit)
 
 **Data Ingestion**
 * [data/nodegroup ingestion script](https://github.com/ge-high-assurance/RACK/wiki/Command-line-script:-rack.py) 
