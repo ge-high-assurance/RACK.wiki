@@ -15,4 +15,3 @@
 - [[Encoding-Work-Breakdown-Structures-from-MIL-STD-881D]]
 - [[Property-Notes]]
 - [[Temporal-properties]]
-

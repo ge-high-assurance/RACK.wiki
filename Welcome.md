@@ -14,7 +14,17 @@ Release v1.0 of our RACK box extends the data model with temporal properties, cl
 * DO-330
 * MIL-STD-881D
 
+## RACK Services
+
 RACK is a research-grade database providing a structured semantic data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program.  RACK provides a data ingestion interface for use by ARCOS TA1 performers, a query interface for use by ARCOS TA3 performers, and a data model browsing interface for use by all ARCOS performers.  While RACK aims to support the needs of ARCOS performers, we emphasize that RACK is research-grade software with a preliminary data model.
+
+You can upload data to be ingested into the RACK database or run queries on the RACK database using this REST endpoint:
+
+- [http://localhost:12058/swagger-ui.html](http://localhost:12058/swagger-ui.html)
+
+You also can visit the SemTK visual graphical query interface at this link too:
+
+- [SPARQLgraph](../sparqlGraph/)
 
 ## RACK User Guide and Documentation
 
@@ -25,5 +35,3 @@ You can read our RACK User's Guide for ARCOS Performers on our RACK wiki.  If yo
 You also can read an offline copy of the RACK wiki converted to a single HTML file in case you have no access to the RACK wiki:
 
 - Read the [RACK Documentation](documentation.html) now.
-
-
