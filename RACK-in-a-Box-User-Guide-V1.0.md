@@ -17,7 +17,7 @@ This release includes features that are broadly categorized into the following c
 These are documented on the [SemTK wiki](https://github.com/ge-semtk/semtk/wiki#semtk-semantics-toolkit)
 
 **Data Ingestion**
-* [data/nodegroup ingestion script](https://github.com/ge-high-assurance/RACK/wiki/Command-line-script:-rack.py) 
+* [data/nodegroup ingestion script](Command-line-script-rack.py)
 
 **Cookbook**
 * initial examples [Dave]

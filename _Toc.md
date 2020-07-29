@@ -1,6 +1,7 @@
 <!-- markdownlint-disable first-line-heading -->
 - [[Home]]
 - [[RACK-in-a-Box-User-Guide-V0.0]]
+- [[RACK-in-a-Box-User-Guide-V1.0]]
 - [[README-VM]]
 - [[README-docker]]
 - [[RACK-data-model]]
@@ -10,3 +11,5 @@
 - [[TA3-SPARQLgraph-Turnstile-Demo]]
 - [[REST-API-Swagger-Demo]]
 - [[RACK-Predefined-Queries]]
+- [[RACK-Cookbook.md]]
+- [[Command-line-script-rack.py.md]]

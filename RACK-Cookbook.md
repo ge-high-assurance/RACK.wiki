@@ -14,7 +14,7 @@ This recipe recommends how hierarchical structure of systems can be represented.
 ### Recipe 2 - Testing of System Implementation
 This recipe recommends how tests, test suites, and test resuits can be modeled. For now, we support the notions that tests are part of test suites, and that test results _use_ (rely on) tests and the components that they test. Elements shown _outside_ the green box are additional parts of the RACK data model related to, but not directly part of, testing. Note that as of this initial draft, we do not include a full recipe for the process of test development or test execution activities.
 
-![ReviewModel](images/cookboox/recipe-testing.png)
+![ReviewModel](images/cookbook/recipe-testing.png)
 
 ### Recipe 3 - High and Low Level Requirements
 This recipe recommends how low level and high level requirements can be modeled, and includes the notion of requirements specifications.
