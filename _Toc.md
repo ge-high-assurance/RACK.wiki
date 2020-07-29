@@ -11,5 +11,8 @@
 - [[TA3-SPARQLgraph-Turnstile-Demo]]
 - [[REST-API-Swagger-Demo]]
 - [[RACK-Predefined-Queries]]
-- [[RACK-Cookbook.md]]
 - [[Command-line-script-rack.py.md]]
+- [[Encoding-Work-Breakdown-Structures-from-MIL-STD-881D]]
+- [[Property-Notes]]
+- [[Temporal-properties]]
+
