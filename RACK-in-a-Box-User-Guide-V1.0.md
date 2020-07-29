@@ -4,7 +4,7 @@ This release includes features that are broadly categorized into the following c
 * Classes of documents, process documents [Dan]
 * [Addition of temporal properties](Temporal-properties)
 * Addition of functions and classes [Eric]
-* Addition of "notes" to all properties [Abha]
+* [Addition of "notes" to properties](Property "notes")
 
 **Standards**
 * DO-178C, ARP.., DO [Dan]
