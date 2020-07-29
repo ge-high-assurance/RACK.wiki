@@ -17,14 +17,13 @@ prepare for, obtain, install, run, and use our RACK-in-a-Box software
 appliance (RiB).  Versions of the guide corresponding to releases will
 be named appropriately and available here:
 
-- [RACK-in-a-Box User's Guide for ARCOS Performers](RACK-in-a-Box-User-Guide-V0.0) - for release v0.0
+- [RACK-in-a-Box User's Guide for ARCOS Performers](RACK-in-a-Box-User-Guide-V1.0) - for release v1.0
 
-Release v0.0 of our RACK box is primarily intended to familiarize
-ARCOS users with RACK's data model, data ingestion interface, and
-query interface.  A major goal of v0.0 is to solicit feedback from
-prospective users on the kind of data that should be supported in
-RACK's data model, the usability of the data ingestion interface, and
-the expressivity of the query language.
+Release v1.0 of our RACK box extends the RACK v0.0 data model with temporal properties, classes of documents, functions and classes. It also includes the addition of a number of standards:
+* ARP-4754A
+* DO-178C
+* DO-330
+* MIL-STD-881D
 
 ## RACK Cookbook
 
@@ -67,7 +66,7 @@ enhancements for each major release of RACK.
 ### Release v1.0 Major Features
 
 - Refinement of Release v0.0
-- Support construction of Pre-condition & Post-condition
+- Support for temporal properties
 - Data ingestion script
 - Ontology to support
   - Provenance model
@@ -77,6 +76,7 @@ enhancements for each major release of RACK.
 
 - Refinement of Release v1.0
 - Refinement of Confidence model (in a relationship or an entity)
+- Initial Cookbook
 - Ontology to support
   - Assurance case fragments (personalizable to DO-178C, DO-330 for instance)
   - Confidence model (in a relationship or an entity) with ability to specify a "belief" function (avg., max., etc.)
