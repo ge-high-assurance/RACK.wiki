@@ -3,7 +3,7 @@ This release includes features that are broadly categorized into the following c
 **For "Base Ontology"**
 * Classes of documents, process documents [Dan]
 * [Addition of temporal properties](Temporal-properties)
-* Addition of functions and classes [Eric]
+* [Addition of functions, classes, and other elements of software structure](Software-structure)
 * [Addition of property notes](Property-Notes)
 
 **Standards**
