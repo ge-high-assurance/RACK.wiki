@@ -28,12 +28,12 @@ Choose **Nodegroup->Load from store...** from the SPARQLgraph menu, and you will
 
 Now load a nodegroup with these steps:
 
-* click on any entry that starts with "TA3," starting with "TA3 Hazard Structure"
+* click on any entry that starts with "query"
 * hit the "OK" button
 * you may be asked to save the connection locally.  Hit "Save" to store this connection to the RACK data in your browser for use by the load dialog discussed below
 * if you are prompted with "Nodegroup is from a different SPARQL connection," choose "From file"
 
-You will see a graphical representation of the nodegroup which can be used to run a SELECT query.  After you load "TA3 Hazard Structure" your screen will look like this:
+You will see a graphical representation of the nodegroup which can be used to run a SELECT query.  After you load "query Hazard Structure" your screen will look like this:
 
 ![SPARQLgraph-hazards.png](images/SPARQLgraph-hazards.png)
 
@@ -71,4 +71,4 @@ You may select "construct" from the drop-down under the nodegroup canvas (instea
 
 ## Repeat for All Queries
 
-This process may be repeated by pulling the other TA3 queries from the nodegroup store and running them.  Descriptions of the queries is found on the [RACK Predefined Queries page](rack-predefined-queries)
+This process may be repeated by pulling the other queries from the nodegroup store and running them.  Descriptions of the queries is found on the [RACK Predefined Queries page](rack-predefined-queries)
