@@ -18,11 +18,11 @@ Release v1.0 of our RACK box extends the data model with temporal properties, cl
 
 RACK is a research-grade database providing a structured semantic data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program.  RACK provides a data ingestion interface for use by ARCOS TA1 performers, a query interface for use by ARCOS TA3 performers, and a data model browsing interface for use by all ARCOS performers.  While RACK aims to support the needs of ARCOS performers, we emphasize that RACK is research-grade software with a preliminary data model.
 
-You can upload data to be ingested into the RACK database or run queries on the RACK database using this REST endpoint:
+You can upload data to be ingested into the RACK database or run queries on the RACK database using the REST endpoints documented here:
 
-- [http://localhost:12058/swagger-ui.html](http://localhost:12058/swagger-ui.html)
+- [NodeGroupService](http://localhost:12058/swagger-ui.html) (if needed, use this host's IP address instead of localhost)
 
-You also can visit the SemTK visual graphical query interface at this link too:
+You also can visit the SemTK visual graphical query interface here too:
 
 - [SPARQLgraph](../sparqlGraph/)
 
