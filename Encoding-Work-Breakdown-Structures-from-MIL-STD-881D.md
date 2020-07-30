@@ -1,5 +1,5 @@
 # MIL-STD-881D.pdf
-One of the documents from Boeing in the first drop of 7/14/2020 is the MIL-STD-881D.pdf which provides the Work Breakdown Structure (WBS) for defense materiel systems. The systems and their WBS is provided in the Appendix and these are listed as follows.
+One of the documents from Boeing in the first drop of 7/14/2020 is the MIL-STD-881D.pdf which provides the Work Breakdown Structure (WBS) for defense material systems. The systems and their WBS is provided in the Appendix and these are listed as follows.
 * A: AIRCRAFT SYSTEMS
 * B: ELECTRONIC OR GENERIC SYSTEMS
 * C: MISSILE/ORDNANCE SYSTEMS
