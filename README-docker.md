@@ -42,7 +42,7 @@ When you know Docker is working, type the following command to get a
 Docker RACK box on your computer:
 
 ```bash
-docker pull interran/rack-box:0.1
+docker pull interran/rack-box:v1.0
 ```
 
 ## Step 3: Start your RACK box
@@ -50,7 +50,7 @@ docker pull interran/rack-box:0.1
 Now type the following command to start your own RACK box:
 
 ```bash
-docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:0.1
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:v1.0
 ```
 
 You can troubleshoot some problems by monitoring your RACK box's logs.
@@ -67,15 +67,16 @@ the container when you don't want to run your RACK box any more.
 
 ## Step 4: Visit your RACK box's welcome page
 
-Type "localhost" in your web browser's address bar, hit Enter, and you
-should see your RACK box's welcome page appear in your browser.  The
-welcome page will tell you some things you can do with your RACK box.
+Visit <http://localhost> or type "localhost" in your web browser's
+address bar, hit Enter, and you should see your RACK box's welcome
+page appear in your browser.  The welcome page will tell you some
+things you can do with your RACK box.
 
 ## Tutorial: How to save changes to your Docker RACK box
 
 Please be aware that Docker containers are designed to be
 shorter-lived than virtual machines.  A Docker image like
-interran/rack-box:0.1 is immutable and read-only.  When you type
+interran/rack-box:v1.0 is immutable and read-only.  When you type
 "docker run", you are starting up a new Docker container with a
 brand-new filesystem copied from the Docker image.  If you upload some
 data to your RACK box which makes some changes to the container's
@@ -98,7 +99,7 @@ changes with others, you can save your changes in a new immutable
 Docker image with a "docker commit" command:
 
 ```bash
-docker container commit CONTAINER my-name/rack-box:0.1
+docker container commit CONTAINER my-name/rack-box:v1.1
 ```
 
 This command will create a new Docker image containing a copy of both
