@@ -188,3 +188,21 @@ A _Test_ is an ENTITY that _Verifies_ another ENTITY (usually a _Requirement_). 
 **TODO** Add screen shot of ingest templates for this portion of the data model.
 
 See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/TESTING.sadl).
+
+#### Documents
+
+Documents are collections of ENTITYs originating from the same published artifact.
+
+* **DESCRIPTION** an ENTITY that represents a planned or actual concept, function, design or object.
+* **PLAN** an ENTITY that presents a systematic course of action for achieving a declared purpose, including when, how, and by whom specified activities are to be performed.
+* **PROCEDURE** an ENTITY that presents an ordered series of steps to perform a process, activity, or task.
+* **REPORT** an ENTITY that describes the results of activities such as investigations, observations, assessments, or test.
+* **REQUEST** an ENTITY that initiates a defined course of action or changed to fulfill a need.
+* **SPECIFICATION** an ENTITY that identifies, in a complete, precise, and verifiable manner, the requirements, design, behavior, or other expected characteristics of a system, service or process.
+* **SECTION** an ENTITY that provides a generic grouping of ENTITYs with a source document.
+
+#### Process
+
+ Process objectives describe the activities/services/strategies that will be delivered as part of implementing the program.
+
+* **OBJECTIVE** an ENTITY that identifies tasks from a process for which evidence must be provided to show that the task has been completed.
