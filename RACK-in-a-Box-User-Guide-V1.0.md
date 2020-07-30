@@ -4,6 +4,7 @@ This release includes features that are broadly categorized into the following c
 * [Addition of temporal properties](Temporal-properties)
 * [Addition of functions, classes, and other elements of software structure](Software-structure)
 * [Addition of property notes](Property-Notes)
+* [Addition of Document and Process](RACK-data-model#documents)
 
 **Standards**
 * We have incorporated the following standards: ARP-4754A, DO-178C, DO-330, MIL-STD-881D. Some of the details for MIL-STD-881D can be found in [MIL-STD-881D](Encoding-Work-Breakdown-Structures-from-MIL-STD-881D).
