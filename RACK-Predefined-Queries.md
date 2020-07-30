@@ -1,34 +1,35 @@
 # RACK Predefined Queries
+Below are tables of sample queries along with their descriptions. Structural Queries, Test Case Queries, and Test Result Queries are pre-loaded in RACK's Nodegroup store. Below that is a list of queries not pre-loaded in RACK but are supported by the current fidelity of the ontology. (RACK users can create these queries on their own). And finally, below that is a list of queries that are not supported by the fidelity of the current ontology but are ideas for inclusion in future releases.
 
 ## Structural Queries
 
 Query Name | Description
 ---------- | -----------
-TA3 System Structure | Find system component associated with the hazards
-TA3 Hazard structure| Find sources
-TA3 Interface structure | Find system source and destination for interface
-TA3 Requirement decomposition | Recursively show all requirements satisfied by an original
+query System Structure | Find system component that's part of another component
+query Hazard structure| Find system component associated with the hazards
+query Interface structure | Find system source and destination for interface
+query Requirement decomposition | Recursively show all requirements satisfied by an original
 
 ## Test Case Queries
 
 Query Name | Description
 ---------- | -----------
-TA3 Requirements with Tests | Find requirements verified by test case
-TA3 Requirements with failed test result| Find requirements with test failures
-TA3 Requirements without Tests | Find requirements without a verifying test case
-TA3 Testcase without requirement | Find any test case that doesn't verify a requirement
+query Requirements with Tests | Find requirements verified by test case
+query Requirements with failed test result| Find requirements with test failures
+query Requirements without Tests | Find requirements without a verifying test case
+query Testcase without requirement | Find any test case that doesn't verify a requirement
 
 ## Test Result Queries
 
 Query Name | Description
 ---------- | -----------
-TA3 Trace Hazards to Tests | Trace hazard down to test case
-TA3 Trace Requirements to Tests | Recursively show all requirements which satisfy and verify a test case
+query Trace Hazards to Tests | Trace hazard down to test case
+query Trace Requirements to Tests | Recursively show all requirements which satisfy and verify a test case
 
 ## Future Queries
 
-These queries should be available in future versions.  All these
-queries should be able to be created with the fidelity of the current
+These queries should be available in future RACK releases.  All these
+queries should be creatable with the fidelity of the current
 ontology.
 
 ## UnmitigatedHazards
