@@ -75,11 +75,11 @@ In SPARQLgraph:
 
 * make sure your test connection "RACK test data" is shown at the top of the Query screen
 * choose **Nodegroup->Load from store...** from the menu
-* pick the first TA1 nodegroup
+* pick the first ingest nodegroup
 
 Your dialog will look like this:
 
-![SPARQLgraph-ngstore1.png](images/SPARQLgraph-ngstore1.png)
+![SPARQLgraph-ngstore2.png](images/SPARQLgraph-ngstore2.png)
 
 Hit "OK" and you will see another dialog.
 
@@ -101,10 +101,10 @@ Using your local operating system tools and the Data folder located using the in
 
 In a final implementation of RACK, different processes and organizations will ingest a small subset of the total data.  Many will use the standard ingestion template and some will have custom templates to match their file formats.  In this example, we simulate many types of data from different sources, and each is ingested separately.
 
-To load the entire Turnstile example, locate each csv in the data directory and each TA1 nodegroup in the store:
+To load the entire Turnstile example, locate each csv in the data directory and each ingest nodegroup in the store:
 
-* nodegroup: "TA1 ingest1 system" and csv: SYSTEM.csv
-* nodegroup: "TA1 ingest2 interface" and csv: INTERFACE.csv
+* nodegroup: "ingest01 system" and csv: SYSTEM.csv
+* nodegroup: "ingest02 interface" and csv: INTERFACE.csv
 * repeat in numeric order using the csv filename indicated in the nodegroup name
 
 For each pair, repeat the steps above:
