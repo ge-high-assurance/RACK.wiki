@@ -8,6 +8,7 @@ This release includes features that are broadly categorized into the following c
 
 **Standards**
 * We have incorporated the following standards: ARP-4754A, DO-178C, DO-330, MIL-STD-881D. Some of the details for these documents can be found in [RACK Preloaded Documents](RACK-Preloaded-Documents).
+* Pre-loaded queries on this data are described in [RACK-Predefined-Queries](RACK-Predefined-Queries#specifications-queries).
 
 **SemTK**
 * Tooltips in SparqlGraph 
