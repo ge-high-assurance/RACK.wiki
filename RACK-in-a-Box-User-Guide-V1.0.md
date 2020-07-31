@@ -7,7 +7,7 @@ This release includes features that are broadly categorized into the following c
 * [Addition of Document and Process](RACK-data-model#documents)
 
 **Standards**
-* We have incorporated the following standards: ARP-4754A, DO-178C, DO-330, MIL-STD-881D. Some of the details for MIL-STD-881D can be found in [MIL-STD-881D](Encoding-Work-Breakdown-Structures-from-MIL-STD-881D).
+* We have incorporated the following standards: ARP-4754A, DO-178C, DO-330, MIL-STD-881D. Some of the details for these documents can be found in [RACK Preloaded Documents](RACK-Preloaded-Documents).
 
 **SemTK**
 * Tooltips in SparqlGraph 
