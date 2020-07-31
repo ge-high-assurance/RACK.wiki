@@ -1,18 +1,10 @@
 # Welcome to RACK-in-a-Box
 
-Our ARCOS TA2 team welcomes you to our RACK-in-a-Box software appliance.  
-
-## RACK v0.1 Release Notes
-
-Release v0.1 of our RACK box was primarily intended to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  A major goal of v0.1 was to solicit feedback from prospective users on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
+Our ARCOS TA2 team welcomes you to our RACK-in-a-Box software appliance. The goal of our releases is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface. We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
 ## RACK v1.0 Release Notes
 
-Release v1.0 of our RACK box extends the data model with temporal properties, classes of documents, functions and classes. It also includes the addition of a number of standards:
-* ARP-4754A
-* DO-178C
-* DO-330
-* MIL-STD-881D
+Release v1.0 of our RACK box extends the data model from v0.1 with temporal properties, classes of documents, functions and classes. It also includes the addition of a number of standards: ARP-4754A, DO-178C, DO-330, and MIL-STD-881D.
 
 ## RACK Services
 
