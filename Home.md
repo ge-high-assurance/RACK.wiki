@@ -65,12 +65,14 @@ enhancements for each major release of RACK.
 
 ### Release v1.0 Major Features
 
-- Refinement of Release v0.0
-- Support for temporal properties
+- Refinement of Release v0.0, with extensions to the base ontology to support
+  - Classes of documents
+  - Process documents
+  - Temporal properties on Entities and Activities
+  - Functions and classes
+- "notes" on all the properties for better usability
 - Data ingestion script
-- Ontology to support
-  - Provenance model
-  - System development process (DO-178C, DO-330, MIL-STD-881D)
+- Preload with data from standards: ARP-4754A, DO-178C, DO-330, MIL-STD-881D
 
 ### Release v2.0 Major Features
 
