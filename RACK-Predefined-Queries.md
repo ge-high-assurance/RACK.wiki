@@ -27,6 +27,13 @@ Name | Description
 query Trace Hazards to Tests | Trace hazard down to test case
 query Trace Requirements to Tests | Recursively show all requirements which satisfy and verify a test case
 
+### Specifications Queries
+
+Name | Description
+---------- | -----------
+specifications query sections | Select specifications, sections, and optionally content objectives
+specifications query meta-data | Select specifications, issue date, issuer, approver
+
 ## Future Queries
 
 These queries should be available in future RACK releases.  All these
