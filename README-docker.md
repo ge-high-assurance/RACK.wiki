@@ -72,6 +72,27 @@ address bar, hit Enter, and you should see your RACK box's welcome
 page appear in your browser.  The welcome page will tell you some
 things you can do with your RACK box.
 
+## Step 5 (optional): Allow other computers to access your RACK box
+
+If you want to allow other computers to access your RACK box, you need
+to know which IP address other computers can use to connect to your
+computer.  Suppose your computer can be reached by using the IP
+address `192.168.1.51`.  Stop/delete your container and relaunch it
+using the additional arguments `-e WEB_HOST=192.168.1.151`:
+
+```shell
+$ docker run -detach -p 22:22 -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 interran/rack-box:v1.0
+3ac84979c7fb234b75e880ba98091dde08f108d20cbab6aeab1a94c4e4ff32a7
+```
+
+Now other computers should be able to visit your RACK box's welcome
+page by typing <http://192.168.1.151> into their web browser's address
+bar.  They also should be able to visit your RACK box's SPARQLgraph
+user interface and call your RACK box's services.  If you don't set
+WEB_HOST to an IP address that both your computer and other computers
+can use, the other computers won't be able to use your SPARQLgraph
+user interface and call your RACK services.
+
 ## Tutorial: How to save changes to your Docker RACK box
 
 Please be aware that Docker containers are designed to be
