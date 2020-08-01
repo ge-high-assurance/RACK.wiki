@@ -16,15 +16,15 @@ We recommend installing these dependencies in an isolated virtual environment
 like [virtualenv](https://pypi.org/project/virtualenv/) to ensure reproducability
 of results.
 
-```
-$ virtualenv venv
-$ source venv/bin/activate
-$ pip install -r requirements.txt
+```shell
+virtualenv venv
+source venv/bin/activate
+pip install -r requirements.txt
 ```
 
 ## Usage
 
-```
+```text
 usage: rack.py [-h] [--base-url BASE_URL] [--triple-store TRIPLE_STORE]
                [--log-level LOG_LEVEL]
                {data,plumbing} ...
@@ -63,7 +63,7 @@ in the same triple store.
 
 CSV paths are resolved relative to the configuration file.
 
-```
+```text
 data-model: "http://rack001/data"
 ingestion-steps:
 - {nodegroup: "ingest01 system",    csv: "SYSTEM.csv"}
@@ -80,11 +80,11 @@ section above.
 This example populates the *Turnstile* example into a RACK in the Box instance
 running on `localhost`
 
-```
+```shell
 $ source venv/bin/activate
 (venv) $ ./rack.py data import ../models/TurnstileSystem/Data/import.yaml
 Clearing graph
-Success Update succeeded 
+Success Update succeeded
 Loading ingest01 system                 OK Records: 8       Failures: 0
 Loading ingest02 interface              OK Records: 4       Failures: 0
 Loading ingest03 hazard                 OK Records: 4       Failures: 0
@@ -111,7 +111,7 @@ Loading ingest19 compile                OK Records: 27      Failures: 0
 This example exports instances of the `SYSTEM` class from the *Turnstile*
 example from a Rack in the Box instance running on `localhost`:
 
-```
+```shell
 $ source venv/bin/activate
 (venv) $ ./rack.py data export "ingest01 system" http://rack001/data
 
@@ -132,7 +132,7 @@ OutputThread         Counter Application
 The script can automate loading a directory full of nodegroups
 indexed by a `store_data.csv` file.
 
-```
+```shell
 (venv) $ ./rack.py plumbing store-nodegroups ../../nodegroups/ingestion
 Storing nodegroups...                                       OK
 ```
@@ -141,7 +141,7 @@ It can also export nodegroups matching a regular expression
 into a directory alongside its `store_data.csv` file for future
 loads.
 
-```
+```shell
 (venv) $ mkdir outdir
 (venv) $ ./rack.py $CONFIG plumbing retrieve-nodegroups ^ingest outdir
 Retrieving nodegroups...                                    OK

@@ -1,4 +1,4 @@
-# RACK-in-a-Box User Guide
+# RACK-in-a-Box User Guide v0.0
 
 ## Introduction
 
@@ -27,10 +27,6 @@ See [instructions](README-docker) for installing RACK-in-a-Box as a Docker conta
 Explore the RACK data model [here](RACK-data-model).
 
 ## Using SPARQLgraph for Testing and Exploring
-
-<!-- Your first option for exploring RACK-in-a-Box and testing inputs and outputs may be the SPARQLgraph application described in the [installation instructions](#Installing-RACK-in-a-box-on-your-system). -->
-
-<!-- SPARQLgraph is part of the [SemTK opensource project](https://github.com/ge-semtk/semtk) and has its own [Hello world wiki page](https://github.com/ge-semtk/semtk/wiki/Hello-World-SPARQLgraph).  It is a thin web client which can be used to perform many of the REST API operations available in RACK-in-a-Box.   Most will find it useful to start with this application to test queries and input files, then move to use the REST API to integrate applications later.  Therefore, this documentation will start with walk-throughs using SPARQLgraph, and address the use of the REST API later. -->
 
 The first time you want to start up SPARQLgraph, check [SPARQLgraph-Startup](SPARQLgraph-Startup) for any setup and troubleshooting.
 

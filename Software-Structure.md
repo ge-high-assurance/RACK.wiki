@@ -1,4 +1,4 @@
-## Software Structure
+# Software Structure
 
 The ontology has been expanded to capture elements of software structure such as
 functions, variables, and classes. This part of the ontology is designed to be

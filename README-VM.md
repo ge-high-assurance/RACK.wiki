@@ -50,7 +50,7 @@ automatically.  If Hyper-V is running already, you will be able to
 install Oracle VirtualBox, start VirtualBox, and import a RACK box but
 you will get an error message when you try to start your RACK box:
 
-```
+```text
 Failed to open a session for the virtual machine rack-box.
 VMMR0_DO_NEM_INIT_VM failed: VERR_NEM_MISSING_KERNEL_API (VERR_NEM_MISSING_KERNEL_API).
 VT-x is not available (VERR_VMX_NO_VMX).
@@ -160,7 +160,7 @@ will need to run zip first to put the split zip files back together
 into an unsplit zip file, then run unzip to unpack the unsplit zip
 file:
 
-```
+```shell
 $ zip rack-box-virtualbox-v1.0.zip -s 0 --out rack-box-virtualbox-v1.0-unsplit.zip
  copying: rack-box-virtualbox-v1.0/
  copying: rack-box-virtualbox-v1.0/rack-box-disk001.vmdk
@@ -176,7 +176,7 @@ If you unzip the split zip file by mistake (don't do this) and see
 some "bad zipfile offset" messages, throw away the unpacked files and
 start over since the unpacked files won't be complete:
 
-```
+```shell
 $ unzip rack-box-virtualbox-v1.0.zip
  Archive:  rack-box-virtualbox-v1.0.zip
  warning [rack-box-virtualbox-v1.0.zip]:  zipfile claims to be last disk of a multi-part archive;
@@ -208,7 +208,7 @@ rack-box-hyperv-v1.0.z01 and rack-box-hyperv-v1.0.zip.  You will need
 to run zip first to put the split zip files back together into an
 unsplit zip file, then run unzip to unpack the unsplit zip file:
 
-```
+```shell
 $ zip rack-box-hyperv-v1.0.zip -s 0 --out rack-box-hyperv-v1.0-unsplit.zip
  copying: rack-box-hyperv-v1.0/
  copying: rack-box-hyperv-v1.0/Virtual Hard Disks/
@@ -234,7 +234,7 @@ If you unzip the split zip file by mistake (don't do this) and see
 some "bad zipfile offset" messages, throw away the unpacked files and
 start over since the unpacked files won't be complete:
 
-```
+```shell
 $ unzip rack-box-hyperv-v1.0.zip
 Archive:  rack-box-hyperv-v1.0.zip
 warning [rack-box-hyperv-v1.0.zip]:  zipfile claims to be last disk of a multi-part archive;

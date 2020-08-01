@@ -17,13 +17,14 @@ prepare for, obtain, install, run, and use our RACK-in-a-Box software
 appliance (RiB).  Versions of the guide corresponding to releases will
 be named appropriately and available here:
 
-- [RACK-in-a-Box User's Guide for ARCOS Performers](RACK-in-a-Box-User-Guide-V1.0) - for release v1.0
+- [RACK-in-a-Box User's Guide for ARCOS Performers](RACK-in-a-Box-User-Guide-v1.0) - for release v1.0
 
 Release v1.0 of our RACK box extends the RACK v0.0 data model with temporal properties, classes of documents, functions and classes. It also includes the addition of a number of standards:
-* ARP-4754A
-* DO-178C
-* DO-330
-* MIL-STD-881D
+
+- ARP-4754A
+- DO-178C
+- DO-330
+- MIL-STD-881D
 
 ## RACK Cookbook
 
@@ -92,6 +93,7 @@ enhancements for each major release of RACK.
 - TBD
 
 ### Future Release
-The following is dependent on whether or not relevant artifacts will be provided
-- Analysis results (requirement analysis, static code analysis, binary execution related analysis, safety analysis)
 
+The following is dependent on whether or not relevant artifacts will be provided
+
+- Analysis results (requirement analysis, static code analysis, binary execution related analysis, safety analysis)

@@ -33,7 +33,7 @@ test a very small "hello world" image to make sure Docker is working
 properly first.  Open a command window and type the following
 commands:
 
-```bash
+```shell
 docker pull hello-world
 docker run hello-world
 ```
@@ -41,7 +41,7 @@ docker run hello-world
 When you know Docker is working, type the following command to get a
 Docker RACK box on your computer:
 
-```bash
+```shell
 docker pull interran/rack-box:v1.0
 ```
 
@@ -49,7 +49,7 @@ docker pull interran/rack-box:v1.0
 
 Now type the following command to start your own RACK box:
 
-```bash
+```shell
 docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:v1.0
 ```
 
@@ -98,7 +98,7 @@ If you still want to save your changes more permanently or share your
 changes with others, you can save your changes in a new immutable
 Docker image with a "docker commit" command:
 
-```bash
+```shell
 docker container commit CONTAINER my-name/rack-box:v1.1
 ```
 
@@ -125,7 +125,7 @@ RACK database.
    to port 3030 in order to let you access the Fuseki server's
    administrative interface:
 
-   ```bash
+   ```shell
    apt update
    apt install -y socat
    socat tcp-listen:12080,fork,reuseaddr tcp:localhost:3030

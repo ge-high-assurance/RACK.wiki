@@ -203,6 +203,6 @@ Documents are collections of ENTITYs originating from the same published artifac
 
 #### Process
 
- Process objectives describe the activities/services/strategies that will be delivered as part of implementing the program.
+Process objectives describe the activities/services/strategies that will be delivered as part of implementing the program.
 
 * **OBJECTIVE** an ENTITY that identifies tasks from a process for which evidence must be provided to show that the task has been completed.
