@@ -206,3 +206,9 @@ Documents are collections of ENTITYs originating from the same published artifac
 Process objectives describe the activities/services/strategies that will be delivered as part of implementing the program.
 
 * **OBJECTIVE** an ENTITY that identifies tasks from a process for which evidence must be provided to show that the task has been completed.
+
+#### System Component Dependencies
+
+The ontology structure defined and the data for the Turnstile model allows for incorporating system structure including interfaces / dependencies between system components. To illustrate this, here is a visualization that shows the Turnstile system structure on which the requirements and the interfaces between system components is shown. 
+
+![TurnstileVis](images/TurnstileVis.png)
