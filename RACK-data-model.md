@@ -209,6 +209,6 @@ Process objectives describe the activities/services/strategies that will be deli
 
 #### System Component Dependencies
 
-The ontology structure defined and the data for the Turnstile model allows for incorporating system structure including interfaces / dependencies between system components. To illustrate this, here is a visualization that shows the Turnstile system structure on which the requirements and the interfaces between system components is shown. 
+The ontology structure defined and the data for the Turnstile model allows for incorporating system structure including interfaces / dependencies between system components. To illustrate this, here is a visualization that shows the Turnstile system structure on which the requirements and the interfaces between system components is also shown. 
 
 ![TurnstileVis](images/TurnstileVis.png)
