@@ -36,6 +36,14 @@ Name | Description
 specifications query sections | Select specifications, sections, and optionally content objectives
 specifications query meta-data | Select specifications, issue date, issuer, approver
 
+### Software Queries
+
+Name | Description
+---------- | -----------
+query Compilation Inputs | This query shows the inputs used in the compilation of the various executables, shared libraries, etc. in the Turnstile example.
+query Control Flow From Function  | This query takes a runtime-specified function name, and shows the functions that are called by the specified function. Try it out by entering "main" as the function name.
+query Files of a Given Format  | This query takes a runtime-specified format name, and shows all the files of that format involved in the Turnstile project. Try it out with different values like `FORMAT-ElfFile`, `FORMAT-ZipFile`, and `FORMAT-CSourceFile`.
+
 ## Future Queries
 
 These queries should be available in future RACK releases.  All these
