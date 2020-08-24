@@ -9,7 +9,7 @@ RACK features.
 * [Addition of temporal properties](Temporal-properties)
 * [Addition of functions, classes, and other elements of software structure](Software-Structure)
 * [Addition of property notes](Property-Notes)
-* [Addition of Document and Process](RACK-data-model)
+* Addition of [Document](RACK-data-model#documents) and [Process](RACK-data-model#process)
 
 ## Standards
 
