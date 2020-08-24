@@ -153,21 +153,21 @@ split zip files.
 
 If you want a VirtualBox RACK box, you will need to download [two
 files](https://github.com/ge-high-assurance/RACK/releases/): both
-rack-box-virtualbox-v1.0.z01 and rack-box-virtualbox-v1.0.zip.  You
+rack-box-virtualbox-v2.0.z01 and rack-box-virtualbox-v2.0.zip.  You
 will need to run zip first to put the split zip files back together
 into an unsplit zip file, then run unzip to unpack the unsplit zip
 file:
 
 ```shell
-$ zip rack-box-virtualbox-v1.0.zip -s 0 --out rack-box-virtualbox-v1.0-unsplit.zip
- copying: rack-box-virtualbox-v1.0/
- copying: rack-box-virtualbox-v1.0/rack-box-disk001.vmdk
- copying: rack-box-virtualbox-v1.0/rack-box.ovf
-$ unzip rack-box-virtualbox-v1.0-unsplit.zip
-Archive:  rack-box-virtualbox-v1.0-unsplit.zip
-   creating: rack-box-virtualbox-v1.0/
-  inflating: rack-box-virtualbox-v1.0/rack-box-disk001.vmdk
-  inflating: rack-box-virtualbox-v1.0/rack-box.ovf
+$ zip rack-box-virtualbox-v2.0.zip -s 0 --out rack-box-virtualbox-v2.0-unsplit.zip
+ copying: rack-box-virtualbox-v2.0/
+ copying: rack-box-virtualbox-v2.0/rack-box-disk001.vmdk
+ copying: rack-box-virtualbox-v2.0/rack-box.ovf
+$ unzip rack-box-virtualbox-v2.0-unsplit.zip
+Archive:  rack-box-virtualbox-v2.0-unsplit.zip
+   creating: rack-box-virtualbox-v2.0/
+  inflating: rack-box-virtualbox-v2.0/rack-box-disk001.vmdk
+  inflating: rack-box-virtualbox-v2.0/rack-box.ovf
 ```
 
 If you unzip the split zip file by mistake (don't do this) and see
@@ -175,15 +175,15 @@ some "bad zipfile offset" messages, throw away the unpacked files and
 start over since the unpacked files won't be complete:
 
 ```shell
-$ unzip rack-box-virtualbox-v1.0.zip
- Archive:  rack-box-virtualbox-v1.0.zip
- warning [rack-box-virtualbox-v1.0.zip]:  zipfile claims to be last disk of a multi-part archive;
+$ unzip rack-box-virtualbox-v2.0.zip
+ Archive:  rack-box-virtualbox-v2.0.zip
+ warning [rack-box-virtualbox-v2.0.zip]:  zipfile claims to be last disk of a multi-part archive;
    attempting to process anyway, assuming all parts have been concatenated
    together in order.  Expect "errors" and warnings...true multi-part support
    doesn't exist yet (coming soon).
  file #1:  bad zipfile offset (local header sig):  4
  file #2:  bad zipfile offset (local header sig):  82
-   inflating: rack-box-virtualbox-v1.0/rack-box.ovf
+   inflating: rack-box-virtualbox-v2.0/rack-box.ovf
 ```
 
 To import the RACK box into VirtualBox, perform the following steps:
@@ -191,7 +191,7 @@ To import the RACK box into VirtualBox, perform the following steps:
 1. Start VirtualBox.
 2. Click "Import" to start importing the RACK box.
 3. Tell the import wizard where to find the unpacked
-   rack-box-virtualbox-v1.0 folder.  The wizard will open the ".ovf"
+   rack-box-virtualbox-v2.0 folder.  The wizard will open the ".ovf"
    file in the folder automatically.
 4. Keep clicking through the wizard, close the wizard, and import the
    RACK box.
@@ -202,30 +202,30 @@ To import the RACK box into VirtualBox, perform the following steps:
 
 If you want a Hyper-V RACK box, you will need to download [two
 files](https://github.com/ge-high-assurance/RACK/releases/): both
-rack-box-hyperv-v1.0.z01 and rack-box-hyperv-v1.0.zip.  You will need
+rack-box-hyperv-v2.0.z01 and rack-box-hyperv-v2.0.zip.  You will need
 to run zip first to put the split zip files back together into an
 unsplit zip file, then run unzip to unpack the unsplit zip file:
 
 ```shell
-$ zip rack-box-hyperv-v1.0.zip -s 0 --out rack-box-hyperv-v1.0-unsplit.zip
- copying: rack-box-hyperv-v1.0/
- copying: rack-box-hyperv-v1.0/Virtual Hard Disks/
- copying: rack-box-hyperv-v1.0/Virtual Hard Disks/rack-box.vhdx
- copying: rack-box-hyperv-v1.0/Virtual Machines/
- copying: rack-box-hyperv-v1.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmcx
- copying: rack-box-hyperv-v1.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmgs
- copying: rack-box-hyperv-v1.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.VMRS
- copying: rack-box-hyperv-v1.0/Virtual Machines/box.xml
-$ unzip rack-box-hyperv-v1.0-unsplit.zip
-Archive:  rack-box-hyperv-v1.0-unsplit.zip
-   creating: rack-box-hyperv-v1.0/
-   creating: rack-box-hyperv-v1.0/Virtual Hard Disks/
-  inflating: rack-box-hyperv-v1.0/Virtual Hard Disks/rack-box.vhdx
-   creating: rack-box-hyperv-v1.0/Virtual Machines/
-  inflating: rack-box-hyperv-v1.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmcx
-  inflating: rack-box-hyperv-v1.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmgs
-  inflating: rack-box-hyperv-v1.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.VMRS
-  inflating: rack-box-hyperv-v1.0/Virtual Machines/box.xml
+$ zip rack-box-hyperv-v2.0.zip -s 0 --out rack-box-hyperv-v2.0-unsplit.zip
+ copying: rack-box-hyperv-v2.0/
+ copying: rack-box-hyperv-v2.0/Virtual Hard Disks/
+ copying: rack-box-hyperv-v2.0/Virtual Hard Disks/rack-box.vhdx
+ copying: rack-box-hyperv-v2.0/Virtual Machines/
+ copying: rack-box-hyperv-v2.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmcx
+ copying: rack-box-hyperv-v2.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmgs
+ copying: rack-box-hyperv-v2.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.VMRS
+ copying: rack-box-hyperv-v2.0/Virtual Machines/box.xml
+$ unzip rack-box-hyperv-v2.0-unsplit.zip
+Archive:  rack-box-hyperv-v2.0-unsplit.zip
+   creating: rack-box-hyperv-v2.0/
+   creating: rack-box-hyperv-v2.0/Virtual Hard Disks/
+  inflating: rack-box-hyperv-v2.0/Virtual Hard Disks/rack-box.vhdx
+   creating: rack-box-hyperv-v2.0/Virtual Machines/
+  inflating: rack-box-hyperv-v2.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmcx
+  inflating: rack-box-hyperv-v2.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmgs
+  inflating: rack-box-hyperv-v2.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.VMRS
+  inflating: rack-box-hyperv-v2.0/Virtual Machines/box.xml
 ```
 
 If you unzip the split zip file by mistake (don't do this) and see
@@ -233,20 +233,20 @@ some "bad zipfile offset" messages, throw away the unpacked files and
 start over since the unpacked files won't be complete:
 
 ```shell
-$ unzip rack-box-hyperv-v1.0.zip
-Archive:  rack-box-hyperv-v1.0.zip
-warning [rack-box-hyperv-v1.0.zip]:  zipfile claims to be last disk of a multi-part archive;
+$ unzip rack-box-hyperv-v2.0.zip
+Archive:  rack-box-hyperv-v2.0.zip
+warning [rack-box-hyperv-v2.0.zip]:  zipfile claims to be last disk of a multi-part archive;
   attempting to process anyway, assuming all parts have been concatenated
   together in order.  Expect "errors" and warnings...true multi-part support
   doesn't exist yet (coming soon).
 file #1:  bad zipfile offset (local header sig):  4
 file #2:  bad zipfile offset (local header sig):  78
 file #3:  bad zipfile offset (local header sig):  171
-   creating: rack-box-hyperv-v1.0/Virtual Machines/
-  inflating: rack-box-hyperv-v1.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmcx
-  inflating: rack-box-hyperv-v1.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmgs
-  inflating: rack-box-hyperv-v1.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.VMRS
-  inflating: rack-box-hyperv-v1.0/Virtual Machines/box.xml
+   creating: rack-box-hyperv-v2.0/Virtual Machines/
+  inflating: rack-box-hyperv-v2.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmcx
+  inflating: rack-box-hyperv-v2.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.vmgs
+  inflating: rack-box-hyperv-v2.0/Virtual Machines/360C03DA-24EE-43C2-95DF-CD6D83FBAB2B.VMRS
+  inflating: rack-box-hyperv-v2.0/Virtual Machines/box.xml
 ```
 
 To import the RACK box into Hyper-V Manager, perform the following
@@ -258,7 +258,7 @@ steps:
 3. In the Before You Begin section, read what this wizard can do and
    click Next.
 4. In the Locate Folder section, select the unpacked
-   rack-box-hyperv-v1.0 folder which contains the RACK Box's Virtual
+   rack-box-hyperv-v2.0 folder which contains the RACK Box's Virtual
    Hard Drives, etc.
 5. In the Select Virtual Machine section, you should see the name of
    the VM to import; click the Next button.

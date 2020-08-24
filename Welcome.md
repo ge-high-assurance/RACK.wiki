@@ -2,9 +2,17 @@
 
 Our ARCOS TA2 team welcomes you to our RACK-in-a-Box software appliance. The goal of our releases is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface. We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK v1.0 Release Notes
+## RACK v2.0 Release Notes
 
-Release v1.0 of our RACK box extends the data model from v0.1 with temporal properties, classes of documents, functions and classes. It also includes the addition of a number of standards: ARP-4754A, DO-178C, DO-330, and MIL-STD-881D.
+Release v2.0 of our RACK box refines the data model ontology from v1.0 to support:
+
+- Assurance case fragments (personalizable to DO-178C, DO-330 for instance)
+- Confidence model (in a relationship or an entity) with ability to specify a "belief" function (avg., max., etc.)
+- Analysis results (worse case execution)
+- Formal/structured language for requirements (i.e., extracted from requirements text; at least be able to extract the data dictionary)
+- Evolution of evidence (i.e., updated results of test case, revision of x, SysML was updated; overall, what's been changed since last date)
+
+We also added an initial cookbook to provide a common usage guide of the RACK data model for data providers and data consumers.
 
 ## RACK Services
 

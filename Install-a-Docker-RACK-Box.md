@@ -40,7 +40,7 @@ When you know Docker is working, type the following command to get a
 Docker RACK box on your computer:
 
 ```shell
-docker pull interran/rack-box:v1.0
+docker pull interran/rack-box:v2.0
 ```
 
 ## Step 3: Start your RACK box
@@ -48,7 +48,7 @@ docker pull interran/rack-box:v1.0
 Now type the following command to start your own RACK box:
 
 ```shell
-docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:v1.0
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:v2.0
 ```
 
 You can troubleshoot some problems by monitoring your RACK box's logs.
@@ -79,7 +79,7 @@ address `192.168.1.51`.  Stop/delete your container and relaunch it
 using the additional arguments `-e WEB_HOST=192.168.1.151`:
 
 ```shell
-$ docker run -detach -p 22:22 -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 interran/rack-box:v1.0
+$ docker run -detach -p 22:22 -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 interran/rack-box:v2.0
 3ac84979c7fb234b75e880ba98091dde08f108d20cbab6aeab1a94c4e4ff32a7
 ```
 
@@ -95,7 +95,7 @@ user interface and call your RACK services.
 
 Please be aware that Docker containers are designed to be
 shorter-lived than virtual machines.  A Docker image like
-interran/rack-box:v1.0 is immutable and read-only.  When you type
+interran/rack-box:v2.0 is immutable and read-only.  When you type
 "docker run", you are starting up a new Docker container with a
 brand-new filesystem copied from the Docker image.  If you upload some
 data to your RACK box which makes some changes to the container's
