@@ -35,20 +35,22 @@ enhancements for each major release of RACK.
 
 ### Release v2.0 Major Features
 
-- Refinement of Release v1.0
-- Refinement of Confidence model (in a relationship or an entity)
-- Initial Cookbook
-- Ontology to support
-  - Assurance case fragments (personalizable to DO-178C, DO-330 for instance)
-  - Confidence model (in a relationship or an entity) with ability to specify a "belief" function (avg., max., etc.)
-  - Analysis results (worse case execution)
-  - Formal/structured language for requirements (i.e., extracted from requirements text; at least be able to extract the data dictionary)
-  - Evolution of evidence (i.e., updated results of test case, revision of x, SysML was updated; overall, what's been changed since last date)
+- Refinement of Release v1.0, with extensions to the base ontology to support
+  - Numerical value from an analysis
+  - Precondition/Postcondition/Invariant constraints on code
+  - Evolution of evidence
+  - Ability to represent logical component on physical implementation
+  - Control flow for componenents
+- Enhancement to script for loading ontology and data into RACK
+- More pre-loaded queries for Software Structure of Turnstile example
+- Streamlined RACK Wiki
 
 ### Release v3.0 Major Features
 
 - Refinement of Release v2.0
-- TBD
+- Initial Cookbook
+- Ontology to support
+  - Assurance case fragments
 
 ### Future Release
 
