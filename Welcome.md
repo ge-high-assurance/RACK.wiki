@@ -6,13 +6,13 @@ Our ARCOS TA2 team welcomes you to our RACK-in-a-Box software appliance. The goa
 
 Release v2.0 of our RACK box refines the data model ontology from v1.0 to support:
 
-- Assurance case fragments (personalizable to DO-178C, DO-330 for instance)
-- Confidence model (in a relationship or an entity) with ability to specify a "belief" function (avg., max., etc.)
-- Analysis results (worse case execution)
-- Formal/structured language for requirements (i.e., extracted from requirements text; at least be able to extract the data dictionary)
-- Evolution of evidence (i.e., updated results of test case, revision of x, SysML was updated; overall, what's been changed since last date)
+- Numerical value from an analysis
+- Precondition/Postcondition/Invariant constraints on code
+- Evolution of evidence
+- Ability to represent logical component on physical implementation
+- Control flow for components
 
-We also added an initial cookbook to provide a common usage guide of the RACK data model for data providers and data consumers.
+We also added an initial cookbook to provide a common usage guide of the RACK data model for data providers and data consumers. (Note: Cookbook is still under construction.)
 
 ## RACK Services
 
