@@ -1,5 +1,3 @@
-# RACK-in-a-Box User Guide v1.0
-
 This release includes features that are broadly categorized into the
 following categories: extensions to the base ontology; incorporation
 of standards; and automation scripts.  Please also see [User Guide
