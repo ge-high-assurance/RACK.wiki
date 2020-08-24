@@ -40,7 +40,7 @@ enhancements for each major release of RACK.
   - Precondition/Postcondition/Invariant constraints on code
   - Evolution of evidence
   - Ability to represent logical component on physical implementation
-  - Control flow for componenents
+  - Control flow for components
 - Enhancement to script for loading ontology and data into RACK
 - More pre-loaded queries for Software Structure of Turnstile example
 - Streamlined RACK Wiki
