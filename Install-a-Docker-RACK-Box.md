@@ -1,5 +1,3 @@
-# Install a Docker RACK Box
-
 After you follow these instructions, you will be able to run a RACK
 box in a Docker container on a Linux, MacOS, or Windows computer.
 
