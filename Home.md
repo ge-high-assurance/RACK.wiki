@@ -12,7 +12,15 @@ that RACK is research-grade software with a preliminary data model. See our
 release schedule and planned features [here](Release-Schedule-and-Features).
 
 ## Installation Instructions
-RACK can run as either a [Virtual Machine](Install-a-Virtual-RACK-Box) or as a [Docker container](Install-a-Docker-RACK-Box).
+**RACK-in-a-Box** (RiB) is a fully functional version of RACK, deployable in a [Docker](https://www.docker.com/) container or as a VM. We use [containers](https://en.wikipedia.org/wiki/List_of_Linux_containers) because they allow easy deployment of packaged applications including all required libraries and dependencies, without requiring additional effort by the user to install the RACK system.
+
+RiB runs on Windows, Linux, and MacOS host platforms. We know of no significant resource requirements or version constraints (assuming that your host platform is reasonably current).
+
+Note that there are significant differences between using a Docker container and a VM. Docker containers are faster to transfer and easy to execute, but they do not conveniently allow for session state to easily be retained from one use to the next. In contrast, VM images tend to be very large and somewhat more complex to bring up, but they _do_ allow for saving state and resuming with no lost context. We provide both options. See the section on _How to Save your changes in Docker_ [here](Install-a-Docker-RACK-Box) for instructions on how to save state if you choose our Docker distribution.
+
+See [instructions](Install-a-Virtual-RACK-Box) for installing RACK-in-a-Box as a virtual machine.
+
+See [instructions](Install-a-Docker-RACK-Box) for installing RACK-in-a-Box as a Docker container.
 
 ## RACK User's Guide
 
