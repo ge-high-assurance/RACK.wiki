@@ -11,7 +11,7 @@ While RACK aims to support the needs of ARCOS performers, we emphasize
 that RACK is research-grade software with a preliminary data model.
 
 ## Installation Instructions
-RACK can run as either a [Virtual Machine](Install_RACK_VM.md) or as a [Docker container] (Install_RACK_docker.md).
+RACK can run as either a [Virtual Machine](Install-a-Virtual-RACK-Box.md) or as a [Docker container](Install-a-Docker-RACK-Box.md).
 
 ## RACK User's Guide
 
