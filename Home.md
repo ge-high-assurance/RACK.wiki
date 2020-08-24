@@ -10,6 +10,9 @@ a data model browsing interface for use by all ARCOS performers.
 While RACK aims to support the needs of ARCOS performers, we emphasize
 that RACK is research-grade software with a preliminary data model.
 
+## Installation Instructions
+RACK can run as either a [Virtual Machine](Install_RACK_VM.md) or as a [Docker container] (Install_RACK_docker.md).
+
 ## RACK User's Guide
 
 The RACK User's Guide includes (we hope) all you need to know to
