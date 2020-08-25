@@ -21,13 +21,13 @@ RACK features.
 * Tooltips in SparqlGraph
 * Support for querying on sub-properties
 
-These are documented on the [SemTK wiki](https://github.com/ge-semtk/semtk/wiki#semtk-semantics-toolkit)
+These are documented on the [SemTK wiki](https://github.com/ge-semtk/semtk/wiki#semtk-semantics-toolkit).
 
 ## Data Ingestion
 
-* [data/nodegroup ingestion script](Command-line-script-rack.py)
+* [RACK command-line interface](RACK-CLI)
 
-Note that the rack script is not included in the RACK box.  It is
+Note that the rack program is not included in the RACK box.  It is
 undergoing rapid development and can be found in the GitHub RACK
 repository
 [here](https://github.com/ge-high-assurance/RACK/tree/master/RACK-Ontology/cli).
