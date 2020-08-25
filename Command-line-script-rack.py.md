@@ -1,40 +1,101 @@
-# Ingestion Script
+# RACK CLI
 
-This python script uses the Node Execution Group REST API
-to populate data into RACK in a Box via CSV files.
+The RACK command-line interface (the `rack` program) can
 
-More documentation on the REST API is available on the
-[REST API Swagger Demo](https://github.com/ge-high-assurance/RACK/wiki/REST-API-Swagger-Demo)
-and [REST cookbook](https://github.com/ge-semtk/semtk/wiki/REST-cookbook) wiki pages.
+- [initialize](#initialize-rack-in-a-box) RACK-in-a-Box
+- [import data](#import-data) into RACK-in-a-Box from CSV files
+- [export data](#export-data) from RACK-in-a-Box to CSV files
 
-## Installing dependencies
+To do its work, the rack program uses the Node Execution Group REST
+API which is documented in the [REST API Swagger
+Demo](https://github.com/ge-high-assurance/RACK/wiki/REST-API-Swagger-Demo)
+and [REST
+cookbook](https://github.com/ge-semtk/semtk/wiki/REST-cookbook) wiki
+pages.
 
-This script requires the [semtk-python3](https://github.com/ge-semtk/semtk-python3) package
-among other requirements listed in `requirements.txt`.
+## Install dependencies
 
-We recommend installing these dependencies in an isolated virtual environment
-like [virtualenv](https://pypi.org/project/virtualenv/) to ensure reproducability
-of results.
+The rack program requires the
+[semtk-python3](https://github.com/ge-semtk/semtk-python3) package and
+other requirements listed in `requirements.txt`.
+
+We recommend installing these dependencies in an isolated virtual
+environment using [virtualenv](https://pypi.org/project/virtualenv/)
+to ensure reproducability of results.
 
 ```shell
 virtualenv venv
 source venv/bin/activate
 pip install -r requirements.txt
+python3 setup.py install
 ```
 
-## Usage
+## Initialize RACK-in-a-Box
+
+We have written a shell script called `setup-rack.sh` which will call
+the `rack` program to initialize a RACK-in-a-Box instance with the
+RACK ontology model and some default data.  It is assumed that you are
+still in the isolated Python virtual environment and running a
+RACK-in-a-Box instance in a Docker container on `localhost`.  Here is
+how to run `setup-rack.sh` and what its output may look like:
+
+```shell
+(venv) $ ./setup-rack.sh
+Clearing graph
+Success Update succeeded
+Ingesting ../OwlModels/AGENTS.owl...               OK
+Ingesting ../OwlModels/ANALYSIS.owl...             OK
+Ingesting ../OwlModels/DOCUMENT.owl...             OK
+Ingesting ../OwlModels/HAZARD.owl...               OK
+Ingesting ../OwlModels/PROCESS.owl...              OK
+Ingesting ../OwlModels/PROV-S.owl...               OK
+Ingesting ../OwlModels/REQUIREMENTS.owl...         OK
+Ingesting ../OwlModels/REVIEW.owl...               OK
+Ingesting ../OwlModels/SACM-S.owl...               OK
+Ingesting ../OwlModels/SOFTWARE.owl...             OK
+Ingesting ../OwlModels/SYSTEM.owl...               OK
+Ingesting ../OwlModels/TESTING.owl...              OK
+Storing nodegroups...                                       OK
+Storing nodegroups...                                       OK
+Clearing graph
+Success Update succeeded
+Loading ingest01 system...                         OK Records: 8       Failures: 0
+Loading ingest02 interface...                      OK Records: 4       Failures: 0
+Loading ingest03 hazard...                         OK Records: 4       Failures: 0
+Loading ingest04 requirement...                    OK Records: 22      Failures: 0
+Loading ingest05 data dict...                      OK Records: 29      Failures: 0
+Loading ingest06 test...                           OK Records: 8       Failures: 0
+Loading ingest07 test results...                   OK Records: 16      Failures: 0
+Loading ingest08 agent...                          OK Records: 1       Failures: 0
+Loading ingest09 package...                        OK Records: 3       Failures: 0
+Loading ingest10 compile...                        OK Records: 14      Failures: 0
+Loading ingest11 format...                         OK Records: 6       Failures: 0
+Loading ingest12 file...                           OK Records: 19      Failures: 0
+Loading ingest13 component...                      OK Records: 4       Failures: 0
+Ingesting ARP-4754A.owl                   OK
+Ingesting DO-178C.owl                     OK
+Ingesting DO-330.owl                      OK
+Ingesting MIL-STD-881D.owl                OK
+Ingesting MIL-STD-881D-AppxB.owl          OK
+Ingesting MIL-STD-881D-AppxD.owl          OK
+Ingesting MIL-STD-881D-AppxA.owl          OK
+Ingesting MIL-STD-881D-AppxC.owl          OK
+```
+
+## How to use the rack program
+
+The rack program accepts the following command line arguments:
 
 ```text
-usage: rack.py [-h] [--base-url BASE_URL] [--triple-store TRIPLE_STORE]
-               [--log-level LOG_LEVEL]
-               {data,plumbing} ...
+usage: rack [-h] [--base-url BASE_URL] [--triple-store TRIPLE_STORE] [--log-level LOG_LEVEL] {data,model,nodegroups} ...
 
 RACK in a Box toolkit
 
 positional arguments:
-  {data,plumbing}
+  {data,model,nodegroups}
     data                Import or export CSV data
-    plumbing            Tools for RACK developers
+    model               Interact with SemTK model
+    nodegroups          Interact with SemTK nodegroups
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -45,19 +106,20 @@ optional arguments:
                         Assign logger severity level
 ```
 
-The *base-url* overrides a localhost installation of RACK in a Box.
+The *BASE_URL* argument overrides the default URL used to find the
+locally running RACK-in-a-Box instance; it allows the rack program to
+contact a remote RACK-in-a-Box instance instead.
 
-The *triple-store* URL argument overrides the default RACK in a Box triple-store URL.
-
-The *data-graph* URL argument overrides the data-set identifier specified in the configuration file.
+The *TRIPLE_STORE* URL argument overrides the default URL used to find
+the RACK-in-a-Box's triple-store.
 
 ## Configuration file format
 
-The import configuration files are YAML files that specify the target *data-graph*
-and *ingestion-steps*.
+The import configuration files are YAML files that specify the target
+*data-graph* and *ingestion-steps*.
 
-*data-graph* is a graph identifier URL. This URL allows multiple datasets to be stored
-in the same triple store.
+*data-graph* is a graph identifier URL. This URL allows multiple
+datasets to be stored in the same triple store.
 
 *ingestion-steps* is a list of pairs of *nodegroup id* and *CSV path*.
 
@@ -72,17 +134,17 @@ ingestion-steps:
 
 ## Example invocation
 
-These examples uses the virtual environment as defined in the *Installing Dependencies*
-section above.
+These examples uses the virtual environment as defined in the
+*Installing Dependencies* section above.
 
-### Import
+### Import data
 
-This example populates the *Turnstile* example into a RACK in the Box instance
-running on `localhost`
+This example populates the *Turnstile* example into a RACK-in-a-Box
+instance running in a Docker container on `localhost`:
 
 ```shell
 $ source venv/bin/activate
-(venv) $ ./rack.py data import ../models/TurnstileSystem/Data/import.yaml
+(venv) $ rack data import ../models/TurnstileSystem/Data/import.yaml
 Clearing graph
 Success Update succeeded
 Loading ingest01 system                 OK Records: 8       Failures: 0
@@ -106,14 +168,15 @@ Loading ingest18 package file           OK Records: 1       Failures: 0
 Loading ingest19 compile                OK Records: 27      Failures: 0
 ```
 
-### Export
+### Export data
 
-This example exports instances of the `SYSTEM` class from the *Turnstile*
-example from a Rack in the Box instance running on `localhost`:
+This example exports instances of the `SYSTEM` class from the
+*Turnstile* example from a Rack-in-a-Box instance running in a Docker
+container on `localhost`:
 
 ```shell
 $ source venv/bin/activate
-(venv) $ ./rack.py data export "ingest01 system" http://rack001/data
+(venv) $ rack data export "ingest01 system" http://rack001/data
 
 uniqueIdentifier     uniqueIdentifier_parent
 -------------------  -------------------------
@@ -127,13 +190,17 @@ Out Gate             TurnStileSystem
 OutputThread         Counter Application
 ```
 
-### Updating nodegroups
+See `rack data export --help` for options, including different export
+formats (such as CSV), emitting to a file, and omitting the header
+row.
+
+### Update nodegroups
 
 The script can automate loading a directory full of nodegroups
 indexed by a `store_data.csv` file.
 
 ```shell
-(venv) $ ./rack.py plumbing store-nodegroups ../../nodegroups/ingestion
+(venv) $ rack nodegroups import ../../nodegroups/ingestion
 Storing nodegroups...                                       OK
 ```
 
@@ -143,6 +210,6 @@ loads.
 
 ```shell
 (venv) $ mkdir outdir
-(venv) $ ./rack.py $CONFIG plumbing retrieve-nodegroups ^ingest outdir
+(venv) $ rack nodegroups export ^ingest outdir
 Retrieving nodegroups...                                    OK
 ```
