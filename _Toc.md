@@ -7,7 +7,7 @@
 - [[RACK-in-a-Box-User-Guide-v1.0]]
 - [[RACK-in-a-Box-User-Guide-v0.0]]
 - [[RACK-Cookbook]]
-- [[RACK-data-model]]
+- [[RACK-Data-Model]]
 - [[Turnstile-Example]]
 - [[SPARQLgraph-Startup]]
 - [[TA1-SPARQLgraph-Turnstile-Demo]]

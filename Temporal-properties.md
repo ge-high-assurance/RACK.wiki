@@ -1,5 +1,3 @@
-# Temporal properties
-
 The ontology has been expanded with temporal properties on *entities* and *activities*. These properties are optional. Entities now support a `generatedAtTime` and `invalidatedAtTime`. Activities now support `startedAtTime` and `endedAtTime`.
 
 It is important to note that these temporal properties are not metadata. They record information about the world being modeled. These properties do not tell us when data was added or removed from the database itself.

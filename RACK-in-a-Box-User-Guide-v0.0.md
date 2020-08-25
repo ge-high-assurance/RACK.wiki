@@ -11,7 +11,7 @@ This User Guide describes
 
 ## RACK Data Model
 
-Explore the RACK data model [here](RACK-data-model).
+Explore the RACK data model [here](RACK-Data-Model).
 
 ## Using SPARQLgraph for Testing and Exploring
 
@@ -41,7 +41,7 @@ The REST cookbook contains links to python and javascript examples.
 
 ### Try out the REST API
 
-To learn more, you may want to try out this [REST API Swagger Demo](rest-api-swagger-demo).
+To learn more, you may want to try out this [REST API Swagger Demo](REST-API-Swagger-Demo).
 
 ## Example Data and Query Set
 

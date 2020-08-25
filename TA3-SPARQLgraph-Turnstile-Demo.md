@@ -1,5 +1,3 @@
-# TA3 SPARQLgraph Turnstile Demo
-
 This demo will show you how to run queries against the Turnstile demo.
 
 Before diving into this demo, you may want to spend some time with the [Hello World SPARQLgraph](https://github.com/ge-semtk/semtk/wiki/Hello-World-SPARQLgraph) demo to get a general sense of how SPARQLgraph interacts with a triplestore.
@@ -71,4 +69,6 @@ You may select "construct" from the drop-down under the nodegroup canvas (instea
 
 ## Repeat for All Queries
 
-This process may be repeated by pulling the other queries from the nodegroup store and running them.  Descriptions of the queries is found on the [RACK Predefined Queries page](rack-predefined-queries)
+This process may be repeated by pulling the other queries from the
+nodegroup store and running them.  Descriptions of the queries is
+found in the [RACK Predefined Queries](RACK-Predefined-Queries) page.

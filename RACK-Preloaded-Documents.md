@@ -1,5 +1,3 @@
-# RACK Preloaded Documents
-
 ## MIL-STD-881D
 
 One of the documents from Boeing in the first drop of 7/14/2020 is the MIL-STD-881D.pdf which provides the Work Breakdown Structure (WBS) for defense material systems. The systems and their WBS is provided in the Appendix and these are listed as follows.

@@ -1,5 +1,3 @@
-# TA1 SPARQLgraph Turnstile Demo
-
 This demo will show you how to
 
 * set up a connection using the RACK model graph and your own data graph
@@ -115,7 +113,7 @@ For each pair, repeat the steps above:
 * drag the CSV
 * hit import
 
-When you have completed the load, you may wish to try the [TA3 SPARQLgraph Turnstile Demo](ta3-sparqlgraph-turnstile-demo) to query data.
+When you have completed the load, you may wish to try the [TA3 SPARQLgraph Turnstile Demo](TA3-SPARQLgraph-Turnstile-Demo) to query data.
 
 ### Script loads
 
