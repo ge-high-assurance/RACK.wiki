@@ -12,6 +12,7 @@ that RACK is research-grade software with a preliminary data model. See our
 release schedule and planned features [here](Release-Schedule-and-Features).
 
 ## Installation Instructions
+
 **RACK-in-a-Box** (RiB) is a fully functional version of RACK, deployable in a [Docker](https://www.docker.com/) container or as a VM. We use [containers](https://en.wikipedia.org/wiki/List_of_Linux_containers) because they allow easy deployment of packaged applications including all required libraries and dependencies, without requiring additional effort by the user to install the RACK system.
 
 RiB runs on Windows, Linux, and MacOS host platforms. We know of no significant resource requirements or version constraints (assuming that your host platform is reasonably current).
