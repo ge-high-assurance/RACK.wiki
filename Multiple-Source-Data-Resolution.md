@@ -17,7 +17,7 @@ _NOTE: THINGs is used to generically as it talk about the RACK data from multipl
       * Nav System IO 
       * Input / Output
 1. The resolution association between source materials can be provided by the user at a class level.
-  * The fact that HLR Doc has references to SLRs that are defined in the SLR Doc can be provided by the user. A unique relationship for each SLR in the HLR Doc to the associated SLR in the SLR Doc will not be provided.
+    * The fact that HLR Doc has references to SLRs that are defined in the SLR Doc can be provided by the user. A unique relationship for each SLR in the HLR Doc to the associated SLR in the SLR Doc will not be provided.
 1. Source Materials must be allowed to be ingested one at a time.
 1. Order of Ingestion of source materials must be independent.
 1. Each THING will have a single prime source that will be identifiable.
