@@ -28,7 +28,8 @@ _NOTE: THINGs is used to generically as it talk about the RACK data from multipl
   * Scalable – Ingestion should be work on both large and small data sets.
   * Transparency- Users should be able to identify when ingestion was successful and any errors should be made apparent to the user with actionable error messages to help the user correction the error.
 
-# Uses Cases
+# Use Cases
+
 
 # Approach
 
