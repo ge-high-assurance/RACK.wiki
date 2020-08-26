@@ -1,3 +1,4 @@
+Some of the issues listed here are of minor nature that can be addressed in next release.
 * The 2nd column header in "query Control Flow From Function" is incorrect. It currently shows as "generatedAtTime".
 * The query "query System Structure" 
     * returns "partOf" relationship for Turnstile as well as from MIL-STD-881D. The query can be constrained to Turnstile system before running it. Should we add this as a note somewhere?
