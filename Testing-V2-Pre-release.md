@@ -1,1 +1,5 @@
-The 2nd column header in "query Control Flow From Function" is incorrect. It currently shows as "generatedAtTime".
+* The 2nd column header in "query Control Flow From Function" is incorrect. It currently shows as "generatedAtTime".
+* The query "query System Structure" 
+    * returns "partOf" relationship for Turnstile as well as from MIL-STD-881D. The query can be constrained to Turnstile system before running it. Should we add this as a note somewhere?
+    * The description for this query in "Nodegroup" is "Find system component associated with the hazards" which is not correct. 
+    * For future: we may add another query that indeed does "Find system component associated with the hazards"
