@@ -30,6 +30,11 @@ _NOTE: THINGs is used to generically as it talk about the RACK data from multipl
 
 # Use Cases
 
+   User Ingests THINGs identified from a document (Doc1), this document references a THINGs that are sourced from a different document (Doc2). Doc2 has been previously ingested and all references in Doc1 can be match to the THINGs in Doc2.
+
+   User Ingests THINGs identified from a document (Doc1), this document references a THINGs that are sourced from a different document (Doc2). Doc2 has been not been previously ingested and references in Doc1 are to not yet defined THINGs.
+
+   User Ingests THINGs identified from a document (Doc1), this document references a THINGs that are sourced from a different document (Doc2). Doc2 has been been previously ingested and some references in Doc1 can be matched to THINGs in Doc2; some references are not found and these references in Doc1 are to not yet defined THINGs.
 
 # Approach
 
