@@ -1,7 +1,7 @@
 # Problem Statement
-Ingestion of RACK data (THINGs) for multiple sources results in the need for an automated method to resolve data from multiple sources into a single coherent model. THINGs is used to generically as it talk about the RACK data from multiple sources as that is the base class from the ontology. 
+Ingestion of RACK data (THINGs) for multiple sources results in the need for an automated method to resolve data from multiple sources into a single coherent model. 
 
-_While most conversations on this topic have centered around ENTITYs, the same issues could apply to a AGENT or ACTIVITY. As a result the common class of THING is used within this document_
+_NOTE: THINGs is used to generically as it talk about the RACK data from multiple sources as that is the base class from the ontology. While most conversations on this topic have centered around ENTITYs, the same issues could apply to a AGENT or ACTIVITY. As a result the common class of THING is used within this document_
 
 # Assumptions
 1. Source Material are typical “Engineering” type documents
@@ -27,6 +27,8 @@ _While most conversations on this topic have centered around ENTITYs, the same i
   * Speed- Ingestion should be responsive (seconds to minutes, not hours) . 
   * Scalable – Ingestion should be work on both large and small data sets.
   * Transparency- Users should be able to identify when ingestion was successful and any errors should be made apparent to the user with actionable error messages to help the user correction the error.
+
+# Uses Cases
 
 # Approach
 
