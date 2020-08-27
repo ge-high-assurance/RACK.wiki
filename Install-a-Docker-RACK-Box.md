@@ -118,7 +118,7 @@ changes with others, you can save your changes in a new immutable
 Docker image with a "docker commit" command:
 
 ```shell
-docker container commit CONTAINER my-name/rack-box:v1.1
+docker container commit CONTAINER my-name/rack-box:v2.0
 ```
 
 This command will create a new Docker image containing a copy of both
