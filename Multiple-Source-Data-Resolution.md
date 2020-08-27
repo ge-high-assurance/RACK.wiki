@@ -92,3 +92,173 @@ B_REF_A_1.1 is a EXTERN.
 A_REF_B_1.2 definedBy B_1.2.
 B_REF_A_1.1 definedBy A_1.1.
 ```
+
+# A Candidate Approach: identifying external references via rule definition
+
+The approach shown would vary as it not require any additional information to be included for each THING at ingestion (although that could be done if desired). Rather the user defines rule about certain aspects of the ontology and use semantic reasoning based on those rules to include additional information into the semantic model on at ingestion. I have been testing this out using SADL, but other ways of rule definition may be possible. The rule definition is the tricky part, but would get considerably easier if with sub-classing (i.e. `HLR is a type of REQUIREMENT`). I created separate files just to make it easier to she how the different parts would be broken up.
+
+
+First the Base ontology.
+```
+uri "http://MultipleSourceDataResolution/BaseOnt".
+// These get defined first
+
+THING is a class
+	described by identifier with values of type string
+	described by isPrimal with values of type boolean,
+	described by definedBy with values of type THING.
+
+
+TREE is a type of THING
+  described by parent with values of type TREE
+  described by mentions with values of type THING.
+```
+
+Next the two source files:
+```
+uri "http://MultipleSourceDataResolution/File1".
+import "http://MultipleSourceDataResolution/BaseOnt".
+
+A_1 is a TREE.
+A_1.1 is a TREE with parent A_1 with mentions A_2. // internal mentions can be direct
+A_1.2 is a TREE with parent A_1 with mentions A_REF_B_1.2. // external mentions use an EXTERN
+A_2 is a TREE.
+A_REF_B_1.2 is a TREE.
+```
+```
+uri "http://MultipleSourceDataResolution/File2".
+import "http://MultipleSourceDataResolution/BaseOnt".
+
+B_1 is a TREE.
+B_1.1 is a TREE with parent B_1 with mentions B_REF_A_1.1. // cyclic references between A and B
+B_1.2 is a TREE with parent B_1.
+B_REF_A_1.1 is a TREE.
+```
+Finally the rule definitions:
+```
+uri "http://MultipleSourceDataResolution/IngestionRules".
+import "http://MultipleSourceDataResolution/File1".
+import "http://MultipleSourceDataResolution/File2".
+
+/* First define a rule for identifying which TREE should be the Prime
+   in this case the fact that it is related to a parent TREE is used 
+   as the indication that this is the "Prime" tree */
+   
+Rule Primalcy:
+	given
+		t1 is a TREE and
+		t2 is a TREE
+	if 
+		parent of t1 is t2
+	then
+		isPrimal of t1 is true.
+```
+This inference can be shown by the following (and selecting SADL->Test Model)
+```	
+Print:"======== Identify All Trees ========".		
+Ask:
+	select t
+	where
+		t is a TREE .
+		
+Print:"======== Identify Prime Trees ========".		
+Ask:
+	select t
+	where
+		t is a TREE and
+		isPrimal of t is true.
+```
+the resulting output is:
+```
+======== Identify All Trees ========
+Query: select ?t where {?t <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://MultipleSourceDataResolution/BaseOnt#TREE>}
+     "t"
+     "B_REF_A_1.1"
+     "B_1.2"
+     "B_1.1"
+     "B_1"
+     "A_REF_B_1.2"
+     "A_2"
+     "A_1.2"
+     "A_1.1"
+     "A_1"
+======== Identify Prime Trees ========
+Query: select ?t where {?t <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://MultipleSourceDataResolution/BaseOnt#TREE> . ?t <http://MultipleSourceDataResolution/BaseOnt#isPrimal> 'true'^^<http://www.w3.org/2001/XMLSchema#boolean>}
+     "t"
+     "B_1.2"
+     "B_1.1"
+     "A_1.2"
+     "A_1.1"
+```
+
+While you can include "definedBy" as you did just including the relations as new explicit relationships (had to use a new file so I could import from both File1 and File2 with avoiding a circular reference)
+```
+uri "http://MultipleSourceDataResolution/ExpilictDefinitions".
+import "http://MultipleSourceDataResolution/File1".
+import "http://MultipleSourceDataResolution/File2".
+
+A_REF_B_1.2 has definedBy B_1.2.
+B_REF_A_1.1 has definedBy A_1.1.
+```
+
+I would rather use the identifier property to define a new rule. First identifier need to be created by appending identifier data to the File1 and File2.
+
+```
+A_1 has identifier "A_1".
+A_1.1 has identifier "A_1.1".
+A_1.2 has identifier "A_1.2".
+A_2 has identifier "A2".
+A_REF_B_1.2 has identifier "B1.2".
+```
+
+```
+B_1 has identifier "B_1".
+B_1.1 has identifier "B_1.1".
+B_1.2 has identifier "B_1.2".
+B_REF_A_1.1 has identifier "A_1.2".
+```
+Now this identifier data can be used to create an inference rule for "definedBy" property in the ingestion rules file.
+```
+Rule DefinedBy:
+	given 
+		t1 is a TREE and
+		t2 is a TREE
+	if 
+		identifier of t1 is identifier of t2 and
+		isPrimal of t1 is true
+	then
+		definedBy of t2 is t1.
+		
+Print:"======== Identify Related Trees ========".		
+Ask:
+	select Reference, Original
+	where
+		Reference is a TREE and
+		Original is a TREE and
+		Reference != Original and
+		definedBy of Reference is Original.
+```
+This query now results in the finding of the correct relationships
+```
+======== Identify Related Trees ========
+Query: select ?Reference ?Original where {?Reference <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://MultipleSourceDataResolution/BaseOnt#TREE> . ?Original <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://MultipleSourceDataResolution/BaseOnt#TREE> . ?Reference <http://MultipleSourceDataResolution/BaseOnt#definedBy> ?Original . FILTER (?Reference != ?Original)}
+     "Reference","Original"
+     "B_REF_A_1.1","A_1.2"
+     "A_REF_B_1.2","B_1.2"
+```
+My though with this is you could also add ingestion reports to find things like a unresolved references:
+lets say for example you have a slight change in your identifer for one of the reference TREEs:
+```
+B_REF_A_1.1 has identifier "A1.2".
+```
+This now is not found with the from before:
+```
+======== Identify Related Trees ========
+Query: select ?Reference ?Original where {?Reference <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://MultipleSourceDataResolution/BaseOnt#TREE> . ?Original <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://MultipleSourceDataResolution/BaseOnt#TREE> . ?Reference <http://MultipleSourceDataResolution/BaseOnt#definedBy> ?Original . FILTER (?Reference != ?Original)}
+     "Reference","Original"
+     "A_REF_B_1.2","B_1.2"
+```
+You should also be able to write a query for finding unmatched references:
+```
+TODO: Need to talk with Abha to figure out how to do the query
+```
