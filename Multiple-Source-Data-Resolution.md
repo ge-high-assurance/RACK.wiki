@@ -95,10 +95,9 @@ B_REF_A_1.1 definedBy A_1.1.
 
 # A Candidate Approach: identifying external references via rule definition
 
-The approach shown would vary as it not require any additional information to be included for each THING at ingestion (although that could be done if desired). Rather the user defines rule about certain aspects of the ontology and use semantic reasoning based on those rules to include additional information into the semantic model on at ingestion. I have been testing this out using SADL, but other ways of rule definition may be possible. The rule definition is the tricky part, but would get considerably easier if with sub-classing (i.e. `HLR is a type of REQUIREMENT`). I created separate files just to make it easier to she how the different parts would be broken up.
+The approach shown would vary as it not require any additional information to be included for each THING at ingestion (although that could be done if desired). Rather the user defines rule about certain aspects of the ontology and use semantic reasoning based on those rules to include additional information into the semantic model on at ingestion. This would also not preclude the used from just using the explicit definition of the referencing properties if desired. This same general approach could be used infer additional information, allowing for the creation of simpler queries. An example of this would be related to DO-178C objectives.  You could have some rule-based inferences that would allows you to identify if an objective has been satisfied (i.e. all requirements have verification associated with them), you could also have a rule to determine if the verification was satisfied with independence. The benefit to using the inference is that you could have multiple discrete rules (i.e. one for testing, one for inspection, one for analysis) that could be "merged" into a single property (to indicate that the verification objective has been meet). I believe that SADL even has provisions for explaining how the rule was got applied, which may or may not be of use when trying to explain to a reviewer or auditor how you satisfied the objective, or to the development team to indicate why they have not yet met the objective.
 
-
-First the Base ontology.
+I have been testing this out using SADL, but other ways of rule definition may be possible. The rule definition is the tricky part, but would get considerably easier if with sub-classing (i.e. `HLR is a type of REQUIREMENT`). I created separate files just to make it easier to see how the different parts would be broken up. First the Base ontology.
 ```
 uri "http://MultipleSourceDataResolution/BaseOnt".
 // These get defined first
@@ -121,7 +120,9 @@ import "http://MultipleSourceDataResolution/BaseOnt".
 
 A_1 is a TREE.
 A_1.1 is a TREE with parent A_1 with mentions A_2. // internal mentions can be direct
-A_1.2 is a TREE with parent A_1 with mentions A_REF_B_1.2. // external mentions use an EXTERN
+A_1.2 is a TREE with parent A_1 with mentions A_REF_B_1.2. 
+/* external mentions use an item that is ultimately coming from a different 
+file but at this point it is just another TREE as far as the ingestion is concerned.*/
 A_2 is a TREE.
 A_REF_B_1.2 is a TREE.
 ```
@@ -132,7 +133,7 @@ import "http://MultipleSourceDataResolution/BaseOnt".
 B_1 is a TREE.
 B_1.1 is a TREE with parent B_1 with mentions B_REF_A_1.1. // cyclic references between A and B
 B_1.2 is a TREE with parent B_1.
-B_REF_A_1.1 is a TREE.
+B_REF_A_1.1 is a TREE. // another reference back to an entity in the first file.
 ```
 Finally the rule definitions:
 ```
@@ -140,11 +141,12 @@ uri "http://MultipleSourceDataResolution/IngestionRules".
 import "http://MultipleSourceDataResolution/File1".
 import "http://MultipleSourceDataResolution/File2".
 
-/* First define a rule for identifying which TREE should be the Prime
+/* The rule for identifying which TREE should be the Prime,
    in this case the fact that it is related to a parent TREE is used 
-   as the indication that this is the "Prime" tree */
+   as the indication that this is the "Prime" tree. While not necessary 
+   the best this works for this demonstration*/
    
-Rule Primalcy:
+Rule Primacy:
 	given
 		t1 is a TREE and
 		t2 is a TREE
@@ -251,7 +253,7 @@ lets say for example you have a slight change in your identifer for one of the r
 ```
 B_REF_A_1.1 has identifier "A1.2".
 ```
-This now is not found with the from before:
+This now is not found with the results from the query before:
 ```
 ======== Identify Related Trees ========
 Query: select ?Reference ?Original where {?Reference <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://MultipleSourceDataResolution/BaseOnt#TREE> . ?Original <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://MultipleSourceDataResolution/BaseOnt#TREE> . ?Reference <http://MultipleSourceDataResolution/BaseOnt#definedBy> ?Original . FILTER (?Reference != ?Original)}
@@ -260,5 +262,5 @@ Query: select ?Reference ?Original where {?Reference <http://www.w3.org/1999/02/
 ```
 You should also be able to write a query for finding unmatched references:
 ```
-TODO: Need to talk with Abha to figure out how to do the query
+TODO: Need to talk finish figuring out how to do the query. 
 ```
