@@ -93,6 +93,57 @@ A_REF_B_1.2 definedBy B_1.2.
 B_REF_A_1.1 definedBy A_1.1.
 ```
 
+This approach has an additional benefit that external definitions can form more complex graphs themselves. This extra information can better enable us to resolve external entities as we can capture expected relationships of the external things
+
+In the example below we take advantage of a pattern seen in the Boeing data where external document references are declared at the top of the document. It would be easy to establish that all of a particular kind of item came from a particular externally defined but unresolved document.
+
+```
+uri "http://glguy.net/extern-references" alias REFS version "1".
+
+// Minimal ontology
+
+THING is a class.
+
+DOCUMENT is a type of THING
+  described by hadContent with values of type THING.
+
+NODE is a type of THING
+  described by mentions with values of type THING.
+
+EXTERN is a class
+  described by definedBy with values of type THING.  
+
+// Thing A gets ingested on its own
+
+TEST_DOCUMENT_A is a DOCUMENT hadContent TEST_A.
+TEST_A is a NODE mentions SOME_REQUIREMENT_1.
+TEST_B is a NODE mentions SOME_REQUIREMENT_2.
+
+// Document declares that it refers to a particular requirements document
+// We can declare a subgraph of everything we know about the external fragments
+// which could help us to resolve them later.
+SOME_REQ_DOCUMENT_B is a DOCUMENT.
+SOME_REQ_DOCUMENT_B is an EXTERN.
+SOME_REQ_DOCUMENT_B hadContent SOME_REQUIREMENT_1 hadContent SOME_REQUIREMENT_2.
+SOME_REQUIREMENT_1 is a NODE.
+SOME_REQUIREMENT_1 is an EXTERN.
+SOME_REQUIREMENT_2 is a NODE.
+SOME_REQUIREMENT_2 is a EXTERN.
+
+// Later document B gets ingested on its own
+
+REQ_DOCUMENT_B is a DOCUMENT
+  hadContent REQUIREMENT_1
+  hadContent REQUIREMENT_2.
+REQUIREMENT_1 is a NODE.
+REQUIREMENT_2 is a NODE.
+
+// Entity resolution links A and B together aided by the
+//fact that both should come from the same document
+SOME_REQUIREMENT_1 definedBy REQUIREMENT_1.
+SOME_REQUIREMENT_2 definedBy REQUIREMENT_2.
+```
+
 # A Candidate Approach: identifying external references via rule definition
 
 The approach shown would vary as it not require any additional information to be included for each THING at ingestion (although that could be done if desired). Rather the user defines rule about certain aspects of the ontology and use semantic reasoning based on those rules to include additional information into the semantic model on at ingestion. This would also not preclude the used from just using the explicit definition of the referencing properties if desired. This same general approach could be used infer additional information, allowing for the creation of simpler queries. An example of this would be related to DO-178C objectives.  You could have some rule-based inferences that would allows you to identify if an objective has been satisfied (i.e. all requirements have verification associated with them), you could also have a rule to determine if the verification was satisfied with independence. The benefit to using the inference is that you could have multiple discrete rules (i.e. one for testing, one for inspection, one for analysis) that could be "merged" into a single property (to indicate that the verification objective has been meet). I believe that SADL even has provisions for explaining how the rule was got applied, which may or may not be of use when trying to explain to a reviewer or auditor how you satisfied the objective, or to the development team to indicate why they have not yet met the objective.
