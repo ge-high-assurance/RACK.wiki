@@ -321,3 +321,22 @@ Ask:
 		isPrimal of Reference is false and
 		definedBy of Reference is not known.
 ```
+This should result in the following results:
+```
+======== Identify Unresolved Trees ========
+Query: select ?Reference where {?Reference <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://MultipleSourceDataResolution/BaseOnt#TREE> 
+. ?Reference <http://MultipleSourceDataResolution/BaseOnt#isPrimal> 'false'^^<http://www.w3.org/2001/XMLSchema#boolean> 
+. OPTIONAL {?Reference <http://MultipleSourceDataResolution/BaseOnt#definedBy> ?v1} . FILTER (!bound(?v1))}
+     "Reference"
+     "B_REF_A_1.1"
+     "B_1"
+     "A_2"
+     "A_1"
+```
+
+Note there is a SADL bug for translating this query, but this can be corrected by using a corrected sparql:
+```
+Ask:"select ?Reference where {?Reference <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://MultipleSourceDataResolution/BaseOnt#TREE> 
+. ?Reference <http://MultipleSourceDataResolution/BaseOnt#isPrimal> 'false'^^<http://www.w3.org/2001/XMLSchema#boolean> 
+. OPTIONAL {?Reference <http://MultipleSourceDataResolution/BaseOnt#definedBy> ?v1} . FILTER (!bound(?v1))}".
+```
