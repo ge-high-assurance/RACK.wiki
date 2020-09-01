@@ -313,5 +313,11 @@ Query: select ?Reference ?Original where {?Reference <http://www.w3.org/1999/02/
 ```
 You should also be able to write a query for finding unmatched references:
 ```
-TODO: Need to talk finish figuring out how to do the query. 
+Print:"======== Identify Unresolved Trees ========".		
+Ask:
+	select Reference
+	where
+		Reference is a TREE and
+		isPrimal of Reference is false and
+		definedBy of Reference is not known.
 ```
