@@ -1,4 +1,9 @@
-# Turnstile Model v1.0
+# Turnstile Model v2.0
+## Turnstile Software Development Plan
+A primitive Software Development Plan is in the diagram described below:
+
+[TODO: upload image]
+
 
 ## Turnstile System Components
 
