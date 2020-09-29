@@ -1,5 +1,7 @@
 # Turnstile Model v2.0
 ## Turnstile Software Development Plan
+The Turnstile example has been expanded to provide a more encompassing view of data that is expected to be loaded into RACK. This expanded version starts with planning documents and provides example data going up and down the development V.
+
 A primitive Software Development Plan is in the diagram described below:
 
 [TODO: upload image]
