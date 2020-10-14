@@ -18,4 +18,5 @@
 - [[Software-Structure]]
 - [[Property-Notes]]
 - [[RACK-Preloaded-Documents]]
+- [[RACK-Assist-Tools]]
 - [[RACK-CLI]]
