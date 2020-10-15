@@ -37,3 +37,12 @@ to use the RACK data model to store data under one set of assumptions, while dat
 query and interpret data under another set of assumptions, it's important to make sure that the RACK data
 model is used consistently. To that end, we will offer the [RACK Cookbook](RACK-Cookbook) that recommends
 usage for common situations that we expect may appear in ARCOS.
+
+---
+Copyright (c) 2020, General Electric Company, Galois, Inc.
+
+All Rights Reserved
+
+This material is based upon work supported by the Defense Advanced Research Projects Agency (DARPA) under Contract No. FA8750-20-C-0203.
+
+Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the Defense Advanced Research Projects Agency (DARPA).
