@@ -30,7 +30,7 @@ prepare for, obtain, install, run, and use our RACK-in-a-Box software
 appliance (RiB).  Versions of the guide corresponding to the latest release will
 be named appropriately and available here:
 
-- [RACK-in-a-Box User's Guide for ARCOS Performers](RACK-in-a-Box-User-Guide-v2.0) - for release v2.0
+- [RACK-in-a-Box User's Guide for ARCOS Performers](RACK-in-a-Box-User-Guide)
 
 As with any data model, the RACK data model can be used in many ways. Because data providers might choose
 to use the RACK data model to store data under one set of assumptions, while data consumers might choose to
