@@ -45,6 +45,11 @@ The REST cookbook contains links to python and javascript examples.
 
 To learn more, you may want to try out this [REST API Swagger Demo](REST-API-Swagger-Demo).
 
+## RACK Tools
+We provide some tooling to help the end user.
+* [Command line interface (CLI)](RACK-CLI)
+* [Automated Software Structure Ingestion and System Testing (ASSIST)](RACK-Assist-Tools)
+
 ## Example Data and Query Set
 
 The Turnstile Example is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data for this example comes pre-loaded into the RACK Server, this allows users to start exploring data and queries immediately without having to provide data. Additionally, CSV files for the Turnstile Example as well as ingestion templates are included as part of the RACK-in-a-box to allows users to start exploring data import into RACK.
