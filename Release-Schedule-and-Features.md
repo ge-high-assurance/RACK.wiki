@@ -50,7 +50,7 @@ enhancements for each major release of RACK.
 
 - Refinement of Release v2.0
 - First release of RACK Automated Software Structure Ingestion and System Testing (ASSIST) tooling for C++.
-- SemTK java support (as requested by a member in the ARCOS community)
+- SemTK Java support (as requested by a member of the ARCOS community)
 - Improved richness of Common Data Representation (CDR), covering more of the ontology. (Note: uniqueIdentifier renamed to identifier.) See the Turnstile model for sample instance data. 
 - Command line interface supports count query
 

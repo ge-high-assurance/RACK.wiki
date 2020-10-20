@@ -1,11 +1,11 @@
 # Welcome to RACK-in-a-Box
 
-Our ARCOS TA2 team welcomes you to our RACK-in-a-Box software appliance. The goal of our releases is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface. We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
+Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance. The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface. We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
 ## RACK v3.0 Release Notes
 
 - First release of RACK Automated Software Structure Ingestion and System Testing (ASSIST) tooling for C++.
-- SemTK java support (as requested by a member in the ARCOS community)
+- SemTK Java support (as requested by a member of the ARCOS community)
 - Improved richness of Common Data Representation (CDR), covering more of the ontology. (Note: uniqueIdentifier renamed to identifier.) See the Turnstile model for sample instance data. 
 - Command line interface supports count query
 

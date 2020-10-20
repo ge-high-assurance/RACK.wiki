@@ -40,15 +40,15 @@ When you know Docker is working, type the following command to get a
 Docker RACK box on your computer:
 
 ```shell
-docker pull interran/rack-box:v2.0
+docker pull interran/rack-box:v3.0
 ```
 
 ## Step 3: Start your RACK box
 
-Now type the following command to start your own RACK box:
+Now type the following command to start your new RACK box:
 
 ```shell
-docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:v2.0
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:v3.0
 ```
 
 You can troubleshoot some problems by monitoring your RACK box's logs.
@@ -60,8 +60,9 @@ container and its logs will appear in the Dashboard window.
 In addition, you can click a CLI icon in the Dashboard to open a shell
 window inside the container.  You can type commands to inspect the
 container's filesystem and processes using the CLI.  You also can
-click stop and trashcan icons in the Dashboard to stop and/or delete
-the container when you don't want to run your RACK box any more.
+click the stop and trashcan icons in the Dashboard to stop and/or
+delete the container when you don't want to run your RACK box any
+more.
 
 ## Step 4: Visit your RACK box's welcome page
 
@@ -79,8 +80,7 @@ address `192.168.1.51`.  Stop/delete your container and relaunch it
 using the additional arguments `-e WEB_HOST=192.168.1.151`:
 
 ```shell
-$ docker run -detach -p 22:22 -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 interran/rack-box:v2.0
-3ac84979c7fb234b75e880ba98091dde08f108d20cbab6aeab1a94c4e4ff32a7
+docker run -detach -p 22:22 -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 interran/rack-box:v3.0
 ```
 
 Now other computers should be able to visit your RACK box's welcome
@@ -95,37 +95,43 @@ user interface and call your RACK services.
 
 Please be aware that Docker containers are designed to be
 shorter-lived than virtual machines.  A Docker image like
-interran/rack-box:v2.0 is immutable and read-only.  When you type
+`interran/rack-box:v3.0` is immutable and read-only.  When you type
 "docker run", you are starting up a new Docker container with a
 brand-new filesystem copied from the Docker image.  If you upload some
 data to your RACK box which makes some changes to the container's
-filesystem, those changes are deleted when you remove the container.
-Your changes will disappear if you simply type "docker run" a second
-time because you will start up a second container with its own
-brand-new filesystem.
+filesystem, those changes are lost when you remove the container.
+Regardless of whether you remove your container, only stop your
+container, or reboot your computer for some reason, simply typing
+"docker run" a second time always will start up a brand-new container
+with its own pristine filesystem so you won't see any changes you made
+the last time.
 
+You still will see your changes if you stop a running Docker container
+and start it again, but Docker containers are typically intended to be
+thrown away after one run.  Once you have stopped a Docker container,
+you will have to be careful not to let it be deleted.  A "docker
+container prune" or "docker system prune" command will delete all
+stopped containers automatically and your changes will be lost again.
 If you want to save changes to your RACK box over a long period of
-time, virtual machines are better than Docker containers.  You can
-stop a running Docker container and start it again, but Docker
-containers are typically intended to be thrown away after one run.  A
-"docker container prune" or "docker system prune" command will delete
-all stopped containers automatically.  Once you have stopped a Docker
-container, you will have to exercise some care not to let it be
-deleted.
+time, virtual machines are better than Docker containers.
 
-If you still want to save your changes more permanently or share your
-changes with others, you can save your changes in a new immutable
-Docker image with a "docker commit" command:
+Nevertheless, there is a way you can use to save your changes more
+permanently or share them with others.  After making some changes to
+your RACK box, you can save your changes in a new immutable Docker
+image with a "docker commit" command:
 
 ```shell
-docker container commit CONTAINER my-name/rack-box:v2.0
+docker container commit CONTAINER my-name/rack-box:v3.0
 ```
 
-This command will create a new Docker image containing a copy of both
-the original Docker image and your changes.  Then you can run your new
-image instead of the original rack-box image whenever you want or even
-share your image with others by pushing the image to your own Docker
-repository.
+Replace `CONTAINER` above with your container's name or id in the
+Docker Dashboard and replace `my-name` with any name you want to give
+your image a different name than `interran/rack-box:v3.0`.
+
+This command will create a new Docker image containing all of your
+changes to the original Docker image.  Then you can run your new image
+instead of the original image whenever you want or even share your
+changes with others by pushing your own image to a Docker repository.
 
 ## :godmode: Replace the RACK database (god mode)
 
