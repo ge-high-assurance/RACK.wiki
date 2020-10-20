@@ -13,6 +13,8 @@ This User Guide describes
 
 Explore the RACK data model [here](RACK-Data-Model).
 
+Notes have been added to properties to provide informative text. A comprehensive view of all the "notes" is available in the generated file RACK/RACK-Ontology/ontology/Data/PropInfo.csv.
+
 ## Using SPARQLgraph for Testing and Exploring
 
 The first time you want to start up SPARQLgraph, check [SPARQLgraph-Startup](SPARQLgraph-Startup) for any setup and troubleshooting.
