@@ -5,6 +5,7 @@ for these releases are:
 - v1.0 - August 03, 2020
 - v2.0 - August 31, 2020
 - v3.0 - October 26, 2020
+- v4.0 - December 7, 2020
 
 In addition to these major releases, we expect a number of minor
 releases, each with full backward compatibility to other revisions
@@ -45,12 +46,13 @@ enhancements for each major release of RACK.
 - More pre-loaded queries for Software Structure of Turnstile example
 - Streamlined RACK Wiki
 
-### Release v3.0 Major Features
+### Release v3.0 Features
 
 - Refinement of Release v2.0
-- Initial Cookbook
-- Ontology to support
-  - Assurance case fragments
+- First release of RACK Automated Software Structure Ingestion and System Testing (ASSIST) tooling for C++.
+- SemTK java support (as requested by a member in the ARCOS community)
+- Improved richness of Common Data Representation (CDR), covering more of the ontology. (Note: uniqueIdentifier renamed to identifier.) See the Turnstile model for sample instance data. 
+- Command line interface supports count query
 
 ### Future Release
 
