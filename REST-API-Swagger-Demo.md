@@ -88,7 +88,7 @@ The screen will look like this (but with your jobId):
 
 ![swagger-12058-wait.png](images/swagger-12058-wait.png)
 
-When you hit execute you will recieve back:
+When you hit execute you will receive back:
 
 ```json
 {
