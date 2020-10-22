@@ -45,7 +45,7 @@ Paste the following code into the **requestBody** field:
 
 ```json
 {
-  "nodeGroupId": "TA3 Hazard structure",
+  "nodeGroupId": "query Hazard structure",
   "runtimeConstraints": "[{\"SparqlID\":\"?hazard\",\"Operator\":\"MATCHES\",\"Operands\":[\"H-1.2\"]}]",
   "sparqlConnection": "NODEGROUP_DEFAULT"
 }
