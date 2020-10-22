@@ -11,7 +11,7 @@ To get started with swagger:
 
 To summarize, a typical call sequence for a SELECT query looks like this:
 
-1. **dispatch** a query, and recieve a jobId
+1. **dispatch** a query, and receive a jobId
 2. **wait** for the jobId to complete, pinging at a frequency that works in your environment
 3. **retrieve results or message** once your job hits 100% complete
 
