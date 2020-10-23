@@ -24,10 +24,10 @@ resource settings:
 Sign in (or sign up) to Docker and give us your Docker Hub account
 name so we can add your account to our private RACK Docker repository.
 
-## Step 2: Get a Docker RACK box
+## Step 2: Download a Docker rack-box image
 
 If this is the very first time you are using Docker, you may want to
-test a very small "hello world" image to make sure Docker is working
+test a tiny "hello world" image to make sure Docker is working
 properly first.  Open a command window and type the following
 commands:
 
@@ -36,8 +36,8 @@ docker pull hello-world
 docker run hello-world
 ```
 
-When you know Docker is working, type the following command to get a
-Docker RACK box on your computer:
+When you know Docker is working, type the following command to
+download a Docker rack-box image to your computer:
 
 ```shell
 docker pull interran/rack-box:v3.0
@@ -45,7 +45,7 @@ docker pull interran/rack-box:v3.0
 
 ## Step 3: Start your RACK box
 
-Now type the following command to start your new RACK box:
+Now type the following command to run your new rack-box image:
 
 ```shell
 docker run --detach -p 80:80 -p 12050-12092:12050-12092 interran/rack-box:v3.0
@@ -76,8 +76,9 @@ things you can do with your RACK box.
 If you want to allow other computers to access your RACK box, you need
 to know which IP address other computers can use to connect to your
 computer.  Suppose your computer can be reached by using the IP
-address `192.168.1.51`.  Stop/delete your container and relaunch it
-using the additional arguments `-e WEB_HOST=192.168.1.151`:
+address `192.168.1.51`.  Stop your previously running container and
+rerun your rack-box image using the additional argument `-e
+WEB_HOST=192.168.1.151`:
 
 ```shell
 docker run --detach -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 interran/rack-box:v3.0
@@ -97,8 +98,8 @@ Please be aware that Docker containers are designed to be
 shorter-lived than virtual machines.  A Docker image like
 `interran/rack-box:v3.0` is immutable and read-only.  When you type
 "docker run", you are starting up a new Docker container with a
-brand-new filesystem copied from the Docker image.  If you upload some
-data to your RACK box which makes some changes to the container's
+brand-new filesystem copied from the rack-box image.  If you upload
+some data to your RACK box which makes some changes to the container's
 filesystem, those changes are lost when you remove the container.
 Regardless of whether you remove your container, only stop your
 container, or reboot your computer for some reason, simply typing
@@ -108,30 +109,32 @@ the last time.
 
 You still will see your changes if you stop a running Docker container
 and start it again, but Docker containers are typically intended to be
-thrown away after one run.  Once you have stopped a Docker container,
-you will have to be careful not to let it be deleted.  A "docker
-container prune" or "docker system prune" command will delete all
-stopped containers automatically and your changes will be lost again.
-If you want to save changes to your RACK box over a long period of
-time, virtual machines are better than Docker containers.
+thrown away after one or two runs.  Once you have stopped a Docker
+container, you will have to be careful not to let it be deleted.  A
+"docker container prune" or "docker system prune" command will delete
+all stopped containers automatically and your changes will be lost
+again.  If you want to save changes to your RACK box over a long
+period of time, virtual machines are better than Docker containers.
 
-Nevertheless, there is a way you can use to save your changes more
-permanently or share them with others.  After making some changes to
-your RACK box, you can save your changes in a new immutable Docker
-image with a "docker commit" command:
+Nevertheless, there is a way to save your changes more permanently or
+share them with others.  After making some changes to your RACK box,
+you can save your changes to a new immutable rack-box image with a
+"docker commit" command:
 
 ```shell
 docker container commit CONTAINER my-name/rack-box:v3.0
 ```
 
 Replace `CONTAINER` above with your container's name or id in the
-Docker Dashboard and replace `my-name` with any name you want to give
-your image a different name than `interran/rack-box:v3.0`.
+Docker Dashboard and replace `my-name` with any name you want in order
+to give your saved image a different name than
+`interran/rack-box:v3.0`.
 
-This command will create a new Docker image containing all of your
-changes to the original Docker image.  Then you can run your new image
-instead of the original image whenever you want or even share your
-changes with others by pushing your own image to a Docker repository.
+This command will create a new rack-box image containing all of your
+changes to the original rack-box image.  Then you can run your new
+image instead of the original image whenever you want or even share
+your changes with others by pushing your rack-box image to a Docker
+repository.
 
 ## :godmode: Replace the RACK database (god mode)
 
@@ -162,3 +165,8 @@ RACK database.
 8. Click on New to create a new database.  Call it RACK.
 9. Click on Upload files.
 10. Upload a new RACK.nq file to initialize the RACK database again.
+
+However, the RACK CLI is now installed in the rack-box image so you
+can connect a CLI terminal to your container and do anything you want
+to do with the RACK CLI instead.  You can clear the RACK database,
+import data into the RACK database, and so on with RACK CLI commands.

@@ -19,23 +19,25 @@ consider updating it to the most recent version.
 If you have a Window 10 computer, there is a chance your computer may
 be running under Microsoft's Hyper-V hypervisor.  Installing Docker
 Desktop on Windows 10, for example, will enable the Hyper-V hypervisor
-automatically.  If Hyper-V is running already, you will be able to
-install Oracle VirtualBox, start VirtualBox, and import a RACK box but
-you will get an error message when you try to start your RACK box:
+automatically.  If Hyper-V is running already and you are using an old
+version of VirtualBox (using version 6.1.16 or later ought to avoid
+this problem), you will get an error message when you try to start
+your RACK box:
 
 ```text
-Failed to open a session for the virtual machine rack-box.
+Failed to open a session for the virtual machine rack-box-v3.0.
 VMMR0_DO_NEM_INIT_VM failed: VERR_NEM_MISSING_KERNEL_API (VERR_NEM_MISSING_KERNEL_API).
 VT-x is not available (VERR_VMX_NO_VMX).
 ```
 
-I'll give you a Windows PowerShell command to run as Administrator
-that will turn off the Hyper-V hypervisor at the next reboot.  Once
-you run the command and reboot your computer, you'll be able to start
-your RACK box without getting the VT-x error.  I'll also give you
-another Windows Powershell command to run as Administrator when you
-want to switch back to Docker.  After another reboot, Docker will work
-again although VirtualBox will have a VT-x error again.
+If you can't use VirtualBox 6.1.16 or later, I'll give you a Windows
+PowerShell command to run as Administrator that will turn off the
+Hyper-V hypervisor at the next reboot.  Once you run the command and
+reboot your computer, you'll be able to start your RACK box without
+getting the VT-x error.  I'll also give you another Windows Powershell
+command to run as Administrator when you want to switch back to
+Docker.  After another reboot, Docker will work again although
+VirtualBox will have a VT-x error again.
 
 1. Open the Start Menu, expand the Windows PowerShell menu, right
    click on the Windows Powershell command, and select Run as
@@ -59,20 +61,20 @@ again although VirtualBox will have a VT-x error again.
 
 </details>
 
-## Step 2: Install zip and unzip
+## Step 2: Install cat and unzip if necessary
 
-You will need Zip 3.0 (July 5th 2008) and UnZip 6.00 (20 April 2009)
-by Info-ZIP to unpack the split VM files.  Many Unix-like systems
-already use these programs as their standard zip and unzip commands.
-However, the zip and unzip commands may not always be installed by
-default so you may need to add these programs to Mac, Linux, and
-Windows computers.  Sometimes your computer may have an ancient zip
-program that lacks the necessary -s 0 and --out options (looking at
-you, Git Bash).
+You will need `cat` and `unzip` programs to concatenate the split zip
+files and unpack the VM image after you download the split zip files.
+All Unix-like systems already have `cat` since it is a standard Unix
+programs and Windows computers can use the `type` command in place of
+`cat` in command.com, cmd.exe, and PowerShell terminals.  Nearly all
+computers have GUI file explorer programs which can unpack zip files
+too.  However, here are instructions to add `cat` or `unzip` programs
+to Mac, Linux, and Windows computers in case you need them.
 
 <details><summary>Linux</summary>
 
-On Linux computers, you may need to add the programs since some
+On Linux computers, you may need to add the `unzip` program since some
 distributions don't include them by default.  On Debian and Ubuntu
 distributions, type `sudo apt install zip unzip`.  On other Linux
 distributions, the commands you type may differ slightly but will
@@ -82,7 +84,7 @@ nearly always be one-liners.
 
 <details><summary>MacOS</summary>
 
-On Mac computers, you can add the commands using
+On Mac computers, you can add the `unzip` program using
 [Homebew](https://brew.sh/).  Type `homebrew install zip` and
 `homebrew install unzip`.
 
@@ -90,10 +92,10 @@ On Mac computers, you can add the commands using
 
 <details><summary>Windows</summary>
 
-On Windows computers, you can install either Cygwin or a Linux
-distribution in Windows Subsystem for Linux (WSL).  I recommend
-installing WSL because Microsoft supports WSL well and provides easy
-to follow
+On Windows computers, you can install Cygwin, Git Bash for Windows, or
+a Linux distribution in Windows Subsystem for Linux (WSL).  I
+recommend installing WSL because Microsoft supports WSL well and
+provides easy to follow
 [instructions](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 for installing WSL on Windows 10.
 
@@ -121,52 +123,34 @@ split zip files.
 
 </details>
 
-## Step 3: Get a RACK box
+## Step 3: Download a VirtualBox rack-box image
 
-To get a VirtualBox RACK box, you will need to download [two
+To get a VirtualBox rack-box image, you will need to download [three
 files](https://github.com/ge-high-assurance/RACK/releases/):
-rack-box-virtualbox-v3.0.z01 and rack-box-virtualbox-v3.0.zip.  You
-will need to run zip first to put the split zip files back together
-into an unsplit zip file, then run unzip to unpack the unsplit zip
-file:
+rack-box-virtualbox-v3.0.zip00, rack-box-virtualbox-v3.0.zip01, and
+rack-box-virtualbox-v3.0.zip02.  You will need to concatenate the
+split zip files back together into an unsplit zip file, then run unzip
+to unpack the VirtualBox rack-box image:
 
 ```shell
-$ zip rack-box-virtualbox-v3.0.zip -s 0 --out rack-box-virtualbox-v3.0-unsplit.zip
- copying: rack-box-virtualbox-v3.0/
- copying: rack-box-virtualbox-v3.0/rack-box-disk001.vmdk
- copying: rack-box-virtualbox-v3.0/rack-box.ovf
-$ unzip rack-box-virtualbox-v3.0-unsplit.zip
-Archive:  rack-box-virtualbox-v3.0-unsplit.zip
-   creating: rack-box-virtualbox-v3.0/
-  inflating: rack-box-virtualbox-v3.0/rack-box-disk001.vmdk
-  inflating: rack-box-virtualbox-v3.0/rack-box.ovf
-```
-
-If you unzip the split zip file by mistake (don't do this) and see
-some "bad zipfile offset" messages, throw away the unpacked files and
-start over since the unpacked files won't be complete:
-
-```shell
+$ cat rack-box-virtualbox-v3.0.zip?? > rack-box-virtualbox-v3.0.zip
 $ unzip rack-box-virtualbox-v3.0.zip
- Archive:  rack-box-virtualbox-v3.0.zip
- warning [rack-box-virtualbox-v3.0.zip]:  zipfile claims to be last disk of a multi-part archive;
-   attempting to process anyway, assuming all parts have been concatenated
-   together in order.  Expect "errors" and warnings...true multi-part support
-   doesn't exist yet (coming soon).
- file #1:  bad zipfile offset (local header sig):  4
- file #2:  bad zipfile offset (local header sig):  82
-   inflating: rack-box-virtualbox-v3.0/rack-box.ovf
+Archive:  rack-box-virtualbox-v3.0.zip
+   creating: rack-box-virtualbox-v3.0/
+  inflating: rack-box-virtualbox-v3.0/rack-box-v3.0-disk001.vmdk
+  inflating: rack-box-virtualbox-v3.0/rack-box-v3.0.ovf
 ```
 
-To import the RACK box into VirtualBox, perform the following steps:
+To import the rack-box image into VirtualBox, perform the following
+steps:
 
 1. Start VirtualBox.
 2. Click "Import" to start importing the RACK box.
-3. Tell the import wizard where to find the unpacked
-   rack-box-virtualbox-v3.0 folder.  The wizard will open the ".ovf"
-   file in the folder automatically.
-4. Keep clicking through the wizard, close the wizard, and import the
-   RACK box.
+3. Tell the import wizard where to find the unzipped
+   rack-box-virtualbox-v3.0 folder and tell it to open the ".ovf" file
+   in that folder.
+4. Keep clicking through the wizard to the end and let VirtualBox
+   import the rack-box image.
 
 ## Step 3: Change your RACK box's network adapter
 
