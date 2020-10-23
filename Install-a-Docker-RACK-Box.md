@@ -80,7 +80,7 @@ address `192.168.1.51`.  Stop/delete your container and relaunch it
 using the additional arguments `-e WEB_HOST=192.168.1.151`:
 
 ```shell
-docker run -detach -p 22:22 -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 interran/rack-box:v3.0
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 interran/rack-box:v3.0
 ```
 
 Now other computers should be able to visit your RACK box's welcome
