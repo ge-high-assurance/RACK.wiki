@@ -6,7 +6,7 @@ Below are tables of sample queries along with their descriptions. Structural Que
 
 Name | Description
 ---------- | -----------
-query System Structure | Find system component that's part of another component
+query System Structure | Extract system subcomponent structure contained under a given top-level anchor system
 query Hazard structure| Find system component associated with the hazards
 query Interface structure | Find system source and destination for interface
 query Requirement decomposition | Recursively show all requirements satisfied by an original
@@ -18,6 +18,8 @@ Name | Description
 query Requirements with Tests | Find requirements verified by test case
 query Requirements with failed test result| Find requirements with test failures
 query Requirements without Tests | Find requirements without a verifying test case
+query Requirements without passed Tests | No Test, or no test result, or failure
+query Terms consumedBy Requirement | Find data dictionary terms consumed by requirement(s)
 query Testcase without requirement | Find any test case that doesn't verify a requirement
 
 ### Test Result Queries
@@ -42,10 +44,17 @@ query Compilation Inputs | This query shows the inputs used in the compilation o
 query Control Flow From Function  | This query takes a runtime-specified function name, and shows the functions that are called by the specified function. Try it out by entering "main" as the function name.
 query Files of a Given Format  | This query takes a runtime-specified format name, and shows all the files of that format involved in the Turnstile project. Try it out with different values like `FORMAT-ElfFile`, `FORMAT-ZipFile`, and `FORMAT-CSourceFile`.
 
+### Others
+Name | Description
+---------- | -----------
+query nonuniqueIdentifiers | Find identifiers that are not unique
+query test empty thing | Check for non-SYSTEM typed things with identifier and verify a testcase
+
 ## Future Queries
 
 These queries should be available in future RACK releases.  All these
-queries can be created with the fidelity of the current ontology.
+queries can be created with the fidelity of the current ontology, as shown 
+below with the class and property involved in these future queries.
 
 ### UnmitigatedHazards
 
