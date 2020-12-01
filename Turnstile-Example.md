@@ -49,4 +49,4 @@ The Turnstile Example provides examples of software evidence. Example of this ev
 
 ## DO-178C Objectives
 
-The Turnstile Example comes with some examples of how the development artifacts demonstrates the satisfaction various DO-178C.  Activities that produced evidence are traced to the Objective with the satisfiedBy relationship (OBJECTIVE -> ACTIVITY).
+The Turnstile Example comes with some examples of how the development artifacts demonstrates the satisfaction of various DO-178C objectives.  Activities that produced evidence are traced to the Objective with the satisfiedBy relationship (OBJECTIVE -> ACTIVITY).
