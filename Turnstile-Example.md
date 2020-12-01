@@ -1,11 +1,7 @@
 # Turnstile Model v2.0
 ## Turnstile Software Development Plan
-The Turnstile example has been expanded to provide a more encompassing view of data that is expected to be loaded into RACK. This expanded version starts with planning documents and provides example data going up and down the development V.
 
-A primitive Software Development Plan is in the diagram described below:
-
-[TODO: upload image]
-
+The Turnstile example has been expanded to provide a more encompassing view of data that is expected to be loaded into RACK. This expanded version starts with planning documents and provides example data going up and down the development V. While not a complete DO-178C example this expanded version provides a much more represented example of how RACK can be used to curate multitude of data associated with the development of software.  This expanded example includes multiple levels of requirements, data dictionaries, testing, as well as the activities and agents responsible for there development.
 
 ## Turnstile System Components
 
@@ -41,7 +37,7 @@ Furthermore, the first hazard has been analyzed further to identify two conditio
 
 ## Turnstile System Requirements
 
-The Turnstile Example provides various example requirements. System Level, High-level Software and Low-Level Software requirements are all represented in the example. In addition, Data Dictionary Terms are included to provide relationships between requirements at a given level. Examples of tracing to higher level requirement are included.
+The Turnstile Example provides various example requirements. System Level, High-level Software and Low-Level Software requirements are all represented in the example. In addition, Data Dictionary Terms are included to provide relationships between requirements at a given level. Examples of tracing to higher level requirement are included. 
 
 ## Turnstile System Testing
 
@@ -50,3 +46,7 @@ The Turnstile Example provides examples of testing evidence. This evidence is pr
 ## Turnstile System Software
 
 The Turnstile Example provides examples of software evidence. Example of this evidence include source files with tracing to requirements, an Executable with tracing to Build details, including object and packaging information.
+
+## DO-178C Objectives
+
+The Turnstile Example comes with some examples of how the development artifacts demonstrates the satisfaction various DO-178C.  Activities that produced evidence are traced to the Objective with the satisfiedBy relationship (OBJECTIVE -> ACTIVITY).
