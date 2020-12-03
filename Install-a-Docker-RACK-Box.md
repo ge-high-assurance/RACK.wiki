@@ -8,11 +8,11 @@ instructions to install Docker:
 
 <https://docs.docker.com/get-docker/>
 
-You will need to increase the resources given to Docker in order to
-run a RACK box.  Click the right mouse button on Docker's whale icon
-in the system tray and select "Settings".  When the Settings window
-appears, click on Resources and make the following changes to the
-resource settings:
+You may need to increase the resources given to Docker in order to run
+a RACK box.  Click the right mouse button on Docker's whale icon in
+the system tray and select "Settings".  When the Settings window
+appears, click on Resources and if you see these resource settings,
+make the following changes:
 
 1. Increase the number of CPUs to 4 if you have enough CPUs (2 may be
    enough if you don't have many CPUs).
@@ -21,8 +21,9 @@ resource settings:
 3. Click the Apply & Restart button to restart Docker with the new
    resource settings.
 
-Sign in (or sign up) to Docker and give us your Docker Hub account
-name so we can add your account to our private RACK Docker repository.
+If you don't see these resource settings, it means Docker can use all
+of your computer's CPUs and 80% of your computer's RAM so you don't
+need to change anything.
 
 ## Step 2: Download a Docker rack-box image
 
@@ -40,7 +41,7 @@ When you know Docker is working, type the following command to
 download a Docker rack-box image to your computer:
 
 ```shell
-docker pull gehighassurance/rack-box:v3.0
+docker pull gehighassurance/rack-box:v4.0
 ```
 
 ## Step 3: Start your RACK box
@@ -48,7 +49,7 @@ docker pull gehighassurance/rack-box:v3.0
 Now type the following command to run your new rack-box image:
 
 ```shell
-docker run --detach -p 80:80 -p 12050-12092:12050-12092 gehighassurance/rack-box:v3.0
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 gehighassurance/rack-box:v4.0
 ```
 
 You can troubleshoot some problems by monitoring your RACK box's logs.
@@ -81,7 +82,7 @@ rerun your rack-box image using the additional argument `-e
 WEB_HOST=192.168.1.151`:
 
 ```shell
-docker run --detach -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 gehighassurance/rack-box:v3.0
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 gehighassurance/rack-box:v4.0
 ```
 
 Now other computers should be able to visit your RACK box's welcome
@@ -96,7 +97,7 @@ user interface and call your RACK services.
 
 Please be aware that Docker containers are designed to be
 shorter-lived than virtual machines.  A Docker image like
-`gehighassurance/rack-box:v3.0` is immutable and read-only.  When you type
+`gehighassurance/rack-box:v4.0` is immutable and read-only.  When you type
 "docker run", you are starting up a new Docker container with a
 brand-new filesystem copied from the rack-box image.  If you upload
 some data to your RACK box which makes some changes to the container's
@@ -122,13 +123,13 @@ you can save your changes to a new immutable rack-box image with a
 "docker commit" command:
 
 ```shell
-docker container commit CONTAINER my-name/rack-box:v3.0
+docker container commit CONTAINER my-name/rack-box:v4.0
 ```
 
 Replace `CONTAINER` above with your container's name or id in the
 Docker Dashboard and replace `my-name` with any name you want in order
 to give your saved image a different name than
-`gehighassurance/rack-box:v3.0`.
+`gehighassurance/rack-box:v4.0`.
 
 This command will create a new rack-box image containing all of your
 changes to the original rack-box image.  Then you can run your new
