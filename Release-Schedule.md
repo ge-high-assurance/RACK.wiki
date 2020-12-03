@@ -1,6 +1,6 @@
 ### Release Schedule
 
-Target dates for major RACK releases during Phase 1 of ARCOS are:
+Below are target dates for major RACK releases during Phase 1 of ARCOS. See also RACK [release notes](https://github.com/ge-high-assurance/RACK/releases).
 
 - v0.0 - July 06, 2020
 - v1.0 - August 03, 2020
@@ -14,8 +14,7 @@ Target dates for major RACK releases during Phase 1 of ARCOS are:
 In addition to these major releases, we expect a number of minor
 releases.  These releases will correspond to
 urgent fixes, enhanced data models, and in some cases enhanced
-functionality.  This document is a living catalog of planned
-enhancements for each major release of RACK. See also RACK [release notes](https://github.com/ge-high-assurance/RACK/releases).
+functionality.  
 
 ### Future Release
 
