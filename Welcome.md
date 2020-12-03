@@ -2,13 +2,11 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance. The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface. We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK v3.0 Release Notes
-
-- First release of RACK Automated Software Structure Ingestion and System Testing (ASSIST) tooling for C++.
-- SemTK Java support (as requested by a member of the ARCOS community)
-- Improved richness of Common Data Representation (CDR), covering more of the ontology. (Note: uniqueIdentifier renamed to identifier.) See the Turnstile model for sample instance data. 
-- Order independence of data ingestion, demonstrated on our Turnstile example.
-- Command line interface supports count query
+## RACK v4.0 Release Notes
+- [GrammaTech ontology](https://github.com/ge-high-assurance/RACK/tree/master/GrammaTech-Ontology) overlays
+- SPARQLgraph [union queries](https://github.com/ge-semtk/semtk/wiki/Queries-Advanced-Topics)
+- updated RACK-Ontology file structure (i.e., [Turnstile](https://github.com/ge-high-assurance/RACK/tree/master/Turnstile-Ontology) has been moved out of RACK-Ontology)
+- Turnstile sample data updated with examples of `satisfiedBy` DO-178C objectives. (See [Objective.csv](https://github.com/ge-high-assurance/RACK/blob/master/Turnstile-Ontology/99-Utils/Data/Objective.csv) and the [Objective ingest nodegroup](https://github.com/ge-high-assurance/RACK/blob/master/Turnstile-Ontology/99-Utils/NodeGroups/Ingest-Objective.json).)
 
 ## RACK Services
 
