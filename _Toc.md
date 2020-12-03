@@ -1,6 +1,6 @@
 <!-- markdownlint-disable first-line-heading -->
 - [[Home]]
-- [[Release Schedule and Features]]
+- [[Release-Schedule]]
 - [[Install-a-Docker-RACK-Box]]
 - [[Install-a-Virtual-RACK-Box]]
 - [[RACK-in-a-Box-User-Guide]]
