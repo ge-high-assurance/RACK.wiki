@@ -9,7 +9,7 @@ TA1 performers, a query interface for use by ARCOS TA3 performers, and
 a data model browsing interface for use by all ARCOS performers.
 While RACK aims to support the needs of ARCOS performers, we emphasize
 that RACK is research-grade software with a preliminary data model. See our
-release schedule and planned features [here](Release-Schedule-and-Features).
+release schedule [here](Release-Schedule).
 
 ## Installation Instructions
 
