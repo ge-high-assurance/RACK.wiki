@@ -1,3 +1,5 @@
+# RACK CLI
+
 The RACK command-line interface (the `rack` program) can
 
 - [initialize](#initialize-rack-in-a-box) RACK-in-a-Box
@@ -21,11 +23,23 @@ We recommend installing these dependencies in an isolated virtual
 environment using [virtualenv](https://pypi.org/project/virtualenv/)
 to ensure reproducibility of results.
 
+<!--
+Note for documentation authors: These instructions should be kept in sync with
+the RACK-Box README.
+-->
 ```shell
 virtualenv venv
 source venv/bin/activate
-pip install -r requirements.txt
+pip install --force -r requirements.txt
 python3 setup.py install
+```
+
+If running on Windows, GitBash can be used with the following commands.
+```shell
+virtualenv venv
+source venv/Scripts/activate
+pip install --force -r requirements.txt
+python setup.py install
 ```
 
 ## Initialize RACK-in-a-Box
@@ -191,7 +205,7 @@ container on `localhost`:
 $ source venv/bin/activate
 (venv) $ rack data export "ingest01 system" http://rack001/data
 
-uniqueIdentifier     uniqueIdentifier_parent
+identifier     identifier_parent
 -------------------  -------------------------
 TurnStileSystem
 Counter Application  TurnStileSystem
@@ -206,6 +220,16 @@ OutputThread         Counter Application
 See `rack data export --help` for options, including different export
 formats (such as CSV), emitting to a file, and omitting the header
 row.
+
+### Count result rows
+
+The number of results a nodegroup would generate can be obtained
+using the `count` sub-command.
+
+```shell
+(venv) $ rack data count "ingest07 test results" "http://rack001/data"
+16
+```
 
 ### Update Nodegroups
 
@@ -230,3 +254,18 @@ query Compilation Inputs.json                   query Requirements without Tests
 query Control Flow From Function.json           query System Structure.json
 ...
 ```
+
+## Hacking
+
+See [dev/README.md](dev/README.md).
+
+---
+Copyright (c) 2020, Galois, Inc.
+
+All Rights Reserved
+
+This material is based upon work supported by the Defense Advanced Research Projects Agency (DARPA) under Contract No. FA8750-20-C-0203.
+
+Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the Defense Advanced Research Projects Agency (DARPA).
+
+Distribution Statement "A" (Approved for Public Release, Distribution Unlimited)
