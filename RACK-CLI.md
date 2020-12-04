@@ -1,5 +1,3 @@
-# RACK CLI
-
 The RACK command-line interface (the `rack` program) can
 
 - [initialize](#initialize-rack-in-a-box) RACK-in-a-Box
@@ -254,7 +252,3 @@ query Compilation Inputs.json                   query Requirements without Tests
 query Control Flow From Function.json           query System Structure.json
 ...
 ```
-
-## Hacking
-
-See [dev/README.md](dev/README.md).
