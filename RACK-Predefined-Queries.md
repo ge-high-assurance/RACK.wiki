@@ -45,6 +45,7 @@ query Control Flow From Function  | This query takes a runtime-specified functio
 query Files of a Given Format  | This query takes a runtime-specified format name, and shows all the files of that format involved in the Turnstile project. Try it out with different values like `FORMAT-ElfFile`, `FORMAT-ZipFile`, and `FORMAT-CSourceFile`.
 
 ### Others
+
 Name | Description
 ---------- | -----------
 query nonuniqueIdentifiers | Find identifiers that are not unique
@@ -53,7 +54,7 @@ query test empty thing | Check for non-SYSTEM typed things with identifier and v
 ## Future Queries
 
 These queries should be available in future RACK releases.  All these
-queries can be created with the fidelity of the current ontology, as shown 
+queries can be created with the fidelity of the current ontology, as shown
 below with the class and property involved in these future queries.
 
 ### UnmitigatedHazards

@@ -3,9 +3,10 @@
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance. The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface. We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
 ## RACK Release v4.1 Notes
+
 - [STR ontology](https://github.com/ge-high-assurance/RACK/tree/master/STR-Ontology) overlays
 - a set of generic [ingestion nodegroups](https://github.com/ge-high-assurance/RACK/tree/master/nodegroups/ingestion) and [CDRs](https://github.com/ge-high-assurance/RACK/tree/master/nodegroups/CDR)
-- Includes the following from v4.0 
+- Includes the following from v4.0
   - [GrammaTech ontology](https://github.com/ge-high-assurance/RACK/tree/master/GrammaTech-Ontology) overlays
   - SPARQLgraph [union queries](https://github.com/ge-semtk/semtk/wiki/Queries-Advanced-Topics)
   - updated RACK-Ontology file structure (i.e., [Turnstile](https://github.com/ge-high-assurance/RACK/tree/master/Turnstile-Ontology) has been moved out of RACK-Ontology)

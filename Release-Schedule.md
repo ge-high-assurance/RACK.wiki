@@ -14,7 +14,7 @@ Below are target dates for major RACK releases during Phase 1 of ARCOS. See also
 In addition to these major releases, we expect a number of minor
 releases.  These releases will correspond to
 urgent fixes, enhanced data models, and in some cases enhanced
-functionality.  
+functionality.
 
 ### Future Release
 

@@ -12,7 +12,6 @@ These tools additionally provide an alternate data ingestion method to
 the CSV file + RACK cli tooling.  Either is appropriate to use, based
 on the needs at the time.
 
-
 * `databin`
 
    This directory contains Linux wrappers for various tools that can
