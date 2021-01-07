@@ -1,7 +1,7 @@
 # Problem Statement
 Ingestion of RACK data (THINGs) for multiple sources results in the need for an automated method to resolve data from multiple sources into a single coherent model. 
 
-_NOTE: THINGs is used to generically as it talk about the RACK data from multiple sources as that is the base class from the ontology. While most conversations on this topic have centered around ENTITYs, the same issues could apply to a AGENT or ACTIVITY. As a result the common class of THING is used within this document_
+_NOTE: THINGs is used generically here as it talks about the RACK data from multiple sources and THINGs is the base class from the ontology. While most conversations on this topic have centered around ENTITYs, the same issues could apply to an AGENT or ACTIVITY. As a result the common class of THING is used within this document_
 
 # Assumptions
 1. Source Material are typical “Engineering” type documents
