@@ -192,7 +192,7 @@ instance running in a Docker container on `localhost`:
 
 ```shell
 $ source venv/bin/activate
-(venv) $ rack data import --clear ../models/TurnstileSystem/Data/import.yaml
+(venv) $ rack data import --clear ../Turnstile-Ontology/99-Utils/Data/Model.yaml
 Clearing graph
 Success Update succeeded
 Loading ingest01 system...                         OK Records: 8       Failures: 0
@@ -219,18 +219,11 @@ container on `localhost`:
 
 ```shell
 $ source venv/bin/activate
-(venv) $ rack data export "ingest01 system" http://rack001/data
+(venv) $ rack data export Ingest-SystemComponent http://rack001/data
 
-identifier     identifier_parent
--------------------  -------------------------
-TurnStileSystem
-Counter Application  TurnStileSystem
-Display              TurnStileSystem
-ExecutiveThread      Counter Application
-In Gate              TurnStileSystem
-InputThread          Counter Application
-Out Gate             TurnStileSystem
-OutputThread         Counter Application
+identifier_SystemComponent    identifier_SYSTEM
+----------------------------  -------------------
+Counter Application
 ```
 
 See `rack data export --help` for options, including different export
@@ -243,7 +236,7 @@ The number of results a nodegroup would generate can be obtained
 using the `count` sub-command.
 
 ```shell
-(venv) $ rack data count "ingest07 test results" "http://rack001/data"
+(venv) $ rack data count Ingest-SoftwareUnitTestResult http://rack001/data
 16
 ```
 
@@ -253,7 +246,7 @@ The script can automate loading a directory full of nodegroups
 indexed by a `store_data.csv` file.
 
 ```shell
-(venv) $ rack nodegroups import ../../nodegroups/ingestion
+(venv) $ rack nodegroups import ../nodegroups/queries
 Storing nodegroups...                                       OK
 ```
 
@@ -263,7 +256,7 @@ loads.
 
 ```shell
 (venv) $ mkdir outdir
-(venv) $ rack nodegroups export ^queries outdir
+(venv) $ rack nodegroups export ^query outdir
 Retrieving nodegroups...                                    OK
 (venv) $ ls outdir
 query Compilation Inputs.json                   query Requirements without Tests.json
