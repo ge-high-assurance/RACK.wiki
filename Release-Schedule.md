@@ -7,7 +7,7 @@ Below are target dates for major RACK releases during Phase 1 of ARCOS. See also
 - v2.0 - August 31, 2020
 - v3.0 - October 26, 2020
 - v4.0 - December 7, 2020
-- v5.0 - March 15, 2021 (for TA1-TA2 Final Assessment)
+- v5.0 - ~~March 15, 2021~~ March 8, 2021 (for TA1-TA2 Final Assessment)
 - v6.0 - May 3, 2021
 - v7.0 - June 14, 2021 (for TA2-TA3 Final Assessment)
 
