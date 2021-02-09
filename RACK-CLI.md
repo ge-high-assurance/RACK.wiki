@@ -219,7 +219,7 @@ container on `localhost`:
 
 ```shell
 $ source venv/bin/activate
-(venv) $ rack data export Ingest-SystemComponent http://rack001/data
+(venv) $ rack data export --data-graph http://rack001/data Ingest-SystemComponent 
 
 identifier_SystemComponent    identifier_SYSTEM
 ----------------------------  -------------------
@@ -236,7 +236,7 @@ The number of results a nodegroup would generate can be obtained
 using the `count` sub-command.
 
 ```shell
-(venv) $ rack data count Ingest-SoftwareUnitTestResult http://rack001/data
+(venv) $ rack data count --data-graph http://rack001/data Ingest-SoftwareUnitTestResult
 16
 ```
 
