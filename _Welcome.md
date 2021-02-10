@@ -18,11 +18,11 @@ RACK is a research-grade database providing a structured semantic data model tun
 
 You can upload data to be ingested into the RACK database or run queries on the RACK database using the REST endpoints documented here:
 
-- [NodeGroupService](http://localhost:12058/swagger-ui.html) (if needed, use this host's IP address instead of localhost)
+- [NodeGroupService](swagger-ui.html)
 
 You also can visit the SemTK visual graphical query interface here too:
 
-- [SPARQLgraph](../sparqlGraph/)
+- [SPARQLgraph](sparqlGraph/)
 
 ## RACK User Guide and Documentation
 
