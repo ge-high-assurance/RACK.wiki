@@ -10,6 +10,8 @@ MODEL
 
 This allows us to populate the skeleton of the project as early as possible with a minimal interpretation of the project artifacts. We can then build on this skeleton with more interesting semantic models.
 
+As a general design objective facts about data can be contained on the data itself or through relations to that data, while different interpretations of that data can be tracked through associated models.
+
 ## Focus
 
 A single model always models exactly one element in the project. This is captured with _with a single value_ in the `models` relation.
