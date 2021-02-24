@@ -1,6 +1,8 @@
 # Building RACK on MODEL
 
-This document explains an update to the RACK ontology.
+This document explains an update to the RACK ontology. Previously we were accounting for performer/tool specific properties of RACK instance data through subclassing RACK classes in performer-specific ontology overlays. This new approach will focus on the core RACK classes being much more structural and moving the different interpretations of these classes to model-classes that can be attached to them.
+
+We achieve this with a new core class: `MODEL`
 
 ```
 MODEL 
@@ -10,7 +12,7 @@ MODEL
 
 This allows us to populate the skeleton of the project as early as possible with a minimal interpretation of the project artifacts. We can then build on this skeleton with more interesting semantic models.
 
-As a general design objective facts about data can be contained on the data itself or through relations to that data, while different interpretations of that data can be tracked through associated models.
+As a general design objective, facts about data can be contained in properties and relations on the core classes. Different interpretations of that data can be then be tracked through associated models.
 
 ## Focus
 
