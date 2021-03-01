@@ -32,7 +32,7 @@ When you start SPARQLgraph, your screen should look like this:
 If you do not see the model in the left pane, or simply want to try a query before you get started, follow these steps:
 
 * choose **Nodegroup->Load from store...** from the menu
-* click on any entry that starts with "TA3"
+* click on any entry that starts with "ingest"
 * hit the "OK" button
 * you may be asked to save the connection locally.  Hit "Save" to store this connection to the RACK data in your browser for use by the load dialog discussed below.
 * when back on the main SPARQLgraph screen, hit "Run" and scroll down to see results
@@ -61,9 +61,9 @@ You have successfully set up a new connection that will not interfere with the p
 
 ## Load data
 
-This version of RACK-in-a-Box uses a series of ingestion templates that are run in order.  Each ingests a small subset of data, and presumes that previous data has been loaded.   For example, when loading test cases, it is presumed that requirements are already loaded.  If the requirement referenced by the test case is not found, an error will be thrown.  There are many different strategies for ingestion, and future versions may be built with different types of dependencies and constraints.
+Data can be loaded into RACK using the [CLI](https://github.com/ge-high-assurance/RACK/tree/master/cli) or SPARALgraph. This tutorial will walk you through the latter. 
 
-Get ready to load data by locating this folder in git using a tool (e.g. Windows Explorer) that will allow you to drag and drop files into your SPARQLgraph web browser launched in RACK-in-a-Box: [RACK-Ontology/models/TurnstileSystem/Data](https://github.com/ge-high-assurance/RACK/tree/master/RACK-Ontology/models/TurnstileSystem/Data)
+Get ready to load data by locating this folder in git using a tool (e.g. Windows Explorer) that will allow you to drag and drop files into your SPARQLgraph web browser launched in RACK-in-a-Box: [RACK-Ontology/models/Turnstile-Ontology/99-Utils/Data](https://github.com/ge-high-assurance/RACK/tree/master/Turnstile-Ontology/99-Utils/Data)
 
 > NOTE: the link above is a sample.  You'll need to clone to your file system (check the branch!) and open that folder on your machine.
 
@@ -71,9 +71,9 @@ Get ready to load data by locating this folder in git using a tool (e.g. Windows
 
 In SPARQLgraph:
 
-* make sure your test connection "RACK test data" is shown at the top of the Query screen
+* make sure your test connection "RACK" is shown at the top of the Query screen
 * choose **Nodegroup->Load from store...** from the menu
-* pick the first ingest nodegroup
+* pick the first Ingest nodegroup
 
 Your dialog will look like this:
 
@@ -87,13 +87,13 @@ Choose **Keep Current**
 
 > NOTE: Nodegroups in the store also contain default connection information.   Since you want to operate on your new connection, you will always want to "Keep the current connection" and not load the connection stored with the nodegroup.
 >
-> Until you get used to this, it is good to verify that "RACK test data" is still shown at the top of the Query screen. If it is not, then repeat the Connection->Load procedure above to reload your test connection, and repeat this pull from the nodegroup store.
+> Until you get used to this, it is good to verify that "RACK" is still shown at the top of the Query screen. If it is not, then repeat the Connection->Load procedure above to reload your test connection, and repeat this pull from the nodegroup store.
 
 Now switch to the Import tab in SPARQLgraph, and you'll see a screen like this:
 
 ![SPARQLgraph-importtab1.png](images/SPARQLgraph-importtab1.png)
 
-Using your local operating system tools and the Data folder located using the instructions above, drag SYSTEM.csv to the dropzone marked "Drop CSV file" and hit "Import".
+Using your local operating system tools and the Data folder located using the instructions above, drag DataAndControlCouple.csv to the dropzone marked "Drop CSV file" and hit "Import".
 
 ### Repeat for different data types
 
@@ -101,13 +101,13 @@ In a final implementation of RACK, different processes and organizations will in
 
 To load the entire Turnstile example, locate each csv in the data directory and each ingest nodegroup in the store:
 
-* nodegroup: "ingest01 system" and csv: SYSTEM.csv
-* nodegroup: "ingest02 interface" and csv: INTERFACE.csv
-* repeat in numeric order using the csv filename indicated in the nodegroup name
+* nodegroup: "Ingest-DataAndControlCouple" and csv: DataAndControlCouple.csv
+* nodegroup: "Ingest-DataDictionary" and csv: DataDictionary.csv
+* repeat using the csv filename indicated in the nodegroup name
 
 For each pair, repeat the steps above:
 
-* make sure "RACK test data" connection is being used
+* make sure "RACK" connection is being used
 * load the nodegroup from the store, hitting "Keep current" connection
 * go the import tab
 * drag the CSV
