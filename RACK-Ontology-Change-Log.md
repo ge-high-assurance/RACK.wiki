@@ -9,7 +9,7 @@ The following changes may impact backward compatibility
   * COMPONENT -> SWComponent (note this is also present in STR-Ontology) 
      * dropped annotations, controlFlowsToConditionally, controlFlowsToUnconditionally, definedIn, requirements properties on it
      * mentions and subcomponentOf property range is made more specific (from ENTITY to SWCOMPONENET)
-* fileParent replaced by definedIn property
+* fileParent (describes ENTITY) replaced by definedIn property
 * some classes dropped: 
   * SOFTWAREAGENT
   * Probability 
