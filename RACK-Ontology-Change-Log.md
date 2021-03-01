@@ -2,7 +2,8 @@ This is a list of ontology changes between RACK V4.1 and RACK V5.
  
 The following changes may impact backward compatibility
 * "text" not present for REQUIREMENT (use "description" which is a inherited property)
-* added DOCUMENT class and a number of other classes that had COLLECTION as range now have DOCUMENT as range
+* added DOCUMENT class and properties for it; and for the following classes they are now a type of DOCUMENT (earlier they were a type of COLLECTION) and for these classes all their properties are dropped (they have properties via inheritance from DOCUMENT)
+  * DESCRIPTION, PLAN, PROCEDURE, REPORT, REQUEST, SPECIFICATION
 * class name changes
   * ANALYSIS_REPORT -> ANALYSIS_OUTPUT
   * COMPONENT -> SWComponent (note this is also present in STR-Ontology) 
