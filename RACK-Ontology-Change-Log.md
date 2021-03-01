@@ -54,7 +54,7 @@ The following changes may impact backward compatibility
 
 Other changes / updates of note
 * some properties are inherited (should not affect backward compatibility)
-* Turnstile has a dateTime example and details can be found in a wiki page
+* Turnstile has a dateTime example and details can be found in a wiki page **https://github.com/ge-high-assurance/RACK/wiki/RACK-dateTime**
 * Improved performance for data ingestion and querying
 * Scripts and data for loading in Boeing: RACK V5 is not preloaded with this data but these were sent to Boeing for their approval.
-* wiki page on how column headers in csv files are named
+* **wiki page on how column headers in csv files should be named**
