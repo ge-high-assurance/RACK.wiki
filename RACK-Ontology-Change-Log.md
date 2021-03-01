@@ -1,6 +1,6 @@
 This is a list of ontology changes between RACK V4.1 and RACK V5.
  
-The following changes may impact backward compatibility
+**The following changes may impact backward compatibility**
 * "text" not present for REQUIREMENT (use "description" which is a inherited property)
 * added DOCUMENT class and properties for it; and for the following classes they are now a type of DOCUMENT (earlier they were a type of COLLECTION) and for these classes all their properties are dropped (they have properties via inheritance from DOCUMENT)
   * DESCRIPTION, PLAN, PROCEDURE, REPORT, REQUEST, SPECIFICATION
@@ -53,7 +53,7 @@ The following changes may impact backward compatibility
   * SOURCE_GLOBAL_VARIABLE -> SourceGlobalVariable
 
 
-Other changes / updates of note
+**Other changes / updates of note**
 * some properties are inherited (should not affect backward compatibility)
 * Turnstile has a dateTime example and details can be found in a wiki page **https://github.com/ge-high-assurance/RACK/wiki/RACK-dateTime**
 * Improved performance for data ingestion and querying
