@@ -10,9 +10,7 @@ This is a list of ontology changes between RACK V4.1 and RACK V5.
      * dropped annotations, controlFlowsToConditionally, controlFlowsToUnconditionally, definedIn, requirements properties on it
      * mentions and subcomponentOf property range is made more specific (from ENTITY to SWCOMPONENET)
 * class ENTITY: property fileParent replaced by definedIn property
-* some classes dropped: 
-  * SOFTWAREAGENT
-  * Probability 
+* class dropped: SOFTWAREAGENT
 * properties dropped: 
   * "name" of ORGANIZATION and PERSON
   * envConstraint on OP_ENV
