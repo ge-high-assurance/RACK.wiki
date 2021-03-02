@@ -9,7 +9,7 @@ This is a list of ontology changes between RACK V4.1 and RACK V5.
   * COMPONENT -> SWComponent (note this is also present in STR-Ontology) 
      * dropped annotations, controlFlowsToConditionally, controlFlowsToUnconditionally, definedIn, requirements properties on it
      * mentions and subcomponentOf property range is made more specific (from ENTITY to SWCOMPONENET)
-* fileParent (describes ENTITY) replaced by definedIn property
+* class ENTITY: property fileParent replaced by definedIn property
 * some classes dropped: 
   * SOFTWAREAGENT
   * Probability 
@@ -54,8 +54,7 @@ This is a list of ontology changes between RACK V4.1 and RACK V5.
 
 
 **Other changes / updates of note**
-* some properties are inherited (should not affect backward compatibility)
 * Turnstile has a dateTime example and details can be found in a wiki page **https://github.com/ge-high-assurance/RACK/wiki/RACK-dateTime**
 * Improved performance for data ingestion and querying
-* Scripts and data for loading in Boeing: RACK V5 is not preloaded with this data but these were sent to Boeing for their approval.
-* **wiki page on how column headers in csv files should be named**
+* Scripts and data for loading in Boeing: RACK V5 is not preloaded with this data but these have been sent to all ARCOS performers.
+* wiki page on how column headers in csv files should be named
