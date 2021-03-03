@@ -8,7 +8,6 @@ This is a list of ontology changes between RACK V4.1 and RACK V5.0 to assist wit
 |ORGANIZATION|name|title|
 |PERSON|name|title|
 |REQUIREMENT|text|description|description is inherited from ENTITY. Use this property instead.
-|SWCOMPONENT|annotations; controlFlowsToConditionally; controlFlowsToUnconditionally; definedIn;||
 
 ### class changes
 |removed CLASS|new CLASS|comment|
