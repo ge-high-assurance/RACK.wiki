@@ -1,3 +1,5 @@
+# RACK CLI
+
 The RACK command-line interface (the `rack` program) can
 
 - [initialize](#initialize-rack-in-a-box) RACK-in-a-Box
@@ -192,7 +194,7 @@ instance running in a Docker container on `localhost`:
 
 ```shell
 $ source venv/bin/activate
-(venv) $ rack data import --clear ../Turnstile-Ontology/99-Utils/Data/Model.yaml
+(venv) $ rack data import --clear ../models/TurnstileSystem/Data/import.yaml
 Clearing graph
 Success Update succeeded
 Loading ingest01 system...                         OK Records: 8       Failures: 0
@@ -219,16 +221,63 @@ container on `localhost`:
 
 ```shell
 $ source venv/bin/activate
-(venv) $ rack data export --data-graph http://rack001/data Ingest-SystemComponent 
+(venv) $ rack data export --data-graph http://rack001/data "ingest01 system"
 
-identifier_SystemComponent    identifier_SYSTEM
-----------------------------  -------------------
-Counter Application
+identifier     identifier_parent
+-------------------  -------------------------
+TurnStileSystem
+Counter Application  TurnStileSystem
+Display              TurnStileSystem
+ExecutiveThread      Counter Application
+In Gate              TurnStileSystem
+InputThread          Counter Application
+Out Gate             TurnStileSystem
+OutputThread         Counter Application
 ```
 
 See `rack data export --help` for options, including different export
 formats (such as CSV), emitting to a file, and omitting the header
 row.
+
+Runtime constraints can be specified with the `--constraint` flag.
+We support the following constraint operations:
+
+- `=` matches
+- `<` less-than
+- `<=` less-than or equal-to
+- `>` greater-than
+- `<=` greater-than or equal-to
+- `~` regular expression
+- `:...<>...` between
+- `:...<=>...` inclusive-between 
+
+To specify a constraint you'll pass a string containing the: constraint ID,
+operator, and value. Multiple constraint variables can be specified at the same time,
+but you should only provide one constraint per variable.
+
+The constraint syntax is very limited. Please do not add extra whitespace or
+operators.
+
+Examples:
+
+```
+# Example using exact matches
+rack data export "query Requirements decomposition" \
+  --data-graph http://rack001/data \
+  --constraint req=HLR-1 \
+  --constraint decomposition=IN-LLR-2 
+
+# Example using regular expressions
+rack data export "query Requirements decomposition" \
+  --data-graph http://rack001/data \
+  --constraint "req~^HLR-.$" \
+  --constraint "decomposition~^IN-"
+
+rack data export "example nodegroup" \
+  --data-graph http://rack001/data \
+  --constraint "generatedAtTime:2020-01-01T00:00:00Z<=>2020-12-31T23:59:59:59Z"
+```
+
 
 ### Count result rows
 
@@ -236,7 +285,7 @@ The number of results a nodegroup would generate can be obtained
 using the `count` sub-command.
 
 ```shell
-(venv) $ rack data count --data-graph http://rack001/data Ingest-SoftwareUnitTestResult
+(venv) $ rack data count --data-graph "http://rack001/data" "ingest07 test results" 
 16
 ```
 
@@ -246,7 +295,7 @@ The script can automate loading a directory full of nodegroups
 indexed by a `store_data.csv` file.
 
 ```shell
-(venv) $ rack nodegroups import ../nodegroups/queries
+(venv) $ rack nodegroups import ../../nodegroups/ingestion
 Storing nodegroups...                                       OK
 ```
 
@@ -256,10 +305,25 @@ loads.
 
 ```shell
 (venv) $ mkdir outdir
-(venv) $ rack nodegroups export ^query outdir
+(venv) $ rack nodegroups export ^queries outdir
 Retrieving nodegroups...                                    OK
 (venv) $ ls outdir
 query Compilation Inputs.json                   query Requirements without Tests.json
 query Control Flow From Function.json           query System Structure.json
 ...
 ```
+
+## Hacking
+
+See [dev/README.md](dev/README.md).
+
+---
+Copyright (c) 2020, Galois, Inc.
+
+All Rights Reserved
+
+This material is based upon work supported by the Defense Advanced Research Projects Agency (DARPA) under Contract No. FA8750-20-C-0203.
+
+Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the Defense Advanced Research Projects Agency (DARPA).
+
+Distribution Statement "A" (Approved for Public Release, Distribution Unlimited)
