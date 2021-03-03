@@ -4,7 +4,7 @@ This is a list of ontology changes between RACK V4.1 and RACK V5.0 to assist wit
 |CLASS|properties removed|use instead|comment|
 |-----|------------------|-----------|-------|
 |ENTITY|fileParent|definedIn|
-|OP_ENV|envConstraint||
+|OP_ENV|envConstraint||not needed at this point
 |ORGANIZATION|name|title|
 |PERSON|name|title|
 |REQUIREMENT|text|description|description is inherited from ENTITY. Use this property instead.
