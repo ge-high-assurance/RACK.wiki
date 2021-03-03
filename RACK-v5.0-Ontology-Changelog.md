@@ -10,7 +10,7 @@ This is a list of ontology changes between RACK V4.1 and RACK V5.0 to assist wit
 |REQUIREMENT|text|description|description is inherited from ENTITY. Use this property instead.
 
 ### class changes
-|removed CLASS|new CLASS|comment|
+|removed / renamed CLASS|new CLASS|comment|
 |-------------|---------|-------|
 |ANALYSIS_REPORT|ANALYSIS_OUTPUT||
 |COLLECTION|DOCUMENT|For the following classes, they are now a type of DOCUMENT. (Earlier they were a type of COLLECTION.) For these classes, all their properties are dropped: DESCRIPTION, PLAN, PROCEDURE, REPORT, REQUEST, SPECIFICATION. (They have properties via inheritance from DOCUMENT.)
