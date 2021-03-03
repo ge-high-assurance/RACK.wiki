@@ -5,8 +5,8 @@ This is a list of ontology changes between RACK V4.1 and RACK V5.0 to assist wit
 |-----|------------------|-----------|-------|
 |ENTITY|fileParent|definedIn|
 |OP_ENV|envConstraint||
-|ORGANIZATION|name||
-|PERSON|name||
+|ORGANIZATION|name|title|
+|PERSON|name|title|
 |REQUIREMENT|text|description|description is inherited from ENTITY. Use this property instead.
 |SWCOMPONENT|annotations; controlFlowsToConditionally; controlFlowsToUnconditionally; definedIn;||
 
