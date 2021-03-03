@@ -34,7 +34,7 @@ In this isolated example we can see that:
 
 One part of the RACK data model deals with provenance: how and from where things documented in the RACK database came to be. This part of the RACK data model follows the [W3C-PROV](https://www.w3.org/TR/prov-overview/) provenance model:
 
-![PROVmodel](images/PROVbasics.png)
+![PROVSRelations](images/PROVSRelations.png)
 
 As shown in the figure above, the basic PROV model includes
 
@@ -47,6 +47,8 @@ As shown in the figure above, the basic PROV model includes
 In this model all objects added to the system are described by a domain-specific unique identifier string called **uniqueIdentifier** -- effectively a primary key. All of the objects in the model will be instances of **ENTITY**, **AGENT**, **ACTIVITY**, or one of the sub-classes of these three core classes as described below. Note that some relationship classes in the ontology relate sub-class instances to class instances. This approach offers some generality (we hope not too much) in data modeling, that we hope will make it easier for TA1 users to ingest data successfully into RACK.
 
 The full PROV model is more expressive than we currently need for ARCOS. However, as the program progresses, we may leverage other PROV expressions. We might for example use **Roles** that describe the function that an entity played in an Activity; and **Plans** that describe a process used to guide or control an Activity.
+
+![PROVSSubclasses](images/PROVSSubclasses.png)
 
 ### Structural Modeling in RACK
 
@@ -62,6 +64,10 @@ The RACK data model is subdivided into modules. Interconnectivity within each mo
 
 In the diagrams below, elements shown in tan are base PROV classes, while elements in blue are our specializations for ARCOS. In our diagrams, and in some of our narrative descriptions of them, we use informal wording to describe our data model. While intended to be more intuitive than a formal meta-model description, it is also somewhat less precise. For example, we may say that a _Requirement_ is an _ENTITY_, when in a formal description, we would instead say that each instance of the Requirement class is an instance of the ENTITY super-class.
 
+#### Agents
+
+![AgentsModel](images/Agents.png)
+
 #### Analysis
 
 ![AnalysisModel](images/Analysis.png)
@@ -71,6 +77,14 @@ _Analysis_ is a sub-class of ACTIVITY. Each instance of Analysis is performed by
 **TODO** Add screen shot of ingest templates for this portion of the data model.
 
 See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/ANALYSIS.sadl).
+
+#### Confidence
+
+![ConfidenceModel](images/Confidence.png)
+
+#### File
+
+![FileModel](images/File.png)
 
 #### Hazards
 
@@ -84,7 +98,7 @@ See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RAC
 
 #### Requirements
 
-![RequirementsModel](images/Requirement.png)
+![RequirementsModel](images/Requirements.png)
 
 *Requirement* is a sub-class of ENTITY, and may represent a requirement at any level of abstraction. For example, a low-level requirements may be satisfied by a code files, while a higher-level requirement may be  satisfied by lower-level requirements. A requirement instance has a human-readable representation of the requirement it models, stored in the *text* attribute.
 
@@ -106,9 +120,9 @@ The **referenced** relation connects a requirement development activity to the s
 
 The **governedBy** relation connects a requirement development activity to the process documents guiding the development of these requirements. There currently isn't a detailed class for these materials so they would need to be represented as a generic **ENTITY**.
 
-**TODO** Add screen shot of ingest templates for this portion of the data model.
-
 See the details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/REQUIREMENTS.sadl).
+
+![RequirementsSubclasses](images/RequirementSubclasses.png)
 
 #### Reviews
 
@@ -163,17 +177,15 @@ tests, or any other entity in the ontology. This activity will be *associated* w
 * **BUILD** is the activity the can include connect many other software activities into a single high-level action. Many other activities are likely to be *informed by* a build activity. This could include the whole process of code-generation, compilation, linking executables, packaging, etc.
 * **PACKAGE** is the activity that assembles any number of software executables, source files, configuration files, documentation into a distributable archive.
 
-**TODO** Add screen shot of ingest templates for this portion of the data model.
-
 See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/SOFTWARE.sadl).
 
 #### System Structure
 
-![SystemModel](images/System.png)
+![SystemModel](images/SystemRelations.png)
 
 A _System_ is a composable ENTITY that may be part of a larger ENTITY (also a System). Each _System_ is produced by a _System Development_ ACTIVITY. A _System_ may require other entities to be present in order to work, and may provide entities as output. Each _System_ has _Interfaces_, each of which has _sources_ and _destinations_.
 
-**TODO** Add screen shot of ingest templates for this portion of the data model.
+![SystemSubclasses](images/SystemSubclasses.png)
 
 See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-Ontology/ontology/SYSTEM.sadl).
 
@@ -189,6 +201,8 @@ See details [here](https://github.com/ge-high-assurance/RACK/blob/master/RACK-On
 
 #### Documents
 
+![DocumentModel](images/Document.png)
+
 Documents are collections of ENTITYs originating from the same published artifact.
 
 * **DESCRIPTION** an ENTITY that represents a planned or actual concept, function, design or object.
@@ -200,6 +214,8 @@ Documents are collections of ENTITYs originating from the same published artifac
 * **SECTION** an ENTITY that provides a generic grouping of ENTITYs with a source document.
 
 #### Process
+
+![ProcessModel](images/Process.png)
 
 Process objectives describe the activities/services/strategies that will be delivered as part of implementing the program.
 
