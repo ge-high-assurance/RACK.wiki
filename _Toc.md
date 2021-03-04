@@ -4,6 +4,7 @@
 - [[Install-a-Docker-RACK-Box]]
 - [[Install-a-Virtual-RACK-Box]]
 - [[RACK-in-a-Box-User-Guide]]
+- [[RACK-v5.0-Ontology-Changelog]]
 - [[RACK-Cookbook]]
 - [[RACK-Data-Model]]
 - [[Turnstile-Example]]

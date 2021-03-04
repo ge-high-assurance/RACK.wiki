@@ -1,4 +1,4 @@
-This is a list of ontology changes between RACK V4.1 and RACK V5.0 to assist with forward compatibility.
+This is a list of ontology changes between RACK v4.1 and RACK v5.0 to assist with forward compatibility.
 
 ### property changes
 |CLASS|properties removed|use instead|comment|

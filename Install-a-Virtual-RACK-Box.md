@@ -10,7 +10,7 @@ machine so you'll need to install it on your system.
 If Oracle VirtualBox is not installed on your system, go to
 VirtualBox's [downloads
 page](https://www.virtualbox.org/wiki/Downloads), download the latest
-version (6.1.16 or later), and run the VirtualBox installer.  If you
+version (6.1.18 or later), and run the VirtualBox installer.  If you
 have VirtualBox installed but it is not up to date, you should
 consider updating it to the most recent version.
 
@@ -19,25 +19,24 @@ consider updating it to the most recent version.
 If you have a Window 10 computer, there is a chance your computer may
 be running under Microsoft's Hyper-V hypervisor.  Installing Docker
 Desktop on Windows 10, for example, will enable the Hyper-V hypervisor
-automatically.  If Hyper-V is running already and you are using an old
-version of VirtualBox (using version 6.1.16 or later ought to avoid
-this problem), you will get an error message when you try to start
-your RACK box:
+automatically.  If Hyper-V is running already and you are using a
+version of VirtualBox older than 6.1.16, you will get an error message
+when you try to start your RACK box:
 
 ```text
-Failed to open a session for the virtual machine rack-box-v4.1.
+Failed to open a session for the virtual machine rack-box-v5.0.
 VMMR0_DO_NEM_INIT_VM failed: VERR_NEM_MISSING_KERNEL_API (VERR_NEM_MISSING_KERNEL_API).
 VT-x is not available (VERR_VMX_NO_VMX).
 ```
 
-If you can't use VirtualBox 6.1.16 or later, I'll give you a Windows
-PowerShell command to run as Administrator that will turn off the
-Hyper-V hypervisor at the next reboot.  Once you run the command and
-reboot your computer, you'll be able to start your RACK box without
-getting the VT-x error.  I'll also give you another Windows Powershell
-command to run as Administrator when you want to switch back to
-Docker.  After another reboot, Docker will work again although
-VirtualBox will have a VT-x error again.
+If you can't or don't want to use the latest version of VirtualBox,
+you can run a Windows PowerShell command with Administrator privilege
+that will turn off the Hyper-V hypervisor at the next reboot.  Once
+you run that command and reboot your computer, you'll be able to start
+your RACK box without getting the VT-x error.  I'll also give you
+another Windows Powershell command to run as Administrator when you
+want to switch back to Docker.  After another reboot, Docker will work
+again although VirtualBox will have a VT-x error again.
 
 1. Open the Start Menu, expand the Windows PowerShell menu, right
    click on the Windows Powershell command, and select Run as
@@ -93,9 +92,9 @@ On Mac computers, you can add the `unzip` program using
 <details><summary>Windows</summary>
 
 On Windows computers, you can install Cygwin, Git Bash for Windows, or
-a Linux distribution in Windows Subsystem for Linux (WSL).  I
-recommend installing WSL because Microsoft supports WSL well and
-provides easy to follow
+a Linux distribution in Windows Subsystem for Linux (WSL).  I like to
+install WSL myself because Microsoft supports WSL well and provides
+easy to follow
 [instructions](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 for installing WSL on Windows 10.
 
@@ -127,18 +126,18 @@ split zip files.
 
 To get a VirtualBox rack-box image, you will need to download [three
 files](https://github.com/ge-high-assurance/RACK/releases/):
-rack-box-virtualbox-v4.1.zip00, rack-box-virtualbox-v4.1.zip01, and
-rack-box-virtualbox-v4.1.zip02.  You will need to concatenate the
+rack-box-virtualbox-v5.0.zip00, rack-box-virtualbox-v5.0.zip01, and
+rack-box-virtualbox-v5.0.zip02.  You will need to concatenate the
 split zip files back together into an unsplit zip file, then run unzip
 to unpack the VirtualBox rack-box image:
 
 ```shell
-$ cat rack-box-virtualbox-v4.1.zip?? > rack-box-virtualbox-v4.1.zip
-$ unzip rack-box-virtualbox-v4.1.zip
-Archive:  rack-box-virtualbox-v4.1.zip
-   creating: rack-box-virtualbox-v4.1/
-  inflating: rack-box-virtualbox-v4.1/rack-box-v4.1-disk001.vmdk
-  inflating: rack-box-virtualbox-v4.1/rack-box-v4.1.ovf
+$ cat rack-box-virtualbox-v5.0.zip?? > rack-box-virtualbox-v5.0.zip
+$ unzip rack-box-virtualbox-v5.0.zip
+Archive:  rack-box-virtualbox-v5.0.zip
+   creating: rack-box-virtualbox-v5.0/
+  inflating: rack-box-virtualbox-v5.0/rack-box-v5.0-disk001.vmdk
+  inflating: rack-box-virtualbox-v5.0/rack-box-v5.0.ovf
 ```
 
 To import the rack-box image into VirtualBox, perform the following
@@ -147,7 +146,7 @@ steps:
 1. Start VirtualBox.
 2. Click "Import" to start importing the RACK box.
 3. Tell the import wizard where to find the unzipped
-   rack-box-virtualbox-v4.1 folder and tell it to open the ".ovf" file
+   rack-box-virtualbox-v5.0 folder and tell it to open the ".ovf" file
    in that folder.
 4. Keep clicking through the wizard to the end and let VirtualBox
    import the rack-box image.
@@ -155,7 +154,7 @@ steps:
 ## Step 3: Change your RACK box's network adapter
 
 Once the import is complete, you will find the imported VM with the
-name "rack-box-v4.1" in VirtualBox's list of virtual machines.  Click on
+name "rack-box-v5.0" in VirtualBox's list of virtual machines.  Click on
 the VM's name to select it and then click on "Settings" to change the
 VM's network adapter's setting from NAT to Bridged.  If you keep using
 the NAT adapter, you will not be able to view the RACK box's welcome

@@ -2,15 +2,18 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance. The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface. We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v4.1 Notes
+## RACK Release v5.0 Notes
 
-- [STR ontology](https://github.com/ge-high-assurance/RACK/tree/master/STR-Ontology) overlays
-- a set of generic [ingestion nodegroups](https://github.com/ge-high-assurance/RACK/tree/master/nodegroups/ingestion) and [CDRs](https://github.com/ge-high-assurance/RACK/tree/master/nodegroups/CDR)
-- Includes the following from v4.0
-  - [GrammaTech ontology](https://github.com/ge-high-assurance/RACK/tree/master/GrammaTech-Ontology) overlays
-  - SPARQLgraph [union queries](https://github.com/ge-semtk/semtk/wiki/Queries-Advanced-Topics)
-  - updated RACK-Ontology file structure (i.e., [Turnstile](https://github.com/ge-high-assurance/RACK/tree/master/Turnstile-Ontology) has been moved out of RACK-Ontology)
-  - Turnstile sample data updated with examples of `satisfiedBy` DO-178C objectives. (See [Objective.csv](https://github.com/ge-high-assurance/RACK/blob/master/Turnstile-Ontology/99-Utils/Data/Objective.csv) and the [Objective ingest nodegroup](https://github.com/ge-high-assurance/RACK/blob/master/Turnstile-Ontology/99-Utils/NodeGroups/Ingest-Objective.json).)
+- Made some changes to RACK ontology (click [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-v5.0-Ontology-Changelog) for more details)
+- Updated ASSIST tooling with ability to use additional recognizers
+- Updated Turnstile example to use ASSIST for software structure data generation and ingestion
+- Pulled process data into extra data graphs with separate names (ARP-475A, DO-330, DO-178C, MIL-STD-881D)
+- Updated names of query nodegroups' returned results to follow naming convention (click [here](https://github.com/ge-high-assurance/RACK/blob/master/nodegroups/queries/README.md) for more details)
+- Added example to Turnstile illustrating how to provide dateTime information in a CSV file (click [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-dateTime) for more details)
+- Added Ada analysis tooling from Galois
+- Improved performance for data ingestion and querying
+- Scripts and data for loading in Boeing example: RACK V5 is not preloaded with this data but these have been sent to all ARCOS performers.
+- Added support for runtime constraints and multiple data-graphs to the RACK CLI (click [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI) for more details)
 
 ## RACK Services
 
