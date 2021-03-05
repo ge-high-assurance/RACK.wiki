@@ -1,3 +1,6 @@
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
+
 # Turnstile Model v2.0
 
 ## Turnstile Software Development Plan

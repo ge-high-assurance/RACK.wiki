@@ -1,3 +1,6 @@
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
+
 :construction: :construction:
 :construction_worker: Dave Archer (dwa@galois.com)
 

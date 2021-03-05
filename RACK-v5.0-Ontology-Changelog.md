@@ -1,6 +1,10 @@
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
+
 This is a list of ontology changes between RACK v4.1 and RACK v5.0 to assist with forward compatibility.
 
 ### property changes
+
 |CLASS|properties removed|use instead|comment|
 |-----|------------------|-----------|-------|
 |ENTITY|fileParent|definedIn|
@@ -10,6 +14,7 @@ This is a list of ontology changes between RACK v4.1 and RACK v5.0 to assist wit
 |REQUIREMENT|text|description|description is inherited from ENTITY. Use this property instead.
 
 ### class changes
+
 |removed / renamed CLASS|new CLASS|comment|
 |-------------|---------|-------|
 |ANALYSIS_REPORT|ANALYSIS_OUTPUT||
@@ -17,6 +22,7 @@ This is a list of ontology changes between RACK v4.1 and RACK v5.0 to assist wit
 |COMPONENT|SWCOMPONENT|(note: this is also present in STR-Ontology). Dropped annotations, controlFlowsToConditionally, controlFlowsToUnconditionally, definedIn, requirements properties on it. Mentions and subcomponentOf property range is made more specific (from ENTITY to SWCOMPONENT)|SOFTWAREAGENT|none||
 
 ### range changes
+
 |property|CLASS|comment|
 |--------|-----|-------|
 |assesses|CONFIDENCE_ASSESSMENT|now a type of wasImpactedBy (earlier it was a type of wasDerivedFrom)|
@@ -43,6 +49,7 @@ This is a list of ontology changes between RACK v4.1 and RACK v5.0 to assist wit
 |verifies|TEST|now a type of wasImpactedBy (earlier it was a type of wasDerivedFrom)|
 
 ### COMPONENT_TYPE and ANALYSIS_ANNOTATION changes
+
 The following types have been updated to follow camel casing naming convension for none CLASS types.
 |CLASS|old instance name|new instance name|
 |-----|-----------------|-----------------|

@@ -1,11 +1,13 @@
+<!-- markdownlint-disable line-length -->
+
 # Building RACK on MODEL
 
 This document explains an update to the RACK ontology. Previously we were accounting for performer/tool specific properties of RACK instance data through subclassing RACK classes in performer-specific ontology overlays. This new approach will focus on the core RACK classes being much more structural and moving the different interpretations of these classes to model-classes that can be attached to them.
 
 We achieve this with a new core class: `MODEL`
 
-```
-MODEL 
+```text
+MODEL
     is a type of ENTITY
     described by models with a single value of type THING.
 ```
@@ -30,7 +32,7 @@ Let's consider an example. If we had a requirement that had three facets to it, 
 
 GrammaTech has a model of requirements that breaks then down into different text components along with confidence that each component was correctly distinguished.
 
-```
+```text
 AcertRequirementModel
   is a type of MODEL
   described by textConfidence with values of type double,

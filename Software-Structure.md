@@ -1,3 +1,6 @@
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
+
 The ontology has been expanded to capture elements of software structure such as
 functions, variables, and classes. This part of the ontology is designed to be
 extensible to suit the needs of TA1 and TA3 performers. The central notion is

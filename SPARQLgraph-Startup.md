@@ -1,3 +1,6 @@
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
+
 # Start SPARQLgraph
 
 Depending upon your installation method, the SPARQLgraph application may initialize slightly differently.  The goal of this page is to troubleshoot so that you can bring up <http://localhost/sparqlGraph/> in your browser, and see a screen that looks like this:

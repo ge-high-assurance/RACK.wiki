@@ -18,3 +18,4 @@
 - [[RACK-Assist-Tools]]
 - [[RACK-Assist-Bin-Tools]]
 - [[RACK-CLI]]
+- [[Copyright]]

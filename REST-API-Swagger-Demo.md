@@ -1,3 +1,6 @@
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
+
 This page presents RACK-specific demos of a much larger system that is more fully documented on the SemTK [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook).  Swagger is one of the many ways a REST API can be explored.
 
 ## Getting Started

@@ -1,3 +1,5 @@
+<!-- markdownlint-disable line-length -->
+
 # Problem
 
 When ingesting data into RACK we want to be able to process data in an order that is independent of the dependencies of that data. This allows us to process incomplete data and to process data in the order most relevant to us without first resolving dependency order. This independence will also be useful for data with circular references.
@@ -6,7 +8,7 @@ When ingesting data into RACK we want to be able to process data in an order tha
 
 In order to capture relationships to data that has yet to be ingested, we create placeholder objects in the data. By consistently selecting identifiers we can ensure the placeholder objects will coincide with actual ingestion of that data.
 
-The RACK ontology is quite flexible and many relationships use a very generic range type. The SemTK system expects to know the *type* of instance data when it is created. This means when we create the placeholders we might create them at the correct type. 
+The RACK ontology is quite flexible and many relationships use a very generic range type. The SemTK system expects to know the *type* of instance data when it is created. This means when we create the placeholders we might create them at the correct type.
 
 # Encoding type information in CSV files
 
@@ -16,7 +18,7 @@ Consider the example of a `HAZARD` which can have `source` relationships with bo
 
 ## SADL representation
 
-```
+```text
 somesystem is a SYSTEM.
 hazard1 is a HAZARD.
 hazard2 is a HAZARD

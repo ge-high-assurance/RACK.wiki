@@ -1,3 +1,5 @@
+<!-- markdownlint-disable line-length -->
+
 # Open Ontology Questions
 
 This page is where I'm dumping some of the open questions I have on the ontology that I don't want to forget. Anyone is free to add additional content including new questions, discussion, or answers. Not all of these questions are going to get answers but hopefully thinking about them will help guide the design process.

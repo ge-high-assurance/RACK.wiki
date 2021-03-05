@@ -1,5 +1,5 @@
-RACK ASSIST
-===========
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
 
 (Automated Software Structure Ingestion and System Testing)
 

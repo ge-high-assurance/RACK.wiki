@@ -1,3 +1,6 @@
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
+
 This demo will show you how to run queries against the Turnstile demo.
 
 Before diving into this demo, you may want to spend some time with the [Hello World SPARQLgraph](https://github.com/ge-semtk/semtk/wiki/Hello-World-SPARQLgraph) demo to get a general sense of how SPARQLgraph interacts with a triplestore.

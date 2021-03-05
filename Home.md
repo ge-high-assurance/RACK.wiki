@@ -1,3 +1,5 @@
+<!-- markdownlint-disable line-length -->
+
 # Welcome to the RACK Project
 
 Our ARCOS TA2 team welcomes you to our RACK project.  **RACK** is a

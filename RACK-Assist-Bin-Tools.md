@@ -1,3 +1,6 @@
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
+
 This directory contains Prolog modules offering tools for loading OWL models in
 and out of a Fuseki instance, as well as several Prolog relations for querying
 the ontology.

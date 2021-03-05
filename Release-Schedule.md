@@ -1,4 +1,5 @@
-### Release Schedule
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
 
 Below are target dates for major RACK releases during Phase 1 of ARCOS. See also RACK [release notes](https://github.com/ge-high-assurance/RACK/releases).
 

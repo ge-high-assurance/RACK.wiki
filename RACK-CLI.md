@@ -1,4 +1,5 @@
-# RACK CLI
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
 
 The RACK command-line interface (the `rack` program) can
 
@@ -249,7 +250,7 @@ We support the following constraint operations:
 - `<=` greater-than or equal-to
 - `~` regular expression
 - `:...<>...` between
-- `:...<=>...` inclusive-between 
+- `:...<=>...` inclusive-between
 
 To specify a constraint you'll pass a string containing the: constraint ID,
 operator, and value. Multiple constraint variables can be specified at the same time,
@@ -260,12 +261,12 @@ operators.
 
 Examples:
 
-```
+```shell
 # Example using exact matches
 rack data export "query Requirements decomposition" \
   --data-graph http://rack001/data \
   --constraint req=HLR-1 \
-  --constraint decomposition=IN-LLR-2 
+  --constraint decomposition=IN-LLR-2
 
 # Example using regular expressions
 rack data export "query Requirements decomposition" \
@@ -278,14 +279,13 @@ rack data export "example nodegroup" \
   --constraint "generatedAtTime:2020-01-01T00:00:00Z<=>2020-12-31T23:59:59:59Z"
 ```
 
-
 ### Count result rows
 
 The number of results a nodegroup would generate can be obtained
 using the `count` sub-command.
 
 ```shell
-(venv) $ rack data count --data-graph "http://rack001/data" "ingest07 test results" 
+(venv) $ rack data count --data-graph "http://rack001/data" "ingest07 test results"
 16
 ```
 
@@ -315,15 +315,4 @@ query Control Flow From Function.json           query System Structure.json
 
 ## Hacking
 
-See [dev/README.md](dev/README.md).
-
----
-Copyright (c) 2020, Galois, Inc.
-
-All Rights Reserved
-
-This material is based upon work supported by the Defense Advanced Research Projects Agency (DARPA) under Contract No. FA8750-20-C-0203.
-
-Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the Defense Advanced Research Projects Agency (DARPA).
-
-Distribution Statement "A" (Approved for Public Release, Distribution Unlimited)
+See [dev/README.md](https://github.com/ge-high-assurance/RACK/tree/master/cli/dev).

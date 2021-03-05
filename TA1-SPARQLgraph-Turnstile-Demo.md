@@ -1,3 +1,6 @@
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
+
 This demo will show you how to
 
 * set up a connection using the RACK model graph and your own data graph
@@ -61,7 +64,7 @@ You have successfully set up a new connection that will not interfere with the p
 
 ## Load data
 
-Data can be loaded into RACK using the [CLI](https://github.com/ge-high-assurance/RACK/tree/master/cli) or SPARALgraph. This tutorial will walk you through the latter. 
+Data can be loaded into RACK using the [CLI](https://github.com/ge-high-assurance/RACK/tree/master/cli) or SPARALgraph. This tutorial will walk you through the latter.
 
 Get ready to load data by locating this folder in git using a tool (e.g. Windows Explorer) that will allow you to drag and drop files into your SPARQLgraph web browser launched in RACK-in-a-Box: [RACK-Ontology/models/Turnstile-Ontology/99-Utils/Data](https://github.com/ge-high-assurance/RACK/tree/master/Turnstile-Ontology/99-Utils/Data)
 
