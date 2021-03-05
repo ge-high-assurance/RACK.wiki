@@ -57,4 +57,4 @@ This design helps with discoverability. Here are some examples of queries we can
 - List all models of a certain type
 - List all the subtypes of models
 
-Note that the `models` relation is not directional. Even though its definition is on the `MODEL` type, it can be used as attached to any other `THING`
+Note that the `models` relation is not directional. Even though its definition is on the `MODEL` type, it can be used as attached to any other `THING`.
