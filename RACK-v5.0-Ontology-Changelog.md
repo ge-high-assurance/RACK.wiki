@@ -7,19 +7,20 @@ This is a list of ontology changes between RACK v4.1 and RACK v5.0 to assist wit
 
 |CLASS|properties removed|use instead|comment|
 |-----|------------------|-----------|-------|
-|ENTITY|fileParent|definedIn|
-|OP_ENV|envConstraint||not needed at this point
-|ORGANIZATION|name|title|
-|PERSON|name|title|
-|REQUIREMENT|text|description|description is inherited from ENTITY. Use this property instead.
+|ENTITY|fileParent|definedIn||
+|OP_ENV|envConstraint||not needed at this point|
+|ORGANIZATION|name|title||
+|PERSON|name|title||
+|REQUIREMENT|text|description|description is inherited from ENTITY. Use this property instead.|
 
 ### class changes
 
 |removed / renamed CLASS|new CLASS|comment|
-|-------------|---------|-------|
+|-----------------------|---------|-------|
 |ANALYSIS_REPORT|ANALYSIS_OUTPUT||
-|COLLECTION|DOCUMENT|For the following classes, they are now a type of DOCUMENT. (Earlier they were a type of COLLECTION.) For these classes, all their properties are dropped: DESCRIPTION, PLAN, PROCEDURE, REPORT, REQUEST, SPECIFICATION. (They have properties via inheritance from DOCUMENT.)
-|COMPONENT|SWCOMPONENT|(note: this is also present in STR-Ontology). Dropped annotations, controlFlowsToConditionally, controlFlowsToUnconditionally, definedIn, requirements properties on it. Mentions and subcomponentOf property range is made more specific (from ENTITY to SWCOMPONENT)|SOFTWAREAGENT|none||
+|COLLECTION|DOCUMENT|For the following classes, they are now a type of DOCUMENT. (Earlier they were a type of COLLECTION.) For these classes, all their properties are dropped: DESCRIPTION, PLAN, PROCEDURE, REPORT, REQUEST, SPECIFICATION. (They have properties via inheritance from DOCUMENT.)|
+|COMPONENT|SWCOMPONENT|(note: this is also present in STR-Ontology). Dropped annotations, controlFlowsToConditionally, controlFlowsToUnconditionally, definedIn, requirements properties on it. Mentions and subcomponentOf property range is made more specific (from ENTITY to SWCOMPONENT)|
+|SOFTWAREAGENT|none|||
 
 ### range changes
 
@@ -51,6 +52,7 @@ This is a list of ontology changes between RACK v4.1 and RACK v5.0 to assist wit
 ### COMPONENT_TYPE and ANALYSIS_ANNOTATION changes
 
 The following types have been updated to follow camel casing naming convension for none CLASS types.
+
 |CLASS|old instance name|new instance name|
 |-----|-----------------|-----------------|
 |COMPONENT_TYPE|BINARY_BASIC_BLOCK|BinaryBasicBlock|
