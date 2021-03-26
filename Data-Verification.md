@@ -1,0 +1,24 @@
+The RACK tooling provides multiple methods for verifying the data that is loaded into rack:
+  * The `check` tool in the ASSIST toolset
+  * SemTK verifications added to JSON nodegroup definitions.
+The SemTK verification is performed when ingesting via the nodegroup.  The `check` tool verifications can be run at any time on either local OWL files or a live RACK database to perform verification on the existing data.
+
+There are two types of verification:
+  A. validity  -- does the data map to valid ontology elements and have valid values
+  B. consistency -- does the data integrate with existing data properly
+
+The following is a summary of the various checks currently available:
+
+
+| Check | Tool | Validity? | Consistency? | Description |
+| :---- | :--- | :-------: | :----------: | :---------- |
+| missing notes | check | ✅ | | Each defined item should have a description of that item.  This can be provided via a SADL `note` field or the corresponding CSV column entry |
+| ontology basis | check | ✅ | | All defined items should have an inheritance from one of the items defined in the `PROV-S` set of base classes.  Items which do not inherit from one of these are likely to be data islands and not integrated properly with the rest of the data. |
+| instance types | check | | ✅ | Verifies that an object isn't declared to be an instance of multiple separate ontology classes |
+| cardinality | check | ✅ | ✅ | Verifies that object property relations conform to the cardinality restrictions defined in the ontology (e.g. must be one, must be more than 0, etc.). In RDF/OWL terms, a "Restriction". |
+| multiple optional | check | ✅ | ✅ | Verifies that object properties marked as optional are either not specified or specified only once (conceptually a subset of cardinality, but in RDF/OWL terms, a "FunctionalProperty") |
+| invalid enum value | check | ✅ | | Specification of a property value that is not one of the valid enumerated set of values. |
+| wrong type | check | ✅  | | Providing a value of the wrong type, based on the ontology (e.g. specifying a string where an object is needed) |
+| value range exceeded | check | ✅  | | Specification of a value outside the defined range for values of that property (when defined) |
+
+Additional checks may be provided in future versions  of RACK.
