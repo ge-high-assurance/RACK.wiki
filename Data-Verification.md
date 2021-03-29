@@ -1,14 +1,23 @@
-The RACK tooling provides multiple methods for verifying the data that is loaded into rack:
-  * The `check` tool in the ASSIST toolset
-  * SemTK verifications added to JSON nodegroup definitions.
-The SemTK verification is performed when ingesting via the nodegroup.  The `check` tool verifications can be run at any time on either local OWL files or a live RACK database to perform verification on the existing data.
+<!-- markdownlint-disable first-line-heading -->
+<!-- markdownlint-disable line-length -->
+
+The RACK tooling provides multiple methods for verifying the data that
+is loaded into rack:
+
+* The `check` tool in the ASSIST toolset
+* SemTK verifications added to JSON nodegroup definitions.
+
+The SemTK verification is performed when ingesting via the nodegroup.
+The `check` tool verifications can be run at any time on either local
+OWL files or a live RACK database to perform verification on the
+existing data.
 
 There are two types of verification:
-  A. validity  -- does the data map to valid ontology elements and have valid values
-  B. consistency -- does the data integrate with existing data properly
+
+a. validity -- does the data map to valid ontology elements and have valid values
+b. consistency -- does the data integrate with existing data properly
 
 The following is a summary of the various checks currently available:
-
 
 | Check | Tool | Validity? | Consistency? | Description |
 | :---- | :--- | :-------: | :----------: | :---------- |
@@ -21,4 +30,4 @@ The following is a summary of the various checks currently available:
 | wrong type | check | ✅  | | Providing a value of the wrong type, based on the ontology (e.g. specifying a string where an object is needed) |
 | value range exceeded | check | ✅  | | Specification of a value outside the defined range for values of that property (when defined) |
 
-Additional checks may be provided in future versions  of RACK.
+Additional checks may be provided in future versions of RACK.

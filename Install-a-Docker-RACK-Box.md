@@ -44,7 +44,7 @@ When you know Docker is working, type the following command to
 download a Docker rack-box image to your computer:
 
 ```shell
-docker pull gehighassurance/rack-box:v5.0
+docker pull gehighassurance/rack-box:v5.1
 ```
 
 ## Step 3: Start your RACK box
@@ -53,7 +53,7 @@ Now you are ready to start your RACK box.  Type the following command
 to run your new rack-box image on your computer:
 
 ```shell
-docker run --detach -p 80:80 -p 12050-12092:12050-12092 gehighassurance/rack-box:v5.0
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 gehighassurance/rack-box:v5.1
 ```
 
 You can troubleshoot some problems by monitoring your RACK box's logs.
@@ -86,7 +86,7 @@ rerun your rack-box image using the additional argument `-e
 WEB_HOST=192.168.1.151`:
 
 ```shell
-docker run --detach -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 gehighassurance/rack-box:v5.0
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 gehighassurance/rack-box:v5.1
 ```
 
 Now other computers should be able to visit your RACK box's welcome
@@ -101,7 +101,7 @@ user interface and call your RACK services.
 
 Please be aware that Docker containers are designed to be
 shorter-lived than virtual machines.  A Docker image like
-`gehighassurance/rack-box:v5.0` is immutable and read-only.  When you type
+`gehighassurance/rack-box:v5.1` is immutable and read-only.  When you type
 "docker run", you are starting up a new Docker container with a
 brand-new filesystem copied from the rack-box image.  If you upload
 some data to your RACK box which makes some changes to the container's
@@ -127,13 +127,13 @@ you can save your changes to a new immutable rack-box image with a
 "docker commit" command:
 
 ```shell
-docker container commit CONTAINER my-name/rack-box:v5.0
+docker container commit CONTAINER my-name/rack-box:v5.1
 ```
 
 Replace `CONTAINER` above with your container's name or id in the
 Docker Dashboard and replace `my-name` with any name you want in order
 to give your saved image a different name than
-`gehighassurance/rack-box:v5.0`.
+`gehighassurance/rack-box:v5.1`.
 
 This command will create a new rack-box image containing all of your
 changes to the original rack-box image.  Then you can run your new

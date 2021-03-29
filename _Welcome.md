@@ -2,18 +2,16 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v5.0 Notes
+## RACK Release v5.1 Notes
 
-- Made some changes to RACK ontology (click [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-v5.0-Ontology-Changelog) for more details)
-- Updated ASSIST tooling with ability to use additional recognizers
-- Updated Turnstile example to use ASSIST for software structure data generation and ingestion
-- Pulled process data into extra data graphs with separate names (ARP-475A, DO-330, DO-178C, MIL-STD-881D)
-- Updated names of query nodegroups' returned results to follow naming convention (click [here](https://github.com/ge-high-assurance/RACK/blob/master/nodegroups/queries/README.md) for more details)
-- Added example to Turnstile illustrating how to provide dateTime information in a CSV file (click [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-dateTime) for more details)
-- Added Ada analysis tooling from Galois
-- Improved performance for data ingestion and querying
-- Scripts and data for loading in Boeing example: RACK V5 is not preloaded with this data but these have been sent to all ARCOS performers.
-- Added support for runtime constraints and multiple data-graphs to the RACK CLI (click [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI) for more details)
+This release has the following changes:
+
+- Ontology changes
+  - MODEL ontology extension ([#299](https://github.com/ge-high-assurance/RACK/pull/299))
+  - In STR-Ontology, StrInPort and StrOutPort are subtypes of StrPort
+- Migration tool for nodegroups across ontology changes - Beta version ([#323](https://github.com/ge-high-assurance/RACK/pull/323))
+- Enhanced nodegroup error detection in SemTK SPARQLgraph
+- Quicker RACK-in-a-Box startup ([#315](https://github.com/ge-high-assurance/RACK/issues/315))
 
 ## RACK Services
 

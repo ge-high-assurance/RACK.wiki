@@ -18,4 +18,5 @@
 - [[RACK-Assist-Tools]]
 - [[RACK-Assist-Bin-Tools]]
 - [[RACK-CLI]]
+- [[Data-Verification]]
 - [[Copyright]]
