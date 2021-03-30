@@ -5,7 +5,7 @@ The RACK tooling provides multiple methods for verifying the data that
 is loaded into RACK:
 
 * The `check` tool in the ASSIST toolset
-* SemTK verifications added to JSON nodegroup definitions.
+* SemTK `ingest` performs verifications against both the model and nodegroup ingestion rules.
 
 The SemTK verification is performed when ingesting via the nodegroup.
 The `check` tool verifications can be run at any time on either local
@@ -26,8 +26,10 @@ The following is a summary of the various checks currently available:
 | instance types | check | | ✅ | Verifies that an object isn't declared to be an instance of multiple separate ontology classes. |
 | cardinality | check | ✅ | ✅ | Verifies that object property relations conform to the cardinality restrictions defined in the ontology (e.g. must be one, must be more than 0, etc.). In RDF/OWL terms, a "Restriction". |
 | multiple optional | check | ✅ | ✅ | Verifies that object properties marked as optional are either not specified or specified only once (conceptually a subset of cardinality, but in RDF/OWL terms, a "FunctionalProperty"). |
-| invalid enum value | check | ✅ | | Specification of a property value that is not one of the valid enumerated set of values. |
-| wrong type | check | ✅  | | Providing a value of the wrong type, based on the ontology (e.g. specifying a string where an object is needed). |
-| value range exceeded | check | ✅  | | Specification of a value outside the defined range for values of that property (when defined). |
+| invalid enum value | check, ingest | ✅ | | Specification of a property value that is not one of the valid enumerated set of values. |
+| wrong type | check, ingest | ✅  | | Providing a value of the wrong type, based on the ontology (e.g. specifying a string where an object is needed). |
+| value range exceeded | check, ingest | ✅  | | Specification of a value outside the defined range for values of that property (when defined). |
+
+Semtk ```ingest``` templates optionally contain validation steps that are independent of the model, such as non-empty columns. See [data validation page](https://github.com/ge-semtk/semtk/wiki/Ingesting-CSV-Data#data-validation).   More information about how ```ingest``` translates input strings to typed values is found in [ingestion type handling page](https://github.com/ge-semtk/semtk/wiki/Ingestion-Type-Handling)
 
 Additional checks may be provided in future versions of RACK.
