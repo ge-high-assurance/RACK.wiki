@@ -30,6 +30,8 @@ The following is a summary of the various checks currently available:
 | wrong type | check, ingest | ✅  | | Providing a value of the wrong type, based on the ontology (e.g. specifying a string where an object is needed). |
 | value range exceeded | check, ingest | ✅  | | Specification of a value outside the defined range for values of that property (when defined). |
 
-Semtk ```ingest``` templates optionally contain validation steps that are independent of the model, such as non-empty columns. See [data validation page](https://github.com/ge-semtk/semtk/wiki/Ingesting-CSV-Data#data-validation).   More information about how ```ingest``` translates input strings to typed values is found in [ingestion type handling page](https://github.com/ge-semtk/semtk/wiki/Ingestion-Type-Handling)
+Semtk ```ingest``` templates: 
+- optionally contain validation steps that are independent of the model, such as non-empty columns. See [data validation page](https://github.com/ge-semtk/semtk/wiki/Ingesting-CSV-Data#data-validation)
+- translate input strings into typed values using rules explained at [ingestion type handling page](https://github.com/ge-semtk/semtk/wiki/Ingestion-Type-Handling)
 
 Additional checks may be provided in future versions of RACK.
