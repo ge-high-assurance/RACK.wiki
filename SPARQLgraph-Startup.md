@@ -5,7 +5,7 @@
 
 ***
 
-**Important:** If you have used versions of RACK, it is important to clear your browsers cache before proceeding.
+**Important:** If you have used previous versions of RACK, it is important to clear your browsers cache before proceeding.
 
 ***
 
