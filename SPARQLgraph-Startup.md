@@ -3,6 +3,12 @@
 
 # Start SPARQLgraph
 
+***
+
+**Important:** If you have used versions of RACK, it is important to clear your browsers cache before proceeding.
+
+***
+
 Depending upon your installation method, the SPARQLgraph application may initialize slightly differently.  The goal of this page is to troubleshoot so that you can bring up <http://localhost/sparqlGraph/> in your browser, and see a screen that looks like this:
 
 ![SPARQLgraph-main.png](images/SPARQLgraph-main.png)
@@ -10,6 +16,8 @@ Depending upon your installation method, the SPARQLgraph application may initial
 ## What you might see instead
 
 If you see **no connection** has been loaded and there is **no model** shown on the left, then no connection is loaded.  Continue with the instructions below.
+
+If you see javascript errors or unexpected behavior, be sure your browser cache has been cleared and reload.
 
 ## Load the connection
 
