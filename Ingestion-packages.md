@@ -1,0 +1,98 @@
+# Introduction
+First step for creating ingestion packages are to understand what ingestion packages are.  An ingestion package is simply a zip file that includes RACK data that can be loaded into a RACK-in-a-box instance.  A good, well-formed ingestion package should have no dependencies outside the base RACK Ontology and should include a RACK-CLI ingestion script.  When properly created all that should be required to load a ingestion package into RACK is to simply unzip the file and run the load script via the RACK CLI.
+
+Example Zip File Contents:
+```
+Example.zip
+  ├─InstanceData
+  |  ├─NewOnt1.csv
+  |  ├─NewOnt2.csv
+  │  └─import.yaml
+  ├─nodegroups
+  |  ├─IngestNewOnt.json
+  │  └─store_data.csv
+  ├─OwlModels
+  |  ├─NewOnt.owl
+  │  └─import.yaml
+  └─Load-IngestionExample.sh
+```
+
+# Anatomy of a Ingestion Package
+An Ingestion Pack will typically consist of the following:
+1. An Ingestion Script
+1. Ontology Updates (Optional)
+1. Additional Nodegroups (Optional)
+1. Instance Data
+
+
+
+## Ingestion Script
+The ingestion script for a ingestion package is a simple sh script that is used invoke the RACK CLI to ingest any Ontology, Nodegroups, or Instance Data into RACK.  Typically it is best to first ingest any Ontology updates, followed by any Nodegroups and lastly the Instance Data. 
+
+Example.zip/Load-IngestionExample.sh contents:
+```
+#!/bin/sh
+# Copyright (c) 2020, General Electric Company and Galois, Inc.
+set -eu
+BASEDIR=$(dirname "$0")
+echo "$BASEDIR"
+if ! command -v rack > /dev/null
+then
+	cat <<-END
+		ERROR: rack cli tool not found in PATH
+		
+		Installation instructions are available at
+		https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI#install-dependencies
+		or locally in README.md
+		
+		If you've already installed RACK CLI, please activate your virtual environment
+		
+		macOS/Linux: source venv/bin/activate
+		Windows:     venv\\Scripts\\activate.bat
+		PowerShell:  venv\\Scripts\\Activate.ps1
+	END
+	exit 1
+fi
+
+rack model import $BASEDIR/OwlModels/import.yaml
+
+rack nodegroups import $BASEDIR/nodegroups
+
+rack data import $BASEDIR/InstanceData/import.yaml
+```
+
+Those familiar with shell scripting will likely need no explanation but for others a short description is as follows:
+1. Find the folder that this script is located in and store this as a variable BASEDIR
+1. Check to see if the RACK CLI is available, if not print and message about activating the CLI and quit the script.
+1. Use RACK CLI to load ontology specified by a import.yaml file located in the OwlModels subdirectory of the BASEDIR
+1. Use RACK CLI to load nodegroups specified by a stor_data.csv file located in the nodegroups subdirectory of the BASEDIR
+1. Use RACK CLI to load instance data specified by a import.yaml file located in the InstanceData subdirectory of the BASEDIR
+
+This order of loading to the RACK is typically important, the loading of Instance Data, maybe dependent on the Additional Nodegroups, and those nodegroups may be dependent on the Ontology Updates. While this may not always be the case it is best use this ingestion order to mitigate any risk of unknown dependencies.
+
+Additionally multiple lines for each RACK CLI step could be included, if multiple lines are used care should be taken on the ingestion of Instance Data to ensure that a correct load order for the multiple lines.  Typically data should be ingested from a higher level to lower level order (i.e. System Requirements are ingested before Software Requirements, Software Requirements are ingested before Source or Testing Data).
+
+## Ontology Updates
+Ontology Updates are provided in owl formats, generation of the owl files is outside the scope of this readme, but typically the owl files are created through the use of another tool such as SADL. One or more Owl Model can be housed in the directory and the import.yaml is used to define what is to be loaded into RACK at ingestion time.
+
+Example.zip/OwlModels/import.yaml contents:
+```
+# This file is intended to be used using the rack.py script found
+# in RACK-Ontology/scripts/
+#
+# Script documentation is available in RACK-Ontology/scripts/README.md
+files:
+- NewOnt.owl
+```
+This is simply says that the single owl file is being loaded into RACK.
+
+## Additional Nodegroups
+Additional Nodegroups are provided in owl formats, again the generation of the json files is not covered by this README, but typically the json files are created by using SemTK. One or more Nodegroups can be present in the directory and the store_data.csv is used to define what nodegroups are to be uploaded to RACK, as well as the description data that is to be included in the Nodegroup store.
+
+Example.zip/nodegroups/store_data.csv contents:
+```
+ID,comments,creator,jsonFile
+IngestNewOnt,Nodegroup for ingesting NewOnt class from the Ingestion Package Example,Example,IngestNewOnt.json
+```
+
+## Instance Data
