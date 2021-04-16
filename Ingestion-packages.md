@@ -114,14 +114,22 @@ ingestion-steps:
 ```
 
 More details on this format are available with the documentation of the RACK CLI, but the short explanation of this file:
-Load this data into a specified graph `data-graph: "http://rack001/data"`
-Load the data in the following order: `ingestion-steps:`
-    Load NewOnt1.csv using the Nodegroup with an ID of IngestNewOnt `- {nodegroup: "IngestNewOnt", csv: "NewOnt1.csv"}`
-    Load REQUIREMENT1.csv using the Nodegroup with an ID of ingest_REQUIREMENT `- {nodegroup: "ingest_REQUIREMENT", csv: "REQUIREMENT1.csv"}`
-    Load NewOnt2.csv using the Nodegroup with an ID of IngestNewOnt `- {nodegroup: "IngestNewOnt", csv: "NewOnt2.csv"}`
-    Load REQUIREMENT2.csv using the Nodegroup with an ID of ingest_REQUIREMENT `- {nodegroup: "ingest_REQUIREMENT", csv: "REQUIREMENT2.csv"}`
+
+`data-graph: "http://rack001/data"` -> Load this data into the specified graph 
+
+`ingestion-steps:` -> Load the data in the following  
+
+`- {nodegroup: "IngestNewOnt", csv: "NewOnt1.csv"}` -> Load NewOnt1.csv using the Nodegroup with an ID of IngestNewOnt 
+
+`- {nodegroup: "ingest_REQUIREMENT", csv: "REQUIREMENT1.csv"}` -> Load REQUIREMENT1.csv using the Nodegroup with an ID of ingest_REQUIREMENT 
+
+`- {nodegroup: "IngestNewOnt", csv: "NewOnt2.csv"}` -> Load NewOnt2.csv using the Nodegroup with an ID of IngestNewOnt 
+
+`- {nodegroup: "ingest_REQUIREMENT", csv: "REQUIREMENT2.csv"}` -> Load REQUIREMENT2.csv using the Nodegroup with an ID of ingest_REQUIREMENT 
 
 A couple of items are worth noting:
+
+Paths of CSV support defining relative paths from the yaml file location, although best practice would be to create a separate ingestion step in the ingestion script if another file location is needed.
 
 NewOnt and IngestNewOnt are using Ontology and Nodesgroups that are added by this ingestion package, if those steps are not preformed prior to loading the instance data an error will occur.
 
