@@ -3,4 +3,4 @@
 # [Example: Turnstile](Home#example-data-and-query-set)
 # How to use
 # Behind the scenes
-# Open questions
+# [Open questions](Home#open-questions)
