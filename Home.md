@@ -38,6 +38,10 @@ The [Turnstile](Turnstile-Example) is a simple example that provides a small set
 
 Users who wish to familiarize themselves with RACK via SPARQLgraph can follow these instructions to [ingest Turnstile data](TA1-SPARQLgraph-Turnstile-Demo) and [query Turnstile data](TA3-SPARQLgraph-Turnstile-Demo).
 
+## Open Questions
+* [Multiple Source Data Resolution](Multiple-Source-Data-Resolution)
+* [Open Ontology Questions](Open-Ontology-Questions)
+
 ## RACK User's Guide
 
 The RACK User's Guide includes (we hope) all you need to know to
