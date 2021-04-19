@@ -38,6 +38,13 @@ The [Turnstile](Turnstile-Example) is a simple example that provides a small set
 
 Users may wish to familiarize themselves with RACK via SPARQLgraph. Review the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki). Then, follow these instructions to [ingest Turnstile data](TA1-SPARQLgraph-Turnstile-Demo) and [query Turnstile data](TA3-SPARQLgraph-Turnstile-Demo).
 
+## Preparing your own data
+Here are some useful topics to help users prepare their own data.
+* Create an [ingestion package](Ingestion-packages) that can be shared for others to load into RiB
+* [dateTime](RACK-dateTime) formatting
+* Several methods to [verify the data in RACK](Data-Verification)
+* Use `dataInsertedBy` to capture how item was [collected for insertion into RACK](to How-to-use-"dataInsertedBy")
+
 ## Behind the Scenes
 RACK is built on a data model with a [core ontology](RACK-Data-Model). The data model includes a way to capture the software structure(Software-Structure) of a system. There is also a [MODEL](Using-MODEL) class that can be used on performer-specific ontology overlays. We also considered data ingestion order independence(Data-ingestion-order-independence). 
 
@@ -46,18 +53,3 @@ The core RACK ontology is subject to change. We provide the following [changelog
 ## Open Questions
 * [Multiple Source Data Resolution](Multiple-Source-Data-Resolution)
 * [Open Ontology Questions](Open-Ontology-Questions)
-
-## RACK User's Guide
-
-The RACK User's Guide includes (we hope) all you need to know to
-prepare for, obtain, install, run, and use our RACK-in-a-Box software
-appliance (RiB).  Versions of the guide corresponding to the latest release will
-be named appropriately and available here:
-
-- [RACK-in-a-Box User's Guide for ARCOS Performers](RACK-in-a-Box-User-Guide)
-
-As with any data model, the RACK data model can be used in many ways. Because data providers might choose
-to use the RACK data model to store data under one set of assumptions, while data consumers might choose to
-query and interpret data under another set of assumptions, it's important to make sure that the RACK data
-model is used consistently. To that end, we will offer the [RACK Cookbook](RACK-Cookbook) that recommends
-usage for common situations that we expect may appear in ARCOS.
