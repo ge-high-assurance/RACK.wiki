@@ -43,7 +43,7 @@ Here are some useful topics to help users prepare their own data.
 * Create an [ingestion package](Ingestion-packages) that can be shared for others to load into RiB
 * [dateTime](RACK-dateTime) formatting
 * Several methods to [verify the data in RACK](Data-Verification)
-* Use `dataInsertedBy` to capture how item was [collected for insertion into RACK](How-to-use-"dataInsertedBy")
+* Use `dataInsertedBy` to capture how item was [collected for insertion into RACK](How-to-use-dataInsertedBy)
 
 ## Behind the Scenes
 RACK is built on a data model with a [core ontology](RACK-Data-Model). The data model includes a way to capture the software structure(Software-Structure) of a system. There is also a [MODEL](Using-MODEL) class that can be used on performer-specific ontology overlays. We also considered data ingestion order independence(Data-ingestion-order-independence). 
