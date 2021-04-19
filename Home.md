@@ -34,7 +34,7 @@ We provide the following interfaces for interacting with RACK. We also provide s
 
 ## Example Data and Query Set
 
-The [Turnstile](Turnstile-Example) is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data for this example is part of the RACK repo--data includes CSV files, ingestion templates, and ontology extensions. This allows users to start exploring RACK and exercise queries immediately without having to provide their own data.
+The [Turnstile](Turnstile-Example) is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data for this example is part of the RACK repo--data includes CSV files, ingestion templates, and ontology extensions. RACK comes preloaded with [sample query set](RACK-Predefined-Queries). This allows users to start exploring RACK and exercise queries immediately without having to provide their own data.
 
 Users may wish to familiarize themselves with RACK via SPARQLgraph. Review the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki). Then, follow these instructions to [ingest Turnstile data](TA1-SPARQLgraph-Turnstile-Demo) and [query Turnstile data](TA3-SPARQLgraph-Turnstile-Demo).
 
