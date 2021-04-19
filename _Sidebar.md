@@ -1,5 +1,5 @@
 # [What is RACK](Home#welcome-to-the-rack-project)
-# Tools
+# [APIs and Tools](Home#apis-and-tools)
 # How to use
 # Behind the scenes
 # Open questions
