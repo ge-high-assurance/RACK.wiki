@@ -25,7 +25,7 @@ RiB runs on Windows, Linux, and MacOS host platforms. We know of no significant 
 Note that there are significant differences between using a Docker container and a VM. Docker containers are faster to transfer and easy to execute, but they do not conveniently allow for session state to easily be retained from one use to the next. In contrast, VM images tend to be very large and somewhat more complex to bring up, but they _do_ allow for saving state and resuming with no lost context. We provide both options. See the section on _How to save your changes in Docker_ [here](Install-a-Docker-RACK-Box#tutorial-how-to-save-changes-to-your-docker-rack-box) for instructions on how to save state if you choose our Docker distribution.
 
 ## APIs and Tools
-We provide the following interfaces for interacting with RACK. We also provide some tooling to help the end user. 
+We provide the following interfaces to RACK. We also provide some tooling to help the end user. 
 * [CLI](RACK-CLI): Command-line interface can initialize RiB, import data into RiB from CSV files, and export data from RiB to CSV files. Other useful features are also available. CLI should meet most high-level needs for interacting with the RACK system.
 * [ASSIST](RACK-Assist-Tools)
 * [ASSIST bin tools](RACK-Assist-Bin-Tools)
