@@ -32,6 +32,12 @@ We provide the following interfaces for interacting with RACK. We also provide s
 * [SPARQLgraph](SPARQLgraph-Startup): we consider SPARQLgraph as the semantic expert's view, but may also be useful for the end-user to explore the imported instance data.
 * [REST API Swagger](REST-API-Swagger-Demo): REST calls are available if none of the other interfaces meet your needs. Swagger is one of the many ways a REST API can be explored.
 
+## Example Data and Query Set
+
+The [Turnstile](Turnstile-Example) is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data for this example is part of the RACK repo--data includes CSV files, ingestion templates, and ontology extensions. This allows users to start exploring RACK and exercise queries immediately without having to provide their own data.
+
+Users who wish to familiarize themselves with RACK via SPARQLgraph can follow these instructions to [ingest Turnstile data](TA1-SPARQLgraph-Turnstile-Demo) and [query Turnstile data](TA3-SPARQLgraph-Turnstile-Demo).
+
 ## RACK User's Guide
 
 The RACK User's Guide includes (we hope) all you need to know to
