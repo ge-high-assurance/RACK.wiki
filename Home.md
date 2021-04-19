@@ -15,15 +15,22 @@ release schedule [here](Release-Schedule).
 
 ## Installation Instructions
 
-**RACK-in-a-Box** (RiB) is a fully functional version of RACK, deployable in a [Docker](https://www.docker.com/) container or as a VM. We use [containers](https://en.wikipedia.org/wiki/List_of_Linux_containers) because they allow easy deployment of packaged applications including all required libraries and dependencies, without requiring additional effort by the user to install the RACK system.
+**RACK-in-a-Box** (RiB) is a fully functional version of RACK, deployable in a [Docker](https://www.docker.com/) container or as a [virtual machine](https://www.virtualbox.org/). We use [containers](https://en.wikipedia.org/wiki/List_of_Linux_containers) because they allow easy deployment of packaged applications including all required libraries and dependencies, without requiring additional effort by the user to install RACK.
 
 RiB runs on Windows, Linux, and MacOS host platforms. We know of no significant resource requirements or version constraints (assuming that your host platform is reasonably current).
 
-Note that there are significant differences between using a Docker container and a VM. Docker containers are faster to transfer and easy to execute, but they do not conveniently allow for session state to easily be retained from one use to the next. In contrast, VM images tend to be very large and somewhat more complex to bring up, but they _do_ allow for saving state and resuming with no lost context. We provide both options. See the section on _How to Save your changes in Docker_ [here](Install-a-Docker-RACK-Box#tutorial-how-to-save-changes-to-your-docker-rack-box) for instructions on how to save state if you choose our Docker distribution.
+* [Instructions](Installation-Instructions#install-a-virtual-rack-box) for installing RiB as a virtual machine (VM)
+* [Instructions](Installation-Instructions#install-a-docker-rack-box) for installing RiB as a Docker container
 
-See [instructions](Installation-Instructions#install-a-virtual-rack-box) for installing RACK-in-a-Box as a virtual machine.
+Note that there are significant differences between using a Docker container and a VM. Docker containers are faster to transfer and easy to execute, but they do not conveniently allow for session state to easily be retained from one use to the next. In contrast, VM images tend to be very large and somewhat more complex to bring up, but they _do_ allow for saving state and resuming with no lost context. We provide both options. See the section on _How to save your changes in Docker_ [here](Installation-Instructions#tutorial-how-to-save-changes-to-your-docker-rack-box) for instructions on how to save state if you choose our Docker distribution.
 
-See [instructions](Installation-Instructions#install-a-docker-rack-box) for installing RACK-in-a-Box as a Docker container.
+## APIs and Tools
+We provide the following interfaces for interacting with RACK. We also provide some tooling to help the end user. 
+* [CLI](RACK-CLI): Command-line interface can initialize RiB, import data into RiB from CSV files, and export data from RiB to CSV files. Other useful features are also available. CLI should meet most high-level needs for interacting with the RACK system.
+* [ASSIST](RACK-Assist-Tools)
+* [ASSIST bin tools](RACK-Assist-Bin-Tools)
+* [SPARQLgraph](SPARQLgraph-Startup): we consider SPARQLgraph as the semantic expert's view, but may also be useful for the end-user to explore the imported instance data.
+* [REST API Swagger](REST-API-Swagger-Demo): REST calls are available if none of the other interfaces meet your needs. Swagger is one of the many ways a REST API can be explored.
 
 ## RACK User's Guide
 
