@@ -38,6 +38,11 @@ The [Turnstile](Turnstile-Example) is a simple example that provides a small set
 
 Users may wish to familiarize themselves with RACK via SPARQLgraph. Review the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki). Then, follow these instructions to [ingest Turnstile data](TA1-SPARQLgraph-Turnstile-Demo) and [query Turnstile data](TA3-SPARQLgraph-Turnstile-Demo).
 
+## Behind the Scenes
+RACK is built on a data model with a [core ontology](RACK-Data-Model). The data model includes a way to capture the software structure(Software-Structure) of a system. There is also a [MODEL](Using-MODEL) class that can be used on performer-specific ontology overlays. We also considered data ingestion order independence(Data-ingestion-order-independence). 
+
+The core RACK ontology is subject to change. We provide the following [changelog](RACK-v5.0-Ontology-Changelog) to assist with forward compatibility.
+
 ## Open Questions
 * [Multiple Source Data Resolution](Multiple-Source-Data-Resolution)
 * [Open Ontology Questions](Open-Ontology-Questions)
