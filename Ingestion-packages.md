@@ -1,25 +1,28 @@
 # Introduction
-First step for creating ingestion packages are to understand what ingestion packages are.  An ingestion package is simply a zip file that includes RACK data that can be loaded into a RACK-in-a-box instance.  A good, well-formed ingestion package should have no dependencies outside the base RACK Ontology and should include a RACK-CLI ingestion script.  When properly created all that should be required to load a ingestion package into RACK is to simply unzip the file and run the load script via the RACK CLI.
+First step for creating ingestion packages is to understand what ingestion packages are. An ingestion package is simply a zip file that includes RACK data that can be loaded into a RACK-in-a-box instance. A good, well-formed ingestion package should have no dependencies outside the base RACK Ontology and should include a RACK [CLI](RACK-CLI) ingestion script. When properly created all that should be required to load an ingestion package into RACK is to simply unzip the file and run the load script.
 
 Example Zip File Contents:
 ```
 Example.zip
-  ├─InstanceData
-  |  ├─NewOnt1.csv
-  |  ├─REQUIREMENT1.csv
-  |  ├─NewOnt2.csv
-  |  ├─REQUIREMENT2.csv
-  │  └─import.yaml
-  ├─nodegroups
-  |  ├─IngestNewOnt.json
-  │  └─store_data.csv
+  ├─Load-IngestionExample.sh
+  |
   ├─OwlModels
   |  ├─NewOnt.owl
   │  └─import.yaml
-  └─Load-IngestionExample.sh
+  |
+  ├─nodegroups
+  |  ├─IngestNewOnt.json
+  │  └─store_data.csv
+  |
+  └─InstanceData
+     ├─NewOnt1.csv
+     ├─REQUIREMENT1.csv
+     ├─NewOnt2.csv
+     ├─REQUIREMENT2.csv
+     └─import.yaml
 ```
 
-# Anatomy of a Ingestion Package
+# Anatomy of an Ingestion Package
 An Ingestion Pack will typically consist of the following:
 1. An Ingestion Script
 1. Ontology Updates (Optional)
@@ -29,7 +32,7 @@ An Ingestion Pack will typically consist of the following:
 
 
 ## Ingestion Script
-The ingestion script for a ingestion package is a simple sh script that is used invoke the RACK CLI to ingest any Ontology, Nodegroups, or Instance Data into RACK.  Typically it is best to first ingest any Ontology updates, followed by any Nodegroups and lastly the Instance Data. 
+The ingestion script for an ingestion package is a simple sh script that is used invoke the RACK CLI to ingest any Ontology, Nodegroups, or Instance Data into RACK. Typically it is best to first ingest any Ontology updates, followed by any Nodegroups, and lastly the Instance Data. 
 
 Example.zip/Load-IngestionExample.sh contents:
 ```
@@ -64,18 +67,18 @@ rack data import $BASEDIR/InstanceData/import.yaml
 ```
 
 Those familiar with shell scripting will likely need no explanation but for others a short description is as follows:
-1. Find the folder that this script is located in and store this as a variable BASEDIR
-1. Check to see if the RACK CLI is available, if not print and message about activating the CLI and quit the script.
+1. Find the folder that this script is located and store this as a variable BASEDIR
+1. Check to see if the RACK CLI is available. If not, print a message about activating the CLI and quit the script.
 1. Use RACK CLI to load ontology specified by a import.yaml file located in the OwlModels subdirectory of the BASEDIR
-1. Use RACK CLI to load nodegroups specified by a stor_data.csv file located in the nodegroups subdirectory of the BASEDIR
+1. Use RACK CLI to load nodegroups specified by a store_data.csv file located in the nodegroups subdirectory of the BASEDIR
 1. Use RACK CLI to load instance data specified by a import.yaml file located in the InstanceData subdirectory of the BASEDIR
 
-This order of loading to the RACK is typically important, the loading of Instance Data, maybe dependent on the Additional Nodegroups, and those nodegroups may be dependent on the Ontology Updates. While this may not always be the case it is best use this ingestion order to mitigate any risk of unknown dependencies.
+This order of loading into RACK is typically important--the loading of Instance Data may be dependent on Additional Nodegroups, and those nodegroups may be dependent on the Ontology Updates. While this may not always be the case, it is best to use this ingestion order to mitigate any risk of unknown dependencies.
 
-Additionally multiple lines for each RACK CLI step could be included, if multiple lines are used care should be taken on the ingestion of Instance Data to ensure that a correct load order for the multiple lines.  Typically data should be ingested from a higher level to lower level order (i.e. System Requirements are ingested before Software Requirements, Software Requirements are ingested before Source or Testing Data).
+Additionally multiple lines for each RACK CLI step could be included. If multiple lines are used care should be taken on the ingestion of Instance Data to ensure that there is a correct load order for the multiple lines.  Typically data should be ingested in the order from a higher level to a lower level (i.e. System Requirements are ingested before Software Requirements, Software Requirements are ingested before Source or Testing Data).
 
 ## Ontology Updates
-Ontology Updates are provided in owl formats, generation of the owl files is outside the scope of this readme, but typically the owl files are created through the use of another tool such as SADL. One or more Owl Model can be housed in the directory and the import.yaml is used to define what is to be loaded into RACK at ingestion time.
+Ontology Updates are provided in owl formats. Generation of the owl files is outside the scope of this article, but typically the owl files are created through the use of another tool such as [SADL](https://github.com/SemanticApplicationDesignLanguage/sadl). One or more Owl Model can be housed in the directory and the import.yaml file defines what is to be loaded into RACK at ingestion time.
 
 Example.zip/OwlModels/import.yaml contents:
 ```
@@ -86,10 +89,10 @@ Example.zip/OwlModels/import.yaml contents:
 files:
 - NewOnt.owl
 ```
-This is simply says that the single owl file is being loaded into RACK.
+This simply says that the single owl file is being loaded into RACK.
 
 ## Additional Nodegroups
-Additional Nodegroups are provided in owl formats, again the generation of the json files is not covered by this README, but typically the json files are created by using SemTK. One or more Nodegroups can be present in the directory and the store_data.csv is used to define what nodegroups are to be uploaded to RACK, as well as the description data that is to be included in the Nodegroup store.
+Additional Nodegroups are provided in json formats, the generation of which are outside the scope of this article, but typically the json files are created by using [SemTK](https://github.com/ge-semtk). One or more nodegroups can be present in the directory and the store_data.csv is used to define what nodegroups are to be loaded into RACK, as well as the description data that is to be included in SemTK's Nodegroup store.
 
 Example.zip/nodegroups/store_data.csv contents:
 ```
@@ -98,22 +101,22 @@ IngestNewOnt,Nodegroup for ingesting NewOnt class from the Ingestion Package Exa
 ```
 
 ## Instance Data
-Instance Data is the final part of an ingestion package and is likely to consist of the bulk of the data being loaded into RACK. Normally Instance Data will be in the form of CSV files. The examples in this readme are using the files generated by the Scraping Tool Kit, however any source of CSV can be used, it just must be understood that the load order may be important and if it care should be taken with the import.yaml file to load the data in the correct order.
+Instance Data is the final part of an ingestion package and is likely to contain the bulk of the data being loaded into RACK. Normally Instance Data will be in the form of CSV files. The examples in this article are using the files generated by the [Scraping Tool Kit](https://github.com/ge-high-assurance/RACK/tree/master/ScrapingToolKit). However any source of CSV can be used, it just must be understood that the load order may be important and care should be taken with the import.yaml file to load the data in the correct order.
 
 Example.zip/InstanceData/import.yaml contents:
 ```
 data-graph: "http://rack001/data"
 ingestion-steps:
-#Phase1: Identifiers Only
+#Phase1: Instance type declarations only
 - {nodegroup: "IngestNewOnt", csv: "NewOnt1.csv"}
 - {nodegroup: "ingest_REQUIREMENT", csv: "REQUIREMENT1.csv"}
 
-#Phase2: All Evidence
+#Phase2: Only properties and relationships
 - {nodegroup: "IngestNewOnt", csv: "NewOnt2.csv"}
 - {nodegroup: "ingest_REQUIREMENT", csv: "REQUIREMENT2.csv"}
 ```
 
-More details on this format are available with the documentation of the RACK CLI, but the short explanation of this file:
+More details on this format are available with the documentation of the RACK [CLI](RACK-CLI), but the short explanation of this file is as follows:
 
 `data-graph: "http://rack001/data"` -> Load this data into the specified graph 
 
@@ -127,13 +130,13 @@ More details on this format are available with the documentation of the RACK CLI
 
 `- {nodegroup: "ingest_REQUIREMENT", csv: "REQUIREMENT2.csv"}` -> Load REQUIREMENT2.csv using the Nodegroup with an ID of ingest_REQUIREMENT 
 
-A couple of items are worth noting:
+A couple of items worth noting:
 
-Paths of CSV support defining relative paths from the yaml file location, although best practice would be to create a separate ingestion step in the ingestion script if another file location is needed.
+Paths of CSV support relative paths from the yaml file location, although best practice would be to create a separate ingestion step in the ingestion script if another file location is needed.
 
-NewOnt and IngestNewOnt are using Ontology and Nodesgroups that are added by this ingestion package, if those steps are not preformed prior to loading the instance data an error will occur.
+NewOnt and IngestNewOnt are using Ontology and Nodesgroups that are added by this ingestion package. If those steps are not preformed prior to loading the instance data, an error will occur.
 
-This ingestion uses a two phase ingestion, first all the identifiers are loaded, once all instances have been created for specified identifiers the second phase of ingestion will then load all the other relationship and property data. This two phase ingestion is done to minimize the order dependencies. If this two phase ingestion approach is not used a situation where ENTITY objects that shadow the true intended objects can occur. As an example if you where adding two REQUIREMENT, Sw-R-1 and Sys-R-1, and Sw-R-1 "satisfies" Sys-R-1, the a CDR that describes this could look like:
+This ingestion uses a two phase ingestion: first all the instance type declarations are loaded; once all instances have been created, the second phase of ingestion is to load all the properties and relationships. This two phase ingestion is done to minimize the order dependencies. If this two phase ingestion approach is not used, a situation where ENTITY objects that shadow the true intended objects can occur. As an example, if you were adding two REQUIREMENTS, Sw-R-1 and Sys-R-1, and Sw-R-1 "satisfies" Sys-R-1, then a CSV that describes this could look like:
 
 REQUIREMENT2.csv:
 ```
@@ -142,9 +145,9 @@ Sw-R-1,Sys-R-1
 Sys-R-1,
 ```
 
-if this is loaded into RACK using can actually result in three different results:
+If this is loaded into RACK, it can actually result in three different situations:
 - An error of a failed lookup, when the lookup of statisfies_identifier is an "error if missing".
-- The expected two REQUIREMENTS being create, when statisfies_identifier is an "create if missing" and is the satisfies node is typed as a REQUIREMENT.
+- The expected two REQUIREMENTS being create, when statisfies_identifier is a "create if missing" and is the satisfies node is typed as a REQUIREMENT.
 - three items being create in RACK, two REQUIREMENTS (Sw-R-1 and Sys-R-1) as well as a ENTITY (Sys-R-1), when statisfies_identifier is an "create if missing" and the satisfies node is typed as a ENTITY.
 
 This is because when the lookup for Sys-R-1 is performed for the ingestion of Sw-R-1, it does not exist yet since it is created by the next row. As a result one of the three outcomes occurs depending on how the nodegroup is constructed. By doing a two phase ingestion all the items are first created with CSV that is simply the Identifiers (REQUIREMENT1.csv):
