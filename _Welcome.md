@@ -17,20 +17,24 @@ This release has the following changes:
 
 RACK is a research-grade database providing a structured semantic data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program.  RACK provides a data ingestion interface for use by ARCOS TA1 performers, a query interface for use by ARCOS TA3 performers, and a data model browsing interface for use by all ARCOS performers.  While RACK aims to support the needs of ARCOS performers, we emphasize that RACK is research-grade software with a preliminary data model.
 
-You can upload data to be ingested into the RACK database or run queries on the RACK database using the REST endpoints documented here:
+Use the Command-line Interface (CLI) to initialize RACK, import data from CSV files, and export data to CSV files. Other useful features are also available, documented here:
 
-- [NodeGroupService](swagger-ui.html)
+- [RACK-CLI](documentation.html#RACK-CLI)
 
-You also can visit the SemTK visual graphical query interface here too:
+You can also visit the SemTK visual graphical query interface here:
 
 - [SPARQLgraph](sparqlGraph/)
 
+If none of these interfaces meet your needs, REST endpoints are available, documented here:
+
+- [NodeGroupService](swagger-ui.html)
+
 ## RACK User Guide and Documentation
 
-You can read our RACK User's Guide for ARCOS Performers on our RACK wiki.  If you don't know where it is,
+You can read our RACK wiki.  If you don't know where it is,
 
 - Go to the [RACK Wiki](https://github.com/ge-high-assurance/RACK/wiki/) now.
 
-You also can read an offline copy of the RACK wiki converted to a single HTML file in case you have no access to the RACK wiki:
+You also can read an offline copy of the RACK wiki converted to a single HTML file in case you have no access to the online version:
 
 - Read the [RACK Documentation](documentation.html) now.
