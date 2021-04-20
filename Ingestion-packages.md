@@ -64,7 +64,7 @@ rack model import $BASEDIR/OwlModels/import.yaml
 
 rack nodegroups import $BASEDIR/nodegroups
 
-rack data import $BASEDIR/InstanceData/import.yaml
+rack data import --clear $BASEDIR/InstanceData/import.yaml
 ```
 
 Those familiar with shell scripting will likely need no explanation but for others a short description is as follows:
@@ -72,7 +72,8 @@ Those familiar with shell scripting will likely need no explanation but for othe
 1. Check to see if the RACK CLI is available. If not, print a message about activating the CLI and quit the script.
 1. Use RACK CLI to load ontology specified by a import.yaml file located in the OwlModels subdirectory of the BASEDIR
 1. Use RACK CLI to load nodegroups specified by a store_data.csv file located in the nodegroups subdirectory of the BASEDIR
-1. Use RACK CLI to load instance data specified by a import.yaml file located in the InstanceData subdirectory of the BASEDIR
+1. Use RACK CLI to clear then load instance data specified by a import.yaml file located in the InstanceData subdirectory of the BASEDIR
+   * _**Note**: at present, the recommended order of operation is to first clear existing data in RACK, then ingest an entire set of instance data. In the future, we will support the ability to update and "fit" new data into RACK._
 
 This order of loading into RACK is typically important--the loading of Instance Data may be dependent on Additional Nodegroups, and those nodegroups may be dependent on the Ontology Updates. While this may not always be the case, it is best to use this ingestion order to mitigate any risk of unknown dependencies.
 
