@@ -10,7 +10,7 @@ program. RACK provides a data ingestion interface for use by ARCOS
 TA1 performers, a query interface for use by ARCOS TA3 performers, and
 a data model browsing interface for use by all ARCOS performers.
 While RACK aims to support the needs of ARCOS performers, we emphasize
-that RACK is research-grade software with a preliminary data model. See our
+that RACK is research-grade platform with an evolving data model. See our
 release schedule [here](Release-Schedule).
 
 ## Installation Instructions
