@@ -19,7 +19,6 @@
 - [[RACK-Data-Model]]
 - [[Using-MODEL]]
 - [[Software-Structure]]
-- [[Data-ingestion-order-independence]]
 - [[RACK-v5.0-Ontology-Changelog]]
 - [[Multiple-Source-Data-Resolution]]
 - [[Open-Ontology-Questions]]
