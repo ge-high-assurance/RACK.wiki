@@ -46,7 +46,7 @@ Here are some useful topics to help users prepare their own data.
 * Use `dataInsertedBy` to capture how item was [collected for insertion into RACK](How-to-use-dataInsertedBy)
 
 ## Behind the Scenes
-RACK is built on a data model with a [core ontology](RACK-Data-Model). The data model includes a way to capture the software structure(Software-Structure) of a system. There is also a [MODEL](Using-MODEL) class that can be used on performer-specific ontology overlays. We also considered data ingestion order independence(Data-ingestion-order-independence). 
+RACK is built on a data model with a [core ontology](RACK-Data-Model). The data model includes a way to capture the [software structure](Software-Structure) of a system. There is also a [MODEL](Using-MODEL) class that can be used on performer-specific ontology overlays. We also considered [data ingestion order independence](Data-ingestion-order-independence). 
 
 The core RACK ontology is subject to change. We provide the following [changelog](RACK-v5.0-Ontology-Changelog) to assist with forward compatibility.
 
