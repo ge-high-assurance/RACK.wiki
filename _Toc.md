@@ -19,7 +19,7 @@
 - [[RACK-Data-Model]]
 - [[Using-MODEL]]
 - [[Software-Structure]]
-- [[RACK-v5.0-Ontology-Changelog]]
+- [[RACK-ontology-detailed-changelogs]]
 - [[Multiple-Source-Data-Resolution]]
 - [[Open-Ontology-Questions]]
 - [[Copyright]]

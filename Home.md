@@ -49,7 +49,7 @@ Here are some useful topics to help users prepare their own data.
 ## Data Model
 RACK is built on a data model with a [core ontology](RACK-Data-Model). The data model includes a way to capture the [software structure](Software-Structure) of a system. There is also a [MODEL](Using-MODEL) class that can be used on performer-specific ontology overlays.
 
-The core RACK ontology is subject to change. We provide the following [changelog](RACK-v5.0-Ontology-Changelog) to assist with forward compatibility.
+The core RACK ontology is subject to change. We provide the following [changelog](RACK-ontology-detailed-changelogs) to assist with forward compatibility.
 
 ## Open Questions
 * [Multiple Source Data Resolution](Multiple-Source-Data-Resolution)
