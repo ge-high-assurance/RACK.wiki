@@ -2,16 +2,15 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v5.1 Notes
+## RACK Release v6.0 Notes
 
 This release has the following changes:
 
-- Ontology changes
-  - MODEL ontology extension ([#299](https://github.com/ge-high-assurance/RACK/pull/299))
-  - In STR-Ontology, StrInPort and StrOutPort are subtypes of StrPort
-- Migration tool for nodegroups across ontology changes - Beta version ([#323](https://github.com/ge-high-assurance/RACK/pull/323))
-- Enhanced nodegroup error detection in SemTK SPARQLgraph
-- Quicker RACK-in-a-Box startup ([#315](https://github.com/ge-high-assurance/RACK/issues/315))
+- LMCO & SRI ontology overlays
+- dataInsertedBy query nodegroup
+- Construct query improved and working
+- Boeing data validation queries
+- Streamlined Wiki
 
 ## RACK Services
 
