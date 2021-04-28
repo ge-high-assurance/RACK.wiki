@@ -4,8 +4,10 @@
 This page presents RACK-specific demos of a much larger system that is more fully documented on the SemTK [REST cookbook page](https://github.com/ge-semtk/semtk/wiki/REST-cookbook).  Swagger is one of the many ways a REST API can be explored.
 
 ### Try these first
+
 REST is generic, but fairly low-level approach for integrating with RACK.
 You may want to explore these options first:
+
 1. The [RACK Command-line interface (CLI)](RACK-CLI) should meet most high-level needs for interacting with the RACK system
 1. [semtk-python3](https://github.com/ge-semtk/semtk-python3) can be used to write your own python which access RACK directly
 1. [semtk java](https://github.com/ge-semtk/semtk/wiki/Java-API) contains java executables and java REST clients

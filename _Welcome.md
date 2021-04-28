@@ -2,7 +2,7 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v6.0 Notes
+## RACK Release v5.9 Notes
 
 This release has the following changes:
 

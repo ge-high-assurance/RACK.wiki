@@ -25,7 +25,9 @@ RiB runs on Windows, Linux, and MacOS host platforms. We know of no significant 
 Note that there are significant differences between using a Docker container and a VM. Docker containers are faster to transfer and easy to execute, but they do not conveniently allow for session state to easily be retained from one use to the next. In contrast, VM images tend to be very large and somewhat more complex to bring up, but they _do_ allow for saving state and resuming with no lost context. We provide both options. See the section on _How to save your changes in Docker_ [here](Install-a-Docker-RACK-Box#tutorial-how-to-save-changes-to-your-docker-rack-box) for instructions on how to save state if you choose our Docker distribution.
 
 ## APIs and Tools
-We provide the following interfaces to RACK. We also provide some tooling to help the end user. 
+
+We provide the following interfaces to RACK. We also provide some tooling to help the end user.
+
 * [CLI](RACK-CLI): Command-line interface can initialize RiB, import data into RiB from CSV files, and export data from RiB to CSV files. Other useful features are also available. CLI should meet most high-level needs for interacting with the RACK system.
 * [ASSIST](RACK-Assist-Tools)
 * [ASSIST bin tools](RACK-Assist-Bin-Tools)
@@ -39,18 +41,22 @@ The [Turnstile](Turnstile-Example) is a simple example that provides a small set
 Users may wish to familiarize themselves with RACK via SPARQLgraph. Review the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki). Then, follow these instructions to [ingest Turnstile data](TA1-SPARQLgraph-Turnstile-Demo) and [query Turnstile data](TA3-SPARQLgraph-Turnstile-Demo).
 
 ## Preparing your own data
+
 Here are some useful topics to help users prepare their own data.
-* Create an [ingestion package](Ingestion-packages) that can be shared for others to load into RiB. 
-   * _**Note**: at present, the recommended order of operation is to first clear existing data in RACK, then ingest an entire set of instance data. This is reflected in the instructions on how to create an ingestion package. In the future, we will support the ability to update and "fit" new data into RACK._
+
+* Create an [ingestion package](Ingestion-packages) that can be shared for others to load into RiB.
+  * _**Note**: at present, the recommended order of operation is to first clear existing data in RACK, then ingest an entire set of instance data. This is reflected in the instructions on how to create an ingestion package. In the future, we will support the ability to update and "fit" new data into RACK._
 * [dateTime](RACK-dateTime) formatting
 * Several methods to [verify the data in RACK](Data-Verification)
 * Use `dataInsertedBy` to capture how item was [collected for insertion into RACK](How-to-use-dataInsertedBy)
 
 ## Data Model
+
 RACK is built on a data model with a [core ontology](RACK-Data-Model). The data model includes a way to capture the [software structure](Software-Structure) of a system. There is also a [MODEL](Using-MODEL) class that can be used on performer-specific ontology overlays.
 
 The core RACK ontology is subject to change. We provide the following [changelog](RACK-ontology-detailed-changelogs) to assist with forward compatibility.
 
 ## Open Questions
+
 * [Multiple Source Data Resolution](Multiple-Source-Data-Resolution)
 * [Open Ontology Questions](Open-Ontology-Questions)

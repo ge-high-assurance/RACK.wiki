@@ -1,9 +1,17 @@
 <!-- markdownlint-disable first-line-heading -->
-<!-- markdownlint-disable line-length -->
 
-Below are tables of sample queries along with their descriptions. Structural Queries, Test Case Queries, and Test Result Queries are pre-loaded in RACK's Nodegroup store. Also below is a list of queries not pre-loaded in RACK but are supported by the current fidelity of the ontology. (RACK users can create these queries on their own.) The last section is a list of queries that are not supported by the fidelity of the current ontology but are ideas for inclusion in future releases.
+Below are tables of sample queries along with their descriptions.
+Structural Queries, Test Case Queries, and Test Result Queries are
+pre-loaded in RACK's Nodegroup store.  Also below is a list of queries
+not pre-loaded in RACK but are supported by the current fidelity of
+the ontology.  (RACK users can create these queries on their own.)
+The last section is a list of queries that are not supported by the
+fidelity of the current ontology but are ideas for inclusion in future
+releases.
 
 ## Queries Pre-loaded in RACK
+
+<!-- markdownlint-disable line-length -->
 ID                                                                  |  comments                                                                               |  creator    |  jsonFile
 --------------------------------------------------------------------|-----------------------------------------------------------------------------------------|-------------|-------------------------------------------------------------------------
 query Files of a Given Format                                       |  Find files of specified format                                                         |  langston   |  query Files of a Given Format.json
@@ -35,6 +43,7 @@ query dataVal SRS_Req without description                           |  number of
 query dataVal SRS_Req without verifies SBVT_Test                    |  number of SRS_Req w/o <-verifies- SBVT_Test should be 0                                |  rack       |  query dataVal SRS_Req without verifies SBVT_Test.json
 query dataVal SubDD_Req without satisfies SRS_Req                   |  number of SubDD w/o -satisfies-> SRS_Req should be 0                                   |  rack       |  query dataVal SubDD_Req without satisfies SRS_Req.json
 query dataVal SYSTEM without partOf SYSTEM                          |  number of SYSTEM w/o -partOf-> SYSTEM should be 1                                      |  rack       |  query dataVal SYSTEM without partOf SYSTEM.json
+<!-- markdownlint-disable first-line-heading -->
 
 ### UnmitigatedHazards
 
@@ -107,13 +116,15 @@ may provide indication of the quality of the development process.
 Queries that show the same person fulfilled multiple roles during the
 development that should have been performed with independence
 
-* Source files that where written by the same person as the test that verify the requirements
+* Source files that were written by the same person as the test that
+  verifies the requirements
 
 ### User inspection
 
 Queries that identify the changes by a person.
 
-* Show changes made to the system by a particular user in a particular time window
+* Show changes made to the system by a particular user in a particular
+  time window
 * Show changes made by users working for a particular organization
 * Show changes made outside of working hours
 
@@ -121,7 +132,8 @@ Queries that identify the changes by a person.
 
 * Find libraries used in the system that are affected by known CVEs
 * Find sources files written in C that don't have a Valgrind test report
-* Verify that a subset of source files are built with a specific set of compiler flags
+* Verify that a subset of source files are built with a specific set
+  of compiler flags
 * Show all libraries used by the system
 
 ### Input Version

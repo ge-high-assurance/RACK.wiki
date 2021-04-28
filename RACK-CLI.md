@@ -315,7 +315,7 @@ query Control Flow From Function.json           query System Structure.json
 
 The tool can also list the currently loaded nodegroups.
 
-```
+```shell
 (venv) $ rack nodegroups list
 Listing nodegroups...                                       OK
 ID                                           comments                [...]

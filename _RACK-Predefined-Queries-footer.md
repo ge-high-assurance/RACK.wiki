@@ -1,3 +1,4 @@
+<!-- markdownlint-disable first-line-heading -->
 
 ### UnmitigatedHazards
 
@@ -70,13 +71,15 @@ may provide indication of the quality of the development process.
 Queries that show the same person fulfilled multiple roles during the
 development that should have been performed with independence
 
-* Source files that where written by the same person as the test that verify the requirements
+* Source files that were written by the same person as the test that
+  verifies the requirements
 
 ### User inspection
 
 Queries that identify the changes by a person.
 
-* Show changes made to the system by a particular user in a particular time window
+* Show changes made to the system by a particular user in a particular
+  time window
 * Show changes made by users working for a particular organization
 * Show changes made outside of working hours
 
@@ -84,7 +87,8 @@ Queries that identify the changes by a person.
 
 * Find libraries used in the system that are affected by known CVEs
 * Find sources files written in C that don't have a Valgrind test report
-* Verify that a subset of source files are built with a specific set of compiler flags
+* Verify that a subset of source files are built with a specific set
+  of compiler flags
 * Show all libraries used by the system
 
 ### Input Version
