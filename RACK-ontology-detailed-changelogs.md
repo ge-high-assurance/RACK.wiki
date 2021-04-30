@@ -4,13 +4,13 @@ This captures all changes to the RACK ontology (only RACK). Changes prior to ver
 
 ---
 
-# → [v4.0](https://github.com/ge-high-assurance/RACK/commit/a9210534a2ceb9ea5595df9eb5cd02df3abe3cb3)
+# [v4.0](https://github.com/ge-high-assurance/RACK/commit/a9210534a2ceb9ea5595df9eb5cd02df3abe3cb3)
 
 [Commit ae0a7660b0afdd53ff334577fbdea7749abe6cf6](https://github.com/ge-high-assurance/RACK/commit/ae0a7660b0afdd53ff334577fbdea7749abe6cf6)
 - Property http://arcos.rack/PROV-S#wasRevisionOf was created.
 - Property http://arcos.rack/PROV-S#wasImpactedBy was created.
 
-# → [v4.1](https://github.com/ge-high-assurance/RACK/commit/e5e8a35322fab104a42cc0f46d16c27ffc10adbb)
+# v4.0 → [v4.1](https://github.com/ge-high-assurance/RACK/commit/e5e8a35322fab104a42cc0f46d16c27ffc10adbb)
 
 [Commit 2e079bb2a32b3cc1b3153d44ad0c21e27507937f](https://github.com/ge-high-assurance/RACK/commit/2e079bb2a32b3cc1b3153d44ad0c21e27507937f)
 - Property http://arcos.rack/TESTING#verifies used to be a type of http://arcos.rack/TESTING#wasDerivedFrom, is now a type of http://arcos.rack/TESTING#wasImpactedBy.
@@ -148,7 +148,7 @@ This captures all changes to the RACK ontology (only RACK). Changes prior to ver
 - Property parentFunction used to be a type of wasDerivedFrom, no longer.
 - Property http://arcos.rack/SYSTEM#envConstraint was deleted.
 
-# → [v4.8](https://github.com/ge-high-assurance/RACK/commit/a95a46dec5162e65979d96ba140559dfb3013d23)
+# v4.1 → [v4.8](https://github.com/ge-high-assurance/RACK/commit/a95a46dec5162e65979d96ba140559dfb3013d23)
 
 [Commit 78eaae3db5ed184c90f4f14d34a4fc000f04bdac](https://github.com/ge-high-assurance/RACK/commit/78eaae3db5ed184c90f4f14d34a4fc000f04bdac)
 - Class http://arcos.rack/SOFTWARE#SOURCE_FUNCTION was renamed to http://arcos.rack/SOFTWARE#SourceFunction.
@@ -163,7 +163,7 @@ This captures all changes to the RACK ontology (only RACK). Changes prior to ver
 - Class http://arcos.rack/SOFTWARE#MODULE was renamed to http://arcos.rack/SOFTWARE#Module.
 - Class http://arcos.rack/SOFTWARE#NAMESPACE was renamed to http://arcos.rack/SOFTWARE#Namespace.
 
-# → [v5.0](https://github.com/ge-high-assurance/RACK/commit/44da44c6877c881240c418d084ecb17de9443373)
+# v4.8 → [v5.0](https://github.com/ge-high-assurance/RACK/commit/44da44c6877c881240c418d084ecb17de9443373)
 
 [Commit b25d07626e4693cd370a2070e17f6baa825a1d43](https://github.com/ge-high-assurance/RACK/commit/b25d07626e4693cd370a2070e17f6baa825a1d43)
 - Class http://arcos.rack/MODEL#MODEL was created.
@@ -171,7 +171,7 @@ This captures all changes to the RACK ontology (only RACK). Changes prior to ver
 - Property http://arcos.rack/REQUIREMENTS#ifText was deleted.
 - Property http://arcos.rack/REQUIREMENTS#thenText was deleted.
 
-# → [v5.1](https://github.com/ge-high-assurance/RACK/commit/389424cb974164f552b6b6bf8aab504d23bf079b)
+# v5.0 → [v5.1](https://github.com/ge-high-assurance/RACK/commit/389424cb974164f552b6b6bf8aab504d23bf079b)
 
 [Commit 09b79d6c0e7f72b533a3ad21e776b200a973698a](https://github.com/ge-high-assurance/RACK/commit/09b79d6c0e7f72b533a3ad21e776b200a973698a)
 - Property http://arcos.rack/HAZARD#effect (ranging over http://arcos.rack/HAZARD#HAZARD) changed cardinality to at most 1 value.
