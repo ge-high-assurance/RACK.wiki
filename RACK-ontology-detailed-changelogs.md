@@ -1,4 +1,3 @@
-
 <!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 <!-- markdownlint-disable no-bare-urls -->
@@ -13,6 +12,8 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 ---
 
 
+
+# Changes for [v6.0](https://github.com/ge-high-assurance/RACK/commit/76de25ee930683871febc1b4cc1e4386aca16d42)
 
 # Changes for [v5.9](https://github.com/ge-high-assurance/RACK/commit/4f60f85168ff8ef2513fa0e2f144c2ea5c3f87a3)
 
