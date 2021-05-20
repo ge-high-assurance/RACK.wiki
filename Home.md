@@ -50,6 +50,10 @@ Here are some useful topics to help users prepare their own data.
 * Several methods to [verify the data in RACK](Data-Verification)
 * Use `dataInsertedBy` to capture how item was [collected for insertion into RACK](How-to-use-dataInsertedBy)
 
+### The nature of time in RACK
+
+RACK represents instances of things that _have happened_, rather than things that might happen or the ways in which things happen in general. That's why activities or entities in RACK typically contain _timestamps_: they say when things happened or were created (or deleted), for example. When you create data to ingest into RACK, or when you query RACK data to construct an assurance case, remember that it's all about the past.
+
 ## Data Model
 
 RACK is built on a data model with a [core ontology](RACK-Data-Model). The data model includes a way to capture the [software structure](Software-Structure) of a system. There is also a [MODEL](Using-MODEL) class that can be used on performer-specific ontology overlays.
