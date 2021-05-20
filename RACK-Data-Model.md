@@ -1,10 +1,6 @@
 <!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 
-## The nature of time in RACK
-
-RACK represents instances of things that _have happened_, rather than things that might happen or the ways in which things happen in general. That's why activities or entities in RACK typically contain _timestamps_: they say when things happened or were created (or deleted), for example. When you create data to ingest into RACK, or when you query RACK data to construct an assurance case, remember that it's all about the past.
-
 ## Logical Layer Data Model
 
 The logical layer of a data model describes data in terms of the domain, in the way that users would describe their data. RACK uses a specialization of a [_semantic data model_](https://en.wikipedia.org/wiki/Semantic_data_model) called the [entity-relationship (E-R) model](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) as its conceptual model framework. In this type of data model, there are _entities_ that often have _relationships_ with other _entities_, and both the entities and relationships may have _attributes_.
