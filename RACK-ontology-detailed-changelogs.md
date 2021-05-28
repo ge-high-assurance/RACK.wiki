@@ -11,25 +11,21 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 
 ---
 
-
-
 [Merge pull request #409 from ge-high-assurance/revert-404-Prop-definedIn](https://github.com/ge-high-assurance/RACK/commit/620b89db747b9834013502061040f179da67f123)
 
 > - [Revert "Changed and moved definedIn property."](https://github.com/ge-high-assurance/RACK/commit/c5dda1e3dad3cd36522e981ec4c62477494de5f7)<br/>
 
-- Property http://arcos.rack/PROV-S#definedIn (ranging over http://arcos.rack/PROV-S#ENTITY) was renamed to http://arcos.rack/PROV-S#definedIn (ranging over http://arcos.rack/PROV-S#THING).
+- Property http://arcos.rack/PROV-S#definedIn (ranging over http://arcos.rack/PROV-S#ENTITY) was renamed to http://arcos.rack/FILE#definedIn (ranging over http://arcos.rack/FILE#THING).
 - Range of property http://arcos.rack/FILE#definedIn was changed from http://arcos.rack/PROV-S#ENTITY to http://arcos.rack/FILE#FILE.
 
 [Merge pull request #404 from ge-high-assurance/Prop-definedIn](https://github.com/ge-high-assurance/RACK/commit/183dbba72623c2585a0451a19ac1ddb30f8a0ea6)
 
 > - [Changed and moved definedIn property.](https://github.com/ge-high-assurance/RACK/commit/c14c6ea7e3ffa4950cdccf4275536c87a4c8bc61)<br/>
 
-- Property http://arcos.rack/FILE#definedIn (ranging over http://arcos.rack/FILE#THING) was renamed to http://arcos.rack/FILE#definedIn (ranging over http://arcos.rack/FILE#ENTITY).
+- Property http://arcos.rack/FILE#definedIn (ranging over http://arcos.rack/FILE#THING) was renamed to http://arcos.rack/PROV-S#definedIn (ranging over http://arcos.rack/PROV-S#ENTITY).
 - Range of property http://arcos.rack/FILE#definedIn was changed from http://arcos.rack/FILE#FILE to http://arcos.rack/PROV-S#ENTITY.
 
 # Changes for [v6.0](https://github.com/ge-high-assurance/RACK/commit/76de25ee930683871febc1b4cc1e4386aca16d42)
-
-# Changes for [v5.9](https://github.com/ge-high-assurance/RACK/commit/4f60f85168ff8ef2513fa0e2f144c2ea5c3f87a3)
 
 [Added SACM in new LM-Ontology dir. Removed SACM-S. (#344)](https://github.com/ge-high-assurance/RACK/commit/0a89f70ff929380269a79fe2fc82f5dde346ed8c)
 
@@ -43,8 +39,6 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 - Property http://arcos.rack/HAZARD#severity (ranging over http://arcos.rack/HAZARD#HAZARD) changed cardinality to at most 1 value.
 - Property http://arcos.rack/HAZARD#likelihood (ranging over http://arcos.rack/HAZARD#HAZARD) changed cardinality to at most 1 value.
 - Property http://arcos.rack/SYSTEM#parentFunction (ranging over http://arcos.rack/SYSTEM#FUNCTION) changed cardinality to at most 1 value.
-
-# Changes for [v5.1](https://github.com/ge-high-assurance/RACK/commit/389424cb974164f552b6b6bf8aab504d23bf079b)
 
 [Provide a MODEL concept for attaching different interpretations of RACK data (#299)](https://github.com/ge-high-assurance/RACK/commit/b25d07626e4693cd370a2070e17f6baa825a1d43)
 
@@ -70,8 +64,6 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 - Class http://arcos.rack/SOFTWARE#CLASS_CONSTRUCTOR was renamed to http://arcos.rack/SOFTWARE#ClassConstructor.
 - Class http://arcos.rack/SOFTWARE#MODULE was renamed to http://arcos.rack/SOFTWARE#Module.
 - Class http://arcos.rack/SOFTWARE#NAMESPACE was renamed to http://arcos.rack/SOFTWARE#Namespace.
-
-# Changes for [v4.8](https://github.com/ge-high-assurance/RACK/commit/a95a46dec5162e65979d96ba140559dfb3013d23)
 
 [Merge branch 'master' of https://github.com/ge-high-assurance/RACK](https://github.com/ge-high-assurance/RACK/commit/bdfef3d7ea9b3c9fc085defa8e26256f646097d9)
 
@@ -102,7 +94,7 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 - Property http://arcos.rack/SOFTWARE#packagedBy used to be a type of http://arcos.rack/SOFTWARE#used, is now a type of http://arcos.rack/SOFTWARE#wasAssociatedWith.
 - Range of property http://arcos.rack/SOFTWARE#mentions was changed from http://arcos.rack/PROV-S#ENTITY to http://arcos.rack/SOFTWARE#COMPONENT.
 - Range of property http://arcos.rack/SOFTWARE#subcomponentOf was changed from http://arcos.rack/PROV-S#ENTITY to http://arcos.rack/SOFTWARE#COMPONENT.
-- Property http://arcos.rack/SOFTWARE#name (ranging over http://arcos.rack/SOFTWARE#COMPONENT) was renamed to http://arcos.rack/SOFTWARE#name (ranging over http://arcos.rack/SOFTWARE#THING).
+- Property http://arcos.rack/SOFTWARE#name (ranging over http://arcos.rack/SOFTWARE#COMPONENT) was renamed to http://arcos.rack/PROV-S#title (ranging over http://arcos.rack/PROV-S#THING).
 - Class http://arcos.rack/SOFTWARE#COMPONENT was renamed to http://arcos.rack/SOFTWARE#SWCOMPONENT.
 - Property http://arcos.rack/SOFTWARE#requirements was deleted.
 - Property http://arcos.rack/SOFTWARE#annotations was deleted.
@@ -125,10 +117,10 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 [Incorporate ontology review for FILE (#257)](https://github.com/ge-high-assurance/RACK/commit/643839e7d8036731ba1da767942c8e74c2876e2e)
 
 - Property http://arcos.rack/FILE#filename (ranging over http://arcos.rack/FILE#FILE) changed cardinality to single value.
-- Property http://arcos.rack/FILE#fileParent (ranging over http://arcos.rack/FILE#FILE) was renamed to http://arcos.rack/FILE#fileParent (ranging over http://arcos.rack/FILE#FILE).
+- Property http://arcos.rack/FILE#fileParent (ranging over http://arcos.rack/FILE#FILE) was renamed to http://arcos.rack/FILE#definedIn (ranging over http://arcos.rack/FILE#FILE).
 - Property http://arcos.rack/FILE#satisfies used to be a type of http://arcos.rack/FILE#wasDerivedFrom, is now a type of http://arcos.rack/FILE#wasImpactedBy.
 - Property http://arcos.rack/FILE#createBy (ranging over http://arcos.rack/FILE#FILE) changed cardinality to at most 1 value.
-- Property http://arcos.rack/SOFTWARE#definedIn (ranging over http://arcos.rack/SOFTWARE#FILE) was renamed to http://arcos.rack/SOFTWARE#definedIn (ranging over http://arcos.rack/SOFTWARE#FILE).
+- Property http://arcos.rack/SOFTWARE#definedIn (ranging over http://arcos.rack/SOFTWARE#FILE) was renamed to http://arcos.rack/FILE#definedIn (ranging over http://arcos.rack/FILE#FILE).
 - Range of property http://arcos.rack/FILE#definedIn was changed from http://arcos.rack/PROV-S#ENTITY to http://arcos.rack/FILE#FILE.
 
 [revert cardinality change of author property](https://github.com/ge-high-assurance/RACK/commit/b721c16f0f7420a8ccd92bda0d98a96c16dc62b8)
@@ -153,8 +145,8 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 
 [Move from text to description](https://github.com/ge-high-assurance/RACK/commit/13ed266ba5730cebe75c0c48f6ba83af69429122)
 
-- Property http://arcos.rack/REQUIREMENTS#text (ranging over http://arcos.rack/REQUIREMENTS#REQUIREMENT) was renamed to http://arcos.rack/REQUIREMENTS#text (ranging over http://arcos.rack/REQUIREMENTS#THING).
-- Property http://arcos.rack/REQUIREMENTS#text (ranging over http://arcos.rack/REQUIREMENTS#DATA_DICTIONARY) was renamed to http://arcos.rack/REQUIREMENTS#text (ranging over http://arcos.rack/REQUIREMENTS#THING).
+- Property http://arcos.rack/REQUIREMENTS#text (ranging over http://arcos.rack/REQUIREMENTS#REQUIREMENT) was renamed to http://arcos.rack/PROV-S#description (ranging over http://arcos.rack/PROV-S#THING).
+- Property http://arcos.rack/REQUIREMENTS#text (ranging over http://arcos.rack/REQUIREMENTS#DATA_DICTIONARY) was renamed to http://arcos.rack/PROV-S#description (ranging over http://arcos.rack/PROV-S#THING).
 
 [Incorporate ontology review for REQUIREMENTS](https://github.com/ge-high-assurance/RACK/commit/d8271d216704351cf0007a04abac47f4abc993ad)
 
@@ -180,7 +172,7 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 - Property http://arcos.rack/PROV-S#invalidatedAtTime (ranging over http://arcos.rack/PROV-S#ENTITY) changed cardinality to at most 1 value.
 - Property http://arcos.rack/PROV-S#startedAtTime (ranging over http://arcos.rack/PROV-S#ACTIVITY) changed cardinality to at most 1 value.
 - Property http://arcos.rack/PROV-S#endedAtTime (ranging over http://arcos.rack/PROV-S#ACTIVITY) changed cardinality to at most 1 value.
-- Property http://arcos.rack/PROV-S#agentName (ranging over http://arcos.rack/PROV-S#AGENT) was renamed to http://arcos.rack/PROV-S#agentName (ranging over http://arcos.rack/PROV-S#THING).
+- Property http://arcos.rack/PROV-S#agentName (ranging over http://arcos.rack/PROV-S#AGENT) was renamed to http://arcos.rack/PROV-S#title (ranging over http://arcos.rack/PROV-S#THING).
 
 [Incorporate ontology-review changes to ANALYSIS Rename ANALYSIS_REPORT to ANALYSIS_OUTPUT](https://github.com/ge-high-assurance/RACK/commit/90f2d4f55668786ffa01bba2a646c7468849c97d)
 
@@ -209,15 +201,15 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 - Property http://arcos.rack/DOCUMENT#dateOfIssue (ranging over http://arcos.rack/DOCUMENT#REPORT) was renamed to http://arcos.rack/DOCUMENT#dateOfIssue (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
 - Property http://arcos.rack/DOCUMENT#status (ranging over http://arcos.rack/DOCUMENT#REPORT) was renamed to http://arcos.rack/DOCUMENT#status (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
 - Property http://arcos.rack/DOCUMENT#issuingOrganization (ranging over http://arcos.rack/DOCUMENT#REPORT) was renamed to http://arcos.rack/DOCUMENT#issuingOrganization (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
-- Property http://arcos.rack/DOCUMENT#dateOfInitiation (ranging over http://arcos.rack/DOCUMENT#REQUEST) was renamed to http://arcos.rack/DOCUMENT#dateOfInitiation (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
+- Property http://arcos.rack/DOCUMENT#dateOfInitiation (ranging over http://arcos.rack/DOCUMENT#REQUEST) was renamed to http://arcos.rack/DOCUMENT#dateOfIssue (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
 - Property http://arcos.rack/DOCUMENT#status (ranging over http://arcos.rack/DOCUMENT#REQUEST) was renamed to http://arcos.rack/DOCUMENT#status (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
-- Property http://arcos.rack/DOCUMENT#originatorOfRequest (ranging over http://arcos.rack/DOCUMENT#REQUEST) was renamed to http://arcos.rack/DOCUMENT#originatorOfRequest (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
+- Property http://arcos.rack/DOCUMENT#originatorOfRequest (ranging over http://arcos.rack/DOCUMENT#REQUEST) was renamed to http://arcos.rack/DOCUMENT#issuingOrganization (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
 - Property http://arcos.rack/DOCUMENT#dateOfIssue (ranging over http://arcos.rack/DOCUMENT#SPECIFICATION) was renamed to http://arcos.rack/DOCUMENT#dateOfIssue (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
 - Property http://arcos.rack/DOCUMENT#status (ranging over http://arcos.rack/DOCUMENT#SPECIFICATION) was renamed to http://arcos.rack/DOCUMENT#status (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
 - Property http://arcos.rack/DOCUMENT#issuingOrganization (ranging over http://arcos.rack/DOCUMENT#SPECIFICATION) was renamed to http://arcos.rack/DOCUMENT#issuingOrganization (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
 - Property http://arcos.rack/DOCUMENT#approvalAuthority (ranging over http://arcos.rack/DOCUMENT#SPECIFICATION) was renamed to http://arcos.rack/DOCUMENT#approvalAuthority (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
 - Property http://arcos.rack/DOCUMENT#references (ranging over http://arcos.rack/DOCUMENT#SPECIFICATION) was renamed to http://arcos.rack/DOCUMENT#references (ranging over http://arcos.rack/DOCUMENT#DOCUMENT).
-- Property http://arcos.rack/DOCUMENT#title (ranging over http://arcos.rack/DOCUMENT#SECTION) was renamed to http://arcos.rack/DOCUMENT#title (ranging over http://arcos.rack/DOCUMENT#THING).
+- Property http://arcos.rack/DOCUMENT#title (ranging over http://arcos.rack/DOCUMENT#SECTION) was renamed to http://arcos.rack/PROV-S#title (ranging over http://arcos.rack/PROV-S#THING).
 
 [Incorporate ontology-review changes to CONFIDENCE](https://github.com/ge-high-assurance/RACK/commit/fa603aad886439eb6a94e44e2c6f4851af16c9a3)
 
@@ -236,8 +228,8 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 > - [Ontology review: AGENTS](https://github.com/ge-high-assurance/RACK/commit/d69285ee059a6c2c2b3ec793aa4abe71bce79189)<br/>
 
 - Property http://arcos.rack/AGENTS#employedBy (ranging over http://arcos.rack/AGENTS#PERSON) changed cardinality to at most 1 value.
-- Property http://arcos.rack/AGENTS#name (ranging over http://arcos.rack/AGENTS#ORGANIZATION) was renamed to http://arcos.rack/AGENTS#name (ranging over http://arcos.rack/AGENTS#AGENT).
-- Property http://arcos.rack/AGENTS#name (ranging over http://arcos.rack/AGENTS#PERSON) was renamed to http://arcos.rack/AGENTS#name (ranging over http://arcos.rack/AGENTS#AGENT).
+- Property http://arcos.rack/AGENTS#name (ranging over http://arcos.rack/AGENTS#ORGANIZATION) was renamed to http://arcos.rack/PROV-S#agentName (ranging over http://arcos.rack/PROV-S#AGENT).
+- Property http://arcos.rack/AGENTS#name (ranging over http://arcos.rack/AGENTS#PERSON) was renamed to http://arcos.rack/PROV-S#agentName (ranging over http://arcos.rack/PROV-S#AGENT).
 - Class http://arcos.rack/AGENTS#SOFTWAREAGENT was deleted.
 - Property http://arcos.rack/AGENTS#toolVersion was created.
 - Property http://arcos.rack/PROV-S#agentName was created.
@@ -250,8 +242,6 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 - Property http://arcos.rack/TESTING#result (ranging over http://arcos.rack/TESTING#TEST_RESULT) changed cardinality to single value.
 - Range of property http://arcos.rack/TESTING#confirms was changed from http://arcos.rack/PROV-S#ENTITY to http://arcos.rack/TESTING#TEST.
 - Property http://arcos.rack/TESTING#confirms used to be a type of http://arcos.rack/TESTING#wasDerivedFrom, is now a type of http://arcos.rack/TESTING#wasImpactedBy.
-
-# Changes for [v4.1](https://github.com/ge-high-assurance/RACK/commit/e5e8a35322fab104a42cc0f46d16c27ffc10adbb)
 
 [Merge pull request #248 from ge-high-assurance/em/wasDerivedFrom](https://github.com/ge-high-assurance/RACK/commit/ae0a7660b0afdd53ff334577fbdea7749abe6cf6)
 
