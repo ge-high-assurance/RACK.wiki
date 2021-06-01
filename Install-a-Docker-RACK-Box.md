@@ -86,7 +86,7 @@ rerun your rack-box image using the additional argument `-e
 WEB_HOST=192.168.1.151`:
 
 ```shell
-docker run --detach -p 80:80 -p 12050-12092:12050-12092 -e WEB_HOST=192.168.1.151 gehighassurance/rack-box:v6.0
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 -p 3030:3030 -e WEB_HOST=192.168.1.151 gehighassurance/rack-box:v6.0
 ```
 
 Now other computers should be able to visit your RACK box's welcome
