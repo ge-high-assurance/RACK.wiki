@@ -37,6 +37,12 @@ Prolog modules in this directory:
   check -v
   ```
 
+  To run checks on a local RACK instance:
+
+  ```
+  check -v -m http://localhost:3030/
+  ```
+
   The various checks performed by this tool are designed to be
   extensible.  Adding new checks for ontology invariants is
   encouraged by both RACK developers and users.
