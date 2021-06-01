@@ -53,7 +53,7 @@ Now you are ready to start your RACK box.  Type the following command
 to run your new rack-box image on your computer:
 
 ```shell
-docker run --detach -p 80:80 -p 12050-12092:12050-12092 gehighassurance/rack-box:v6.0
+docker run --detach -p 80:80 -p 12050-12092:12050-12092 -p 3030:3030 gehighassurance/rack-box:v6.0
 ```
 
 You can troubleshoot some problems by monitoring your RACK box's logs.
