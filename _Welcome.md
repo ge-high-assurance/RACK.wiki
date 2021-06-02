@@ -2,19 +2,11 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v6.0 Notes
+## RACK Release v6.9 Notes
 
 This release has the following changes:
 
-- Added LMCO & SRI ontology overlays
-- Loaded only DO-178C in RiB, made ARP-4754A, DO-330, & MIL-STD-881D optional
-- Added Boeing data validation query nodegreoups
-- Added [dataInsertedBy](https://github.com/ge-high-assurance/RACK/wiki/How-to-use-dataInsertedBy) property and predefined nodegroup
-- Improved construct query UI and functionality
-- Added [RACK migration tool](https://github.com/ge-high-assurance/RACK/tree/master/migration)
-- Automatically generated Wiki page for [RACK ontology changes](https://github.com/ge-high-assurance/RACK/wiki/RACK-ontology-detailed-changelogs)
-- Automatically generated Wiki page for [RACK predefined queries](https://github.com/ge-high-assurance/RACK/wiki/RACK-Predefined-Queries)
-- Streamlined Wiki (custom sidebar)
+- To be added...
 
 ## RACK Services
 
