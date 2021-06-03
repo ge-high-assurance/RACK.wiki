@@ -88,8 +88,8 @@ Ingesting ../LM-Ontology/OwlModels/LM.owl...                     OK
 Storing nodegroups...                                            OK
 Ingesting ../SRI-Ontology/OwlModels/SRI.owl...                   OK
 Storing nodegroups...                                            OK
-Ingesting ../STR-Ontology/OwlModels/STR.owl...                 OK
-Storing nodegroups...                                          OK
+Ingesting ../STR-Ontology/OwlModels/STR.owl...                   OK
+Storing nodegroups...                                            OK
 ```
 
 ## How to use the rack program
