@@ -11,7 +11,7 @@ To do its work, the rack program uses the Node Execution Group REST
 API which is documented in the [REST API Swagger
 Demo](https://github.com/ge-high-assurance/RACK/wiki/REST-API-Swagger-Demo)
 and [REST
-cookbook](https://github.com/ge-semtk/semtk/wiki/REST-cookbook) wiki
+cookbook](https://github.com/ge-semtk/semtk/wiki/REST-API) wiki
 pages.
 
 ## Install dependencies
@@ -35,7 +35,7 @@ pip install --force -r requirements.txt
 python3 setup.py install
 ```
 
-If running on Windows, [GitBash](https://gitforwindows.org) can be used with the following commands.
+If running on Windows, [GitBash](https://gitforwindows.org/) can be used with the following commands.
 
 ```shell
 virtualenv venv
@@ -294,6 +294,17 @@ using the `count` sub-command.
 ```shell
 (venv) $ data count --data-graph http://rack001/data "query Requirements with Tests"
 8
+```
+
+### Clear data graph
+
+Data can be cleared from RACK by graph name. Use `--data-graph` to override the
+default `http://rack001/data`. Multiple data graphs can be specified.
+
+```shell
+(venv) $ rack data clear
+(venv) $ rack data clear --data-graph http://rack001/Example
+(venv) $ rack data clear --data-graph http://rack001/ex1 --data-graph http://rack001/ex2
 ```
 
 ### Nodegroups
