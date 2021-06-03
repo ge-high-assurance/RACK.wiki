@@ -312,7 +312,7 @@ loads.
 
 ```shell
 (venv) $ mkdir outdir
-(venv) $ rack nodegroups export ^queries outdir
+(venv) $ rack nodegroups export ^query outdir
 Retrieving nodegroups...                                    OK
 (venv) $ ls outdir
 query Compilation Inputs.json                   query Requirements without Tests.json
