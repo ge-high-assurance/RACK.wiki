@@ -48,7 +48,7 @@ python setup.py install
 
 We have written a shell script called `setup-rack.sh` which will call
 the `rack` program to initialize a RACK-in-a-Box instance with the
-RACK ontology model and some default data.  It is assumed that you are
+RACK core ontology model.  It is assumed that you are
 still in the isolated Python virtual environment and running a
 RACK-in-a-Box instance in a Docker container on `localhost`.  Here is
 how to run `setup-rack.sh` and what its output may look like:
@@ -57,43 +57,39 @@ how to run `setup-rack.sh` and what its output may look like:
 (venv) $ ./setup-rack.sh
 Clearing graph
 Success Update succeeded
-Ingesting ../OwlModels/AGENTS.owl...               OK
-Ingesting ../OwlModels/ANALYSIS.owl...             OK
-Ingesting ../OwlModels/DOCUMENT.owl...             OK
-Ingesting ../OwlModels/HAZARD.owl...               OK
-Ingesting ../OwlModels/PROCESS.owl...              OK
-Ingesting ../OwlModels/PROV-S.owl...               OK
-Ingesting ../OwlModels/REQUIREMENTS.owl...         OK
-Ingesting ../OwlModels/REVIEW.owl...               OK
-Ingesting ../OwlModels/SACM-S.owl...               OK
-Ingesting ../OwlModels/SOFTWARE.owl...             OK
-Ingesting ../OwlModels/SYSTEM.owl...               OK
-Ingesting ../OwlModels/TESTING.owl...              OK
+Ingesting ../RACK-Ontology/OwlModels/AGENTS.owl...               OK
+Ingesting ../RACK-Ontology/OwlModels/ANALYSIS.owl...             OK
+Ingesting ../RACK-Ontology/OwlModels/CONFIDENCE.owl...           OK
+Ingesting ../RACK-Ontology/OwlModels/DOCUMENT.owl...             OK
+Ingesting ../RACK-Ontology/OwlModels/FILE.owl...                 OK
+Ingesting ../RACK-Ontology/OwlModels/HAZARD.owl...               OK
+Ingesting ../RACK-Ontology/OwlModels/MODEL.owl...                OK
+Ingesting ../RACK-Ontology/OwlModels/PROCESS.owl...              OK
+Ingesting ../RACK-Ontology/OwlModels/PROV-S.owl...               OK
+Ingesting ../RACK-Ontology/OwlModels/REQUIREMENTS.owl...         OK
+Ingesting ../RACK-Ontology/OwlModels/REVIEW.owl...               OK
+Ingesting ../RACK-Ontology/OwlModels/SOFTWARE.owl...             OK
+Ingesting ../RACK-Ontology/OwlModels/SYSTEM.owl...               OK
+Ingesting ../RACK-Ontology/OwlModels/TESTING.owl...              OK
 Storing nodegroups...                                       OK
 Storing nodegroups...                                       OK
-Clearing graph
-Success Update succeeded
-Loading ingest01 system...                         OK Records: 8       Failures: 0
-Loading ingest02 interface...                      OK Records: 4       Failures: 0
-Loading ingest03 hazard...                         OK Records: 4       Failures: 0
-Loading ingest04 requirement...                    OK Records: 22      Failures: 0
-Loading ingest05 data dict...                      OK Records: 29      Failures: 0
-Loading ingest06 test...                           OK Records: 8       Failures: 0
-Loading ingest07 test results...                   OK Records: 16      Failures: 0
-Loading ingest08 agent...                          OK Records: 1       Failures: 0
-Loading ingest09 package...                        OK Records: 3       Failures: 0
-Loading ingest10 compile...                        OK Records: 14      Failures: 0
-Loading ingest11 format...                         OK Records: 6       Failures: 0
-Loading ingest12 file...                           OK Records: 19      Failures: 0
-Loading ingest13 component...                      OK Records: 4       Failures: 0
-Ingesting ARP-4754A.owl                   OK
-Ingesting DO-178C.owl                     OK
-Ingesting DO-330.owl                      OK
-Ingesting MIL-STD-881D.owl                OK
-Ingesting MIL-STD-881D-AppxB.owl          OK
-Ingesting MIL-STD-881D-AppxD.owl          OK
-Ingesting MIL-STD-881D-AppxA.owl          OK
-Ingesting MIL-STD-881D-AppxC.owl          OK
+```
+We have written a separate shell script called `setup-arcos.sh` which will call
+the `rack` program to load RACK-in-a-Box instance with the
+ARCOS program ontology overlays. Here is what its output may look like:
+
+```shell
+(venv) $ ./setup-arcos.sh
+Ingesting ../Boeing-Ontology/OwlModels/Boeing.owl...             OK
+Storing nodegroups...                                            OK
+Ingesting ../GrammaTech-Ontology/OwlModels/GrammaTech.owl...     OK
+Storing nodegroups...                                            OK
+Ingesting ../LM-Ontology/OwlModels/LM.owl...                     OK
+Storing nodegroups...                                            OK
+Ingesting ../SRI-Ontology/OwlModels/SRI.owl...                   OK
+Storing nodegroups...                                            OK
+Ingesting ../STR-Ontology/OwlModels/STR.owl...                 OK
+Storing nodegroups...                                          OK
 ```
 
 ## How to use the rack program
