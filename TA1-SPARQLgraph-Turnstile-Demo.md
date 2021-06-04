@@ -120,7 +120,9 @@ When you have completed the load, you may wish to try the [TA3 SPARQLgraph Turns
 
 ### Script loads
 
-The steps described above are meant as a demo.  In actual implementations of RACK loads can be scripted with Python, JavaScript, or Java as described in the [SemTK REST cookbook](https://github.com/ge-semtk/semtk/wiki/REST-cookbook) or by using standalone jars and a scripting language such as bash or bat using the jars described in [SemTK standalone executables](https://github.com/ge-semtk/semtk/wiki/Standalone-Executables).
+The steps described above are meant as a demo.  In actual implementations of RACK loads can be scripted using our [Command Line Interface (CLI)](RACK-CLI). An example load script is [Load-TurnstileData.sh](https://github.com/ge-high-assurance/RACK/blob/master/Turnstile-Ontology/99-Utils/Load-TurnstileData.sh) available from the repository .
+
+RACK loads can also be scripted with Python, JavaScript, or Java as described in the [SemTK REST cookbook](https://github.com/ge-semtk/semtk/wiki/REST-API) or by using standalone jars and a scripting language such as bash or bat using the jars described in [SemTK standalone executables](https://github.com/ge-semtk/semtk/wiki/Standalone-Executables).
 
 Large CSV files may overload a web browser, necessitating the use of the scripts and jars.
 
