@@ -2,11 +2,17 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v6.9 Notes
+## RACK Release v7.0 Notes
 
 This release has the following changes:
 
-- To be added...
+- Made cli/setup-rack.sh load only core ontology; added cli/setup-arcos.sh to load ARCOS ontology overlays
+- Stopped pre-loading Turnstile data; added Turnstile-Ontology/99-Utils/Load-TurnstileData.sh to load it
+- Added [ASSIST](https://github.com/ge-high-assurance/RACK/tree/master/assist) tools to collect and ingest activity-related Turnstile data via ASSIST-DC and ASSIST-DI
+- Improved RACK ingestion performance and Fuseki reliability
+- Added positional arguments to CLI: rack data _clear_ and rack model _clear_
+- Moved core and overlay ontologies into separate nodegroups/ingestion subdirectories
+- Updated [RACK ontology detailed changelogs](https://github.com/ge-high-assurance/RACK/wiki/RACK-ontology-detailed-changelogs) using RACK migration tool
 
 ## RACK Services
 
