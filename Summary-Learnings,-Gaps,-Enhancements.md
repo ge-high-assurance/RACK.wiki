@@ -2,7 +2,7 @@
 * [Problem is due to missing data in our original artifacts as received](#problem-is-due-to-missing-data-in-our-original-artifacts-as-received)
      * [Suggested things that TA2 can do to help identify (or fill in???) the data gaps](#suggested-things-that-ta2-can-do-to-help-identify-or-fill-in-the-data-gaps)
      * [Left off from above because they were either questionable or not as generally applicable](#left-off-from-above-because-they-are-either-questionable-or-not-as-generally-applicable)
-* [Problem is due to errors or gaps in TA1 evidence generation, e.g. due to tool limitations...](#problem-is-due-to-errors-or-gaps-in-ta1-evidence-generation-e.g.-due-to-tool-limitations)
+* [Problem is due to errors or gaps in TA1 evidence generation, e.g. due to tool limitations...](#problem-is-due-to-errors-or-gaps-in-ta1-evidence-generation-eg-due-to-tool-limitations)
 * [Problem is due to ](#problem-is-due-to)
      * [c.i) Data model limitations ](#ci-data-model-limitations)
      * [c.ii) Query engine limitations ](#cii-query-engine-limitations)
