@@ -1,4 +1,25 @@
-# Changes for [v7.0](TODO)
+# Changes for v8.0 (link to be added when tag is ready)
+
+[Add baselines to the ontology (#560)](https://github.com/ge-high-assurance/RACK/commit/698bd1306d2e6efdc7b53bf0b6792ab2054d5389)
+
+- Class http://arcos.rack/BASELINE#BASELINE was created.
+
+[Merge pull request #550 from ge-high-assurance/correctForDomainRange](https://github.com/ge-high-assurance/RACK/commit/c41222325db52df0eb5c1e7cb3a091f8c62f5b57)
+
+> - [Corrected domain, range and cardinality](https://github.com/ge-high-assurance/RACK/commit/0526d2b35150b59d0bcf0f3d3bfd0277e34ee96e)<br/>
+
+- Property http://arcos.rack/AGENTS#employedBy (ranging over http://arcos.rack/AGENTS#PERSON) changed cardinality to at most 1 value.
+- Property http://arcos.rack/PROV-S#dataInsertedBy (ranging over http://arcos.rack/PROV-S#THING) changed cardinality to at most 1 value.
+
+[Disable ranges in HAZARD ontology (#553)](https://github.com/ge-high-assurance/RACK/commit/df67562c4e5305fc9082fc369570de0a49089ccf)
+
+- Removed unchecked ranges from certain classes.
+
+[Removed 2 inverse properties in SYSTEM.sadl (#523)](https://github.com/ge-high-assurance/RACK/commit/42ceaff2d4c837e766d5481599a4ab94556255a2)
+
+- Removed inverse relationships for SYSTEM#source and SYSTEM#destination.
+
+# Changes for [v7.0](https://github.com/ge-high-assurance/RACK/tree/v7.0)
 
 > - [Revert "Changed and moved definedIn property."](https://github.com/ge-high-assurance/RACK/commit/c5dda1e3dad3cd36522e981ec4c62477494de5f7)<br/>
 
