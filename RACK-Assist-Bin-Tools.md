@@ -39,7 +39,7 @@ Prolog modules in this directory:
 
   To run checks on a local RACK instance:
 
-  ```
+  ```shell
   check -v -m http://localhost:3030/
   ```
 

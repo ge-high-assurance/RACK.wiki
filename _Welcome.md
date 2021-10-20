@@ -2,17 +2,23 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v7.0 Notes
+## RACK Release v8.0 Notes
 
-This release has the following changes:
-
-- Made cli/setup-rack.sh load only core ontology; added cli/setup-arcos.sh to load ARCOS ontology overlays
-- Stopped pre-loading Turnstile data; added Turnstile-Ontology/99-Utils/Load-TurnstileData.sh to load it
-- Added [ASSIST](https://github.com/ge-high-assurance/RACK/tree/master/assist) tools to collect and ingest activity-related Turnstile data via ASSIST-DC and ASSIST-DI
-- Improved RACK ingestion performance and Fuseki reliability
-- Added positional arguments to CLI: rack data _clear_ and rack model _clear_
-- Moved core and overlay ontologies into separate nodegroups/ingestion subdirectories
-- Updated [RACK ontology detailed changelogs](https://github.com/ge-high-assurance/RACK/wiki/RACK-ontology-detailed-changelogs) using RACK migration tool
+- Improved SemTK ingestion and querying:
+  - added data range checking to ingestion
+  - added more ontology-checking nodegroups
+  - added new post-ingestion cardinality checker tool
+  - added class and predicate counts
+  - overhauled construct queries UI
+  - added instance-based path-finding UI
+  - added explore UI with click through graph
+  - reduced ingestion time
+- Updated Turnstile example:
+  - added ontology overlay
+  - added CDR usage
+  - added instance data from sample development plan
+  - added data ingestion package with a Load-TurnStileData.sh script
+- Added BASELINE to the ontology ([changelog](https://github.com/ge-high-assurance/RACK/wiki/RACK-ontology-detailed-changelogs))
 
 ## RACK Services
 

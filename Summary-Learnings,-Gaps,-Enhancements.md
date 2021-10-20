@@ -1,13 +1,17 @@
+<!-- markdownlint-disable line-length -->
+<!-- markdownlint-disable no-inline-html -->
+
 # Contents
+
 * [Problem is due to missing data in our original artifacts as received](#problem-is-due-to-missing-data-in-our-original-artifacts-as-received)
-     * [Suggested things that TA2 can do to help identify (or fill in???) the data gaps](#suggested-things-that-ta2-can-do-to-help-identify-or-fill-in-the-data-gaps)
-     * [Left off from above because they were either questionable or not as generally applicable](#left-off-from-above-because-they-are-either-questionable-or-not-as-generally-applicable)
-* [Problem is due to errors or gaps in TA1 evidence generation, e.g. due to tool limitations...](#problem-is-due-to-errors-or-gaps-in-ta1-evidence-generation-eg-due-to-tool-limitations)
-* [Problem is due to ](#problem-is-due-to)
-     * [c.i) Data model limitations ](#ci-data-model-limitations)
-     * [c.ii) Query engine limitations ](#cii-query-engine-limitations)
+  * [Suggested things that TA2 can do to help identify (or fill in???) the data gaps](#suggested-things-that-ta2-can-do-to-help-identify-or-fill-in-the-data-gaps)
+  * [Left off from above because they were either questionable or not as generally applicable](#left-off-from-above-because-they-are-either-questionable-or-not-as-generally-applicable)
+* [Problem is due to errors or gaps in TA1 evidence generation, e.g. due to tool limitations](#problem-is-due-to-errors-or-gaps-in-ta1-evidence-generation-eg-due-to-tool-limitations)
+* [Problem is due to](#problem-is-due-to)
+  * [c.i) Data model limitations](#ci-data-model-limitations)
+  * [c.ii) Query engine limitations](#cii-query-engine-limitations)
 * [Problem has not been root caused, but still needs addressed](#problem-has-not-been-root-caused-but-still-needs-addressed)
-* [What worked well ](#what-worked-well)
+* [What worked well](#what-worked-well)
 
 # Problem is due to missing data in our original artifacts as received
 
@@ -386,7 +390,7 @@
 </tbody>
 </table>
 
-# Problem is due to errors or gaps in TA1 evidence generation, e.g. due to tool limitations...
+# Problem is due to errors or gaps in TA1 evidence generation, e.g. due to tool limitations
 
 <table>
 <colgroup>
@@ -474,7 +478,7 @@
 </tbody>
 </table>
 
-# Problem is due to 
+# Problem is due to
 
 ## c.i) Data model limitations
 

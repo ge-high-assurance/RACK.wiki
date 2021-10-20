@@ -1,3 +1,5 @@
+<!-- markdownlint-disable line-length -->
+
 # CSV File Format
 
 The Comma-Separated Values format is one of the formats used by SemTK for both ingestion of data and for query responses.

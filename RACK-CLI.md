@@ -74,6 +74,7 @@ Ingesting ../RACK-Ontology/OwlModels/TESTING.owl...              OK
 Storing nodegroups...                                       OK
 Storing nodegroups...                                       OK
 ```
+
 We have written a separate shell script called `setup-arcos.sh` which will call
 the `rack` program to load RACK-in-a-Box instance with the
 ARCOS program ontology overlays. Here is what its output may look like:
