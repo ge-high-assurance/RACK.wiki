@@ -478,7 +478,7 @@
 </tbody>
 </table>
 
-# Problem is due to
+# Problem is due to 
 
 ## c.i) Data model limitations
 
@@ -502,7 +502,7 @@
 <tr class="odd">
 <td>EACF</td>
 <td>[JHU-APL] Have to reconstruct EACF representation from low-level RACK ontology mapping; would prefer to have the original EACF</td>
-<td></td>
+<td>Clarification needed: TA3’s are not going to store assurance case in RACK? What would they like EACF to look like, is that a question for LM-ATL?</td>
 </tr>
 <tr class="even">
 <td>PROV data model</td>
@@ -530,7 +530,8 @@
 <ul>
 <li><p>In principle, every ACTIVITY should have a purpose, follow a standard, be part of a plan, etc. Should these properties be captured at this level or should they only be defined for specific kinds of ACTIVITY? See later comments about REVIEW vs ANALYSIS.</p></li>
 </ul></td>
-<td>Short term – re: ACTIVITY and Plan, working on a new idea to ingest information from Apache PSAQ and SDP – Dan &amp; Kit &amp; Greg K.</td>
+<td><p>Detailed discussion on this at the all TA call on 10/12/2021; we will add some more documentation about it. We may add a relationship from ACTIVITY to a plan.</p>
+<p>Short term – re: ACTIVITY and Plan, working on a new idea to ingest information from Apache PSAQ and SDP – Dan &amp; Kit &amp; Greg K.</p></td>
 </tr>
 <tr class="even">
 <td>PROV data model</td>
@@ -556,12 +557,13 @@
 <li><p>We are not sure what the contents should be for title and description inherited from THING. The title does not make sense except for people’s names, etc. We should agree upon a common criteria for description</p></li>
 </ul>
 <p>which is relevant for specific classes.</p></td>
-<td></td>
+<td>TA2’s approach from the beginning was to have a very general core ontology that can be used on other programs as well as in ARCOS. Having a property in the ontology does not mean that it needs to be populated, and if there is no data for a property then it will not be part of the query results.</td>
 </tr>
 <tr class="odd">
 <td></td>
 <td>[LM-ATL] RACK does not offer fine-grained curation. That is, tokens in strings do not map to a common ontology or terminology, which could be used to create linkages.</td>
-<td>If there are tokens in string that should be used to make linkages that should be handled as a separate ingestion activity as it would be generating new evidence and should have the providence data associated with it.</td>
+<td><p>If there are tokens in string that should be used to make linkages that should be handled as a separate ingestion activity as it would be generating new evidence and should have the providence data associated with it.</p>
+<p>Linkages should be captured explicitly in relationships.</p></td>
 </tr>
 <tr class="even">
 <td>Versioning</td>
@@ -581,7 +583,7 @@
 <tr class="even">
 <td>ACTIVITY</td>
 <td>[SRI] Tool invocation by activities: Often, an activity invokes a tool in a specific context, passing specific parameters and options to the tool. This needs to be captured independently of the activity. We added a ToolInvocationInstance class and relationship to this from each subclass of activity</td>
-<td></td>
+<td>We are updating the ontology in V8 to provide such structure.</td>
 </tr>
 <tr class="odd">
 <td>Ambiguity</td>
@@ -617,7 +619,7 @@
 <tr class="even">
 <td>ANALYSIS</td>
 <td>[RTX] Analysis is a key component of our approach. It is important to define what is the claim that the analysis provide. For example, “REQUIREMENT_CONSISTENCY_ANALYSIS” analysis if the requirements are consistent</td>
-<td></td>
+<td>We are updating the ontology in V8 to provide such structure.</td>
 </tr>
 <tr class="odd">
 <td>ANALYSIS</td>
@@ -630,7 +632,8 @@
 <p>The ANALYSIS activity should be linked to the tool that was used to perform the analysis, any tool-specific or analysis-specific configuration, including the purpose of the analysis, and the ENTITY that was analysed.</p>
 <p>The ANALYSIS_OUTPUT should record the result of the analysis without any pre-judgment about whether the analysis passed or failed - the outcome of the analysis should be captured by an ANALYSIS_MODEL.</p>
 <p>The purpose of ANALYSIS_ANNOTATION and ANALYSIS_ANNOTATION_TYPE is not clear - they seem to be associated with a particular kind of analysis and therefore don’t belong in the core ontology.</p></td>
-<td>Short term – re: ACTIVITY and Plan, working on a new idea to ingest information from Apache PSAQ and SDP – Dan &amp; Kit &amp; Greg K.</td>
+<td><p>Short term – re: ACTIVITY and Plan, working on a new idea to ingest information from Apache PSAQ and SDP – Dan &amp; Kit &amp; Greg K.</p>
+<p>We are updating the ontology in V8 to provide such structure.</p></td>
 </tr>
 <tr class="even">
 <td>DOCUMENT vs. COLLECTION</td>
@@ -644,13 +647,14 @@
 <tr class="odd">
 <td>COLLECTION</td>
 <td>[SRI] The COLLECTION and MODEL classes were quite useful – we had several subtypes of these in the SRI overlay. We may want to add some attributes to indicate COLLECTION semantics; i.e., what is the purpose of the collection? What does it mean for the entities to be in a collection – do they form parts of a whole? Can an entity participate in more than one collection?</td>
-<td></td>
+<td>Please add needed attributes in your overlay and as necessary they can be promoted to core ontology. Entities are “members of” a collection. An entity can be in multiple collections.</td>
 </tr>
 <tr class="even">
 <td>DOCUMENT</td>
 <td><p>[Adelard] The various properties of DOCUMENT are too prescriptive, particularly DOC_STATUS. Each organization will have its own set of document attributes and document types. Hence, DOCUMENT should just be a placeholder in the core ontology that can be extended as necessary.</p>
 <p>DOCUMENT should have a URL attribute that can be used to identify / access the document</p></td>
-<td></td>
+<td><p>Please add needed attributes in your overlay and as necessary they can be promoted to core ontology.</p>
+<p>We can add an URL for a document.</p></td>
 </tr>
 <tr class="odd">
 <td>ENTITY</td>
@@ -681,7 +685,9 @@
 <p>I am not sure if it is useful to distinguish between FILE and DOCUMENT or whether FILEvshould be considered to be a kind of DOCUMENT.</p>
 <p>The satisfies property of FILE does not belong in the core ontology.</p>
 <p>The fileFormat property of a file is described as the “byte-level encoding” of the file. This confuses character encoding (e.g. ASCII, UTF-7) with data format (CSV, XML, etc.)</p></td>
-<td></td>
+<td><p>We will address FILE vs DOCUMENT in documentation.</p>
+<p>Why the comment on “satisfies”?</p>
+<p>We will document about fileFormat.</p></td>
 </tr>
 <tr class="odd">
 <td>FILE_FORMAT</td>
@@ -696,7 +702,7 @@
 <li><p>‘pdf’ versus ‘PDF’ versus ‘PDF document, version 1.5’</p></li>
 <li><p>‘binary’ versus ‘ELF’ versus ‘ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), statically linked, with debug_info, not stripped’</p></li>
 </ul></td>
-<td></td>
+<td>We can add pre-defined file types in core; all TAs should give us a list of what types they want.</td>
 </tr>
 <tr class="even">
 <td>HAZARD</td>
@@ -706,7 +712,7 @@
 <li><p>Hazard mitigation – both system and extra-system</p></li>
 <li><p>Requirements used to support mitigation</p></li>
 </ul></td>
-<td></td>
+<td>I thought relevant hazards were not present in the Boeing artifacts. And who is responsible for extracting and uploading them into the data set?</td>
 </tr>
 <tr class="odd">
 <td>Missing (DO-178C)</td>
@@ -747,17 +753,22 @@
 <li><p>Source code: This data consists of code written in source language(s). The Source Code is used with the compiling, linking, and loading data in the integration process to develop the integrated system or equipment. For each Source Code component, this data should include the software identification, including the name and date of revision and/or version, as applicable.</p></li>
 <li><p>Executable object code: The Executable Object Code consists of a form of code that is directly usable by the processing unit of the target computer and is, therefore, the software that is loaded into the hardware or system.</p></li>
 </ul></td>
-<td></td>
+<td><p>If there is consensus among the TA performers, some of these properties from overlays could move to Boeing.sadl overlay. Some properties will move from SRI.sadl to core ontology (in RACK v8.1). Additional properties can also be added, what we would like for that is</p>
+<ul>
+<li><p>What property</p></li>
+<li><p>Is there a consensus about the property</p></li>
+<li><p>Who will be providing instance data</p></li>
+</ul></td>
 </tr>
 <tr class="even">
 <td>Missing</td>
 <td>[RTX] There are missing concepts in the ontology, such as: Architecture, Partition, DAL, Algorithms, Hardware Platform, Test Procedure.</td>
-<td></td>
+<td>Same answer as above.</td>
 </tr>
 <tr class="odd">
 <td>Objective/Property</td>
 <td>[SRI] GenericProperty and SpecificProperty: To use formal methods for verification and for property-based assurance in general, we added these two classes to give property a first-class status with relationships such as propertyScope and propertyBasis. Then a property can be analyzed by many activities independently.</td>
-<td></td>
+<td>Plan to have it in v8.1. RACK Issue <a href="https://github.com/ge-high-assurance/RACK/issues/575">#575</a>.</td>
 </tr>
 <tr class="even">
 <td>Overlay</td>
@@ -767,7 +778,7 @@
 <p>We used the visualization tool to understand the data better and then design the node groups to extract it. However, it seems to me that there can be multiple paths that one can take to extract the same data given the connections in the graph in the SRI overlay. But, I believe with just the edges connected to different ontology elements it’s not obvious what should be connected together and in which specific fashion to extract a specific evidence.</p>
 </blockquote></li>
 </ul></td>
-<td></td>
+<td>Could you provide a concrete example? And is this a question for SRI?</td>
 </tr>
 <tr class="odd">
 <td>Over specified</td>
@@ -776,23 +787,22 @@
 <p>For example, CONFIDENCE does not belong in the core ontology - it’s clearly a semantic model - and even entities like PERSON and TOOL in AGENT are over-specified. Why should a PERSON be identified by an email address or a TOOL by a version? It is sufficient</p>
 <p>to identify PERSON and TOOL as different kinds of AGENT without being more specific about their attributes.</p>
 <p>Similarly, I would question whether HAZARD should include severity and likelihood properties, or whether these should be part of a HAZARD_MODEL</p></td>
-<td></td>
+<td>One reason for specifying properties for a PERSON etc. is so that all performers use the same property name instead of having variations of it.</td>
 </tr>
 <tr class="even">
 <td>PROCESS</td>
-<td><p>[Adelard]</p>
-<p>I like the idea of an OBJECTIVE, but I was surprised to find it defined under PROCESS.</p>
+<td><p>[Adelard] I like the idea of an OBJECTIVE, but I was surprised to find it defined under PROCESS.</p>
 <blockquote>
 <p>"An OBJECTIVE identifies tasks from a process for which evidence must be provided to show that the task has been completed. "</p>
 </blockquote>
 <p>The note refers to “tasks from a process” rather than “activities” - why introduce new terminology unnecessarily?</p>
 <p>The note also refers to “evidence that must be provided”, but this isn’t reflected in the definition of OBJECTIVE, which simply links objectives to activities.</p></td>
-<td></td>
+<td>In V8.1 there will be additional updates to OBJECTIVE. A “note” is just a textual string to try and give some color to the concepts.</td>
 </tr>
 <tr class="odd">
 <td>Process of updating</td>
 <td>[LM-ATL] Data model updates are not agile. Improvements to overlays and data models contributed by performers, e.g. SACM do not get disseminated to other performers quickly.</td>
-<td></td>
+<td>We now have auto generated nodegroups that performers can utilize, so that should allow you to generate dataset more quickly.</td>
 </tr>
 <tr class="even">
 <td>REQUIREMENT</td>
@@ -820,7 +830,7 @@
 <li><p>A concept of a RequirementSet might be useful.</p></li>
 <li><p>Requirements need to have some kind of semantics, otherwise, it is not possible to determine whether the test cases for a requirement are adequate. In effect, requirements need to be testable – a simple text string representation is not good enough.</p></li>
 </ul></td>
-<td></td>
+<td>In RACK v8.0, Boeing.sadl allows for “set of requirements” etc.</td>
 </tr>
 <tr class="odd">
 <td>REQUIREMENT</td>
@@ -831,7 +841,7 @@
 <ul>
 <li><p>Suggestion: Assume that the CSID/PIDS/SRS/SubDD breakdown is content rather than structure; represent this either with wasDerivedFrom or add a property REQUIREMENT.level: string that can be applied to any set of assurance artifacts.</p></li>
 </ul></td>
-<td></td>
+<td>Need to think about this.</td>
 </tr>
 <tr class="even">
 <td>REVIEW</td>
@@ -846,7 +856,7 @@
 <p>It is also important to capture the purpose of the review, i.e. the review criteria. What can I conclude after a successful review / revision?</p>
 <p>It might be helpful to link the REVIEW to an OBJECTIVE from a standard such as DO-178C.</p>
 <p>The author attribute of REVIEW is unnecessary / misleading. Author is a property of the entity being reviewed, not a property of the review. Also, the person who requests the review is not necessarily the author of the entity being reviewed.</p></td>
-<td></td>
+<td>You can refine the concept in your overlay and if there is consensus it can be promoted.</td>
 </tr>
 <tr class="odd">
 <td>SOFTWARE</td>
@@ -858,7 +868,7 @@
 <p>Is it really necessary to model basic blocks in the RACK or are they only useful for specific analyses performed by TA1? Unless there is a need to share the basic block decomposition between TA1 and TA3, this level of detail is too fine-grained for the RACK.</p>
 <p>Surprisingly, there does not seem to be an explicit concept of Source Code or Executable</p>
 <p>Code in the core ontology</p></td>
-<td></td>
+<td>Let us bring this up in the Data council meeting and get agreement on it.</td>
 </tr>
 <tr class="even">
 <td>SWCOMPONENT</td>
@@ -866,7 +876,7 @@
 <ul>
 <li><p>Already being tracked on the Data Model Proposals board: <a href="https://github.com/ge-high-assurance/RACK/projects/8#card-60351600">https://github.com/ge-high-assurance/RACK/projects/8#card-60351600</a></p></li>
 </ul></td>
-<td></td>
+<td>Will let Data Model team handle this.</td>
 </tr>
 <tr class="odd">
 <td>SYSTEM</td>
@@ -879,17 +889,17 @@
 <li><p>“Commodity” is a strange name for the “thing conveyed by an interface”</p></li>
 <li><p>Does there need to be a separate ontology for Hardware (the physical architecture)?</p></li>
 </ul></td>
-<td></td>
+<td>Let us discuss this in the Data Model team meeting.</td>
 </tr>
 <tr class="even">
 <td>SYSTEM</td>
 <td>[SRI] Architecture: System or software architecture specification also deserve first-class status in the ontology. In SRI overlay, we added a class and activities for SystemArchitecture, with specific relationships to entities such as SYSTEM. A SoftwareArchitecture</td>
-<td></td>
+<td>Will be in Boeing.sadl in v 8.1. RACK Issue <a href="https://github.com/ge-high-assurance/RACK/issues/576">#576</a></td>
 </tr>
 <tr class="odd">
 <td>TEST</td>
 <td>[JHU-APL] Summary of test results in RACK instead of raw test results</td>
-<td></td>
+<td>Is this dependent on what the TAs ingest?</td>
 </tr>
 <tr class="even">
 <td>TEST</td>
@@ -898,34 +908,32 @@
 </tr>
 <tr class="odd">
 <td>TEST</td>
-<td><p>[Adelard]</p>
-<p>DO-178C distinguishes between a Test case and a Test procedure. Roughly speaking, a Test case is the specification of a test and a Test procedure is an implementation of a test – logically, these are not the same thing.</p>
+<td><p>[Adelard] DO-178C distinguishes between a Test case and a Test procedure. Roughly speaking, a Test case is the specification of a test and a Test procedure is an implementation of a test – logically, these are not the same thing.</p>
 <p>The RACK concept of a TEST blurs the distinction between the two concepts – they should be modelled separately.</p>
-<p>Similarly, there should be two separate TEST_DEVELOPMENT activities, one for specifying</p>
-<p>a test and one for implementing a test.</p>
+<p>Similarly, there should be two separate TEST_DEVELOPMENT activities, one for specifying a test and one for implementing a test.</p>
 <p>TEST_EXECUTION has an executed_on property of type AGENT, which is described as “AGENT(s) (e.g. some testing software/machine) running those tests”</p>
 <p>I think the testing software that executes the test (test harness) should be considered to be part of the test implementation – in contrast, it makes sense to model the computer / execution environment on which the test runs, but there is no MACHINE agent.</p></td>
-<td></td>
+<td>Discussed at the Data Model team meeting on 10/25/2021. We will look into including Test Procedure in the core ontology. RACK Issue <a href="https://github.com/ge-high-assurance/RACK/issues/573">#573</a></td>
 </tr>
 <tr class="even">
 <td>TEST</td>
 <td>[SRI] Test Obligations, Test Cases, and Test Procedures: There is a single class TEST in RACK that is not sufficient to capture the attributes semantics across all the testing-related entities, as others have also noted. It would help to use generic guidance from DO-178C here. In Do-178C, a test case is an abstract specification that consists of test criteria for requirement coverage (i.e., what aspect of requirement clause/subclause does the test cover), test description, trace to the requirement or to test obligation (oracle), test inputs values and expected output values applied to the component under test. A test procedure is typically a script that applies the input values to the component, measures output values and compares them to expected outputs of test case. One may merge test case and procedure as long as all the relevant semantics are captured; but the TEST class in RACK doesn’t have those attributes</td>
-<td></td>
+<td>Related to previous item. RACK Issue <a href="https://github.com/ge-high-assurance/RACK/issues/573">#573</a></td>
 </tr>
 <tr class="odd">
 <td>Theories</td>
 <td>[SRI] Theories: There should be a discussion of theories and how they are used in assurance argumentation. We used requirement-based testing theory to support a claim that the test oracles test all aspects of requirements’ behaviors per the DO-178C guidelines. Questions: To what extent should a theory be explicitly described in RACK evidence? Should it be opaque (i.e., read a sperate document) or should a theory’s claims/proofs should be explicitly modeled in RACK?</td>
-<td></td>
+<td>We are still waiting on a more concrete example / proposal.</td>
 </tr>
 <tr class="even">
 <td>Tool Qual</td>
 <td>[SRI] Tool installation and qualification data: Besides the tool version, the actual installation configuration of the tool on a particular PC/OS is essential to establish confidence that the tool invocation produces correct results. The tool installation instructions must come with the installation configuration/verification checklist that should be filled in for this purpose when the tool is installed. Also, tool qualification data (pertaining to the particular tool version) must be included in the evidence</td>
-<td></td>
+<td>Will be there in v8.1. RACK Issue <a href="https://github.com/ge-high-assurance/RACK/issues/574">#574</a>.</td>
 </tr>
 <tr class="odd">
 <td></td>
 <td>[JHU-APL] JSON file pointers in data (have to pull reference on filesystem)</td>
-<td></td>
+<td>Makes sense.</td>
 </tr>
 </tbody>
 </table>
@@ -962,7 +970,8 @@
 <td><p>Much of this is available in the new Explore instance counts.</p>
 <p>Others are available through the ontology. We could add to python API.</p>
 <p>Need to convene session to flesh this out and assess priority.</p>
-<p>–Paul</p></td>
+<p>–Paul</p>
+<p>Partially addressed with explore tab: Release 8.</p></td>
 </tr>
 <tr class="even">
 <td></td>
@@ -982,7 +991,8 @@
 <td><p>[LM-ATL] Query engine lacks a fast method for iteratively identifying all direct links to/from a given object within the RACK i.e. when looking at a particular TEST, I should be able to quickly find all other objects with a direct relationship to that TEST and then, without writing any querying language</p>
 <p>or performing any drag-and-drop operations, I should be able to select one of the objects that had a relationship to the TEST and find all of its direct relations</p></td>
 <td><p>This would be a useful explore tool. It could be built in the medium term. SPARQL fully supports this type of thing. -Paul</p>
-<p>PESQS-755</p></td>
+<p>PESQS-755</p>
+<p>(Release 9)</p></td>
 </tr>
 <tr class="even">
 <td>Constraints</td>
@@ -993,7 +1003,7 @@
 <td>Constraints</td>
 <td>[RTX] When variables are used in the filter, they need to be returned. If not, the data is not filtered.</td>
 <td><p>Sounds like a bug worthy of short term solution - Paul</p>
-<p>Fixed in next release.</p></td>
+<p>Release 8.</p></td>
 </tr>
 <tr class="even">
 <td>Delete</td>
@@ -1048,7 +1058,7 @@
 </tr>
 <tr class="odd">
 <td>Performance</td>
-<td>[SRI] There should be some support for ingestions of files. If files cannot be physically put in themain database due to performance issues, some support can be provided in SPARQLgraph for navigating to the file based upon the filename in RACK.</td>
+<td>[SRI] There should be some support for ingestions of files. If files cannot be physically put in the main database due to performance issues, some support can be provided in SPARQLgraph for navigating to the file based upon the filename in RACK.</td>
 <td></td>
 </tr>
 <tr class="even">
@@ -1063,14 +1073,14 @@
 </blockquote></li>
 </ul></td>
 <td><p>Short term –Paul</p>
-<p>In sparqlgraph in next release.</p>
+<p>SPARQLgraph remembers default query type, and REST endpoint availabile in Release 8.</p>
 <p>Add to python interface PESQS-757</p>
 <p>Fully support ASK PESQS-758</p></td>
 </tr>
 <tr class="odd">
 <td>Query Types</td>
 <td>[Adelard] SparqlGraph does not support aggregate queries (e.g. GROUP BY / HAVING)</td>
-<td><p>GROUP BY and aggregate functions are in next release.</p>
+<td><p>GROUP BY and aggregate functions are in next release. Release 8.</p>
 <p>HAVING clause PESQS-759</p></td>
 </tr>
 <tr class="even">
@@ -1091,12 +1101,36 @@
 
 # Problem has not been root caused, but still needs addressed
 
-| Shared RACK | \[LM-ATL\] As soon as is reasonable, preferably by the next assessment, a live, shared RACK instance should be accessible to all TA1s and TA3s for the purpose of pushing and pulling data. The production, proliferation, and utilization of ingest packages as a workaround for all performers having separate, local instances of the RACK was a large drag on productivity. |     |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|
+<table>
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 54%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Pertains to:</strong></th>
+<th><strong>Specific Problem</strong></th>
+<th><p><strong>Long Term /</strong></p>
+<p><strong>Short Term /</strong></p>
+<p><strong>Will Not Address/</strong></p>
+<p><strong>Comments</strong></p>
+<p><strong>[&amp; Owner]</strong></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Shared RACK</td>
+<td>[LM-ATL] As soon as is reasonable, preferably by the next assessment, a live, shared RACK instance should be accessible to all TA1s and TA3s for the purpose of pushing and pulling data. The production, proliferation, and utilization of ingest packages as a workaround for all performers having separate, local instances of the RACK was a large drag on productivity.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 # What worked well
 
-| SADL                 | \[SRI\] Ontology: Use of SADL to specify the ontology worked well. A useful feature was to be able to restrict the range of a subtype of a relationship from the parent class. This allowed “type checking” the foreign key references in CSV files to the classes in the restricted range.                                                                                          |     |
-|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|
-| COLLECTION and MODEL | \[SRI\] The COLLECTION and MODEL classes were quite useful – we had several subtypes of these in the SRI overlay. We may want to add some attributes to indicate COLLECTION semantics; i.e., what is the purpose of the collection? what does it mean for the entities to be in a collection – do they form parts of a whole? Can an entity participate in more than one collection? |     |
-| CDR ingestion        | \[SRI\] Capability to ingest CSV files flexibly using nodegroups with blank columns and simple order. We had many cross relationship between objects but the ingestion part wasn’t difficult. Some additional checks/support would be useful as noted in section C (see DesCert-RACK-Gaps-Analysis.pdf, section C. Issues Faced in Creating Evidence for Ingestion).                 |     |
+| **Pertains to:**     | **Specific Problem**                                                                                                                                                                                                                                                                                                                                                                 |
+|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SADL                 | \[SRI\] Ontology: Use of SADL to specify the ontology worked well. A useful feature was to be able to restrict the range of a subtype of a relationship from the parent class. This allowed “type checking” the foreign key references in CSV files to the classes in the restricted range.                                                                                          |
+| COLLECTION and MODEL | \[SRI\] The COLLECTION and MODEL classes were quite useful – we had several subtypes of these in the SRI overlay. We may want to add some attributes to indicate COLLECTION semantics; i.e., what is the purpose of the collection? what does it mean for the entities to be in a collection – do they form parts of a whole? Can an entity participate in more than one collection? |
+| CDR ingestion        | \[SRI\] Capability to ingest CSV files flexibly using nodegroups with blank columns and simple order. We had many cross relationship between objects but the ingestion part wasn’t difficult. Some additional checks/support would be useful as noted in section C (see DesCert-RACK-Gaps-Analysis.pdf, section C. Issues Faced in Creating Evidence for Ingestion).                 |
