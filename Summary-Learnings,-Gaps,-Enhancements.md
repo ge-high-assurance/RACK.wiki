@@ -7,9 +7,8 @@
   * [Suggested things that TA2 can do to help identify (or fill in???) the data gaps](#suggested-things-that-ta2-can-do-to-help-identify-or-fill-in-the-data-gaps)
   * [Left off from above because they were either questionable or not as generally applicable](#left-off-from-above-because-they-are-either-questionable-or-not-as-generally-applicable)
 * [Problem is due to errors or gaps in TA1 evidence generation, e.g. due to tool limitations](#problem-is-due-to-errors-or-gaps-in-ta1-evidence-generation-eg-due-to-tool-limitations)
-* [Problem is due to](#problem-is-due-to)
-  * [c.i) Data model limitations](#ci-data-model-limitations)
-  * [c.ii) Query engine limitations](#cii-query-engine-limitations)
+* [Problem is due to Data Model limitations](#problem-is-due-to-data-model-limitations)
+* [Problem is due to Query engine limitations](#problem-is-due-query-engine-limitations)
 * [Problem has not been root caused, but still needs addressed](#problem-has-not-been-root-caused-but-still-needs-addressed)
 * [What worked well](#what-worked-well)
 
@@ -207,7 +206,9 @@
 <td>Check for forbidden characters</td>
 <td>[RTX] There are software components with characters that are not ingested by the RACK correctly. It would be good to define forbidden characters like *,…, / . Identifiers are allow to have spaces.</td>
 <td><p>Primarily training.</p>
-<p>Can we make it easier to share importSpec transforms &amp; rules across nodegroups. PESQS-145</p></td>
+<p>Can we make it easier to share importSpec transforms &amp; rules across nodegroups.</p>
+<p>I could use more clarity on which/why characters are not allowed (semtk should accept ASCII) and why the current ingestion template validation and transformation tools are not sufficient. Is this a training issue or is there a feature we can add? -Paul</p>
+<p>Get more info. No RACK issue yet.</p></td>
 </tr>
 <tr class="even">
 <td>Data Audit</td>
@@ -231,7 +232,8 @@
 </ul>
 <p>[RTX] There should be rules for entering the data. For example, if a source code file is entered, it needs to be connected to a software component and a development activity.</p></td>
 <td><p>This (and more) would be addressed by our idea of putting more (cardinality) constraints in the model then building a tool to check all the constraints and report. -Paul</p>
-<p>PESQS-752</p></td>
+<p><a href="https://github.com/ge-high-assurance/RACK/issues/581">https://github.com/ge-high-assurance/RACK/issues/581</a> (build report generator)</p>
+<p><a href="https://github.com/ge-high-assurance/RACK/issues/582">https://github.com/ge-high-assurance/RACK/issues/582</a> (report violations of cardinality constraints)</p></td>
 </tr>
 <tr class="even">
 <td>RACK queries</td>
@@ -261,14 +263,12 @@
 <li><p>If there is no object declared for an identifier used in a foreign key, there should be an automatic ingestion error reported. Not sure if RACK check and ASSIST do this.</p></li>
 </ol></td>
 <td><p>[STR] This seems like a solid short-term priority. It might be a use case for nodegroup transformation wizards. I.e. define a nodegroup that matches legal/complete version of the 10 items listed. Have a wizard/transformation that runs query(ies) to find all graph patterns that do NOT match, hopefully clearly showing what is wrong. -Paul</p>
-<p>PESQS-753</p>
-<p>[RTX] [SRIa] These can be accomplished with our proposed constraint checker (PESQS-145) and by building “stock” queries.</p>
-<p>[SRIb] This functionality exists and we use it widely</p></td>
+<p>[RTX] [SRIa] These can be accomplished with our proposed constraint checker and by building “stock” queries.</p>
+<p>[SRIb] This functionality exists and we use it widely</p>
+<p>[Paul] The comment about foreign keys is disturbing. I think RACK issues 581, 582 go a long way. Do we need a new issue to build a specific report?</p></td>
 </tr>
 </tbody>
 </table>
-
-## 
 
 ## Left off from above because they are either questionable or not as generally applicable
 
@@ -358,10 +358,7 @@
 </tbody>
 </table>
 
-## 
-
-Problem is due to errors or gaps in TA1 evidence generation, e.g. due to
-tool limitations...
+# Problem is due to errors or gaps in TA1 evidence generation, e.g. due to tool limitations
 
 <table>
 <colgroup>
@@ -445,9 +442,7 @@ tool limitations...
 </tbody>
 </table>
 
-Problem is due to
-
-## c.i) Data model limitations
+# Problem is due to Data Model limitations
 
 <table>
 <colgroup>
@@ -476,7 +471,8 @@ Problem is due to
 <tr class="even">
 <td>PROV data model</td>
 <td>[LM-ATL] Data models should incorporate widely accepted and well-documented data (meta) models avoiding “reinvention of the wheel.” For example, consider UTP2 for testing (<a href="https://www"><u>https://www</u></a>.omg.org/spec/UTP2/2.1/About-UTP2/), or SAE’s EIA649 for configuration management; also, SACM for representing structured arguments. SACM includes an Artifact Metamodel suited for assurance processes and for representing evidence. (From the spec: “The SACM Artifact Metamodel defines a catalog of elements for constructing and interchanging packages of evidence that communicate how the evidence was collected”).</td>
-<td><strong>Will not address</strong>. RACK data model is already based on the two most widely accepted and well-documented data models: E-R model and PROV-W3C model. Assurance case domain model built in RACK leverages these to provide a complete model for assurance case evidence.</td>
+<td><p><strong>Will not address</strong>. RACK data model is already based on the two most widely accepted and well-documented data models: E-R model and PROV-W3C model. Assurance case domain model built in RACK leverages these to provide a complete model for assurance case evidence.</p>
+<p>Discussed on 11/29/2021 and closed.</p></td>
 </tr>
 <tr class="odd">
 <td>PROV data model</td>
@@ -560,7 +556,7 @@ Problem is due to
 <tr class="even">
 <td>ACTIVITY</td>
 <td>[SRI] Tool invocation by activities: Often, an activity invokes a tool in a specific context, passing specific parameters and options to the tool. This needs to be captured independently of the activity. We added a ToolInvocationInstance class and relationship to this from each subclass of activity</td>
-<td><strong>Short term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#504</a>.</td>
+<td><strong>Short term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#504</a>. Has been pushed into master branch.</td>
 </tr>
 <tr class="odd">
 <td>Ambiguity</td>
@@ -596,7 +592,7 @@ Problem is due to
 <tr class="even">
 <td>ANALYSIS</td>
 <td>[RTX] Analysis is a key component of our approach. It is important to define what is the claim that the analysis provide. For example, “REQUIREMENT_CONSISTENCY_ANALYSIS” analysis if the requirements are consistent</td>
-<td><strong>Short-term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> (especially <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement/sadl-examples">sadl-examples</a>) and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#504</a></td>
+<td><strong>Short-term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> (especially <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement/sadl-examples">sadl-examples</a>) and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#504</a> Has been pushed into master branch.</td>
 </tr>
 <tr class="odd">
 <td>ANALYSIS</td>
@@ -610,7 +606,7 @@ Problem is due to
 <p>The ANALYSIS_OUTPUT should record the result of the analysis without any pre-judgment about whether the analysis passed or failed - the outcome of the analysis should be captured by an ANALYSIS_MODEL.</p>
 <p>The purpose of ANALYSIS_ANNOTATION and ANALYSIS_ANNOTATION_TYPE is not clear - they seem to be associated with a particular kind of analysis and therefore don’t belong in the core ontology.</p></td>
 <td><p><strong>Short term</strong>: ACTIVITY and Plan, working on a new idea to ingest information from Apache PSAQ and SDP – Dan &amp; Kit &amp; Greg K.</p>
-<p><strong>Short term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#504</a></p></td>
+<p><strong>Short term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#504</a> Has been pushed into master branch.</p></td>
 </tr>
 <tr class="even">
 <td>DOCUMENT vs. COLLECTION</td>
@@ -747,7 +743,8 @@ Problem is due to
 <tr class="odd">
 <td>Objective/Property</td>
 <td>[SRI] GenericProperty and SpecificProperty: To use formal methods for verification and for property-based assurance in general, we added these two classes to give property a first-class status with relationships such as propertyScope and propertyBasis. Then a property can be analyzed by many activities independently.</td>
-<td><strong>Short-term</strong>: Plan to have it in v9.0. RACK Issue <a href="https://github.com/ge-high-assurance/RACK/issues/575"><u>#575</u></a>.</td>
+<td><p><strong>Short-term</strong>: Plan to have it in v9.0. RACK Issue <a href="https://github.com/ge-high-assurance/RACK/issues/575"><u>#575</u></a>.</p>
+<p>Has been pushed into master branch.</p></td>
 </tr>
 <tr class="even">
 <td>Overlay</td>
@@ -898,12 +895,12 @@ Problem is due to
 <tr class="odd">
 <td>Theories</td>
 <td>[SRI] Theories: There should be a discussion of theories and how they are used in assurance argumentation. We used requirement-based testing theory to support a claim that the test oracles test all aspects of requirements’ behaviors per the DO-178C guidelines. Questions: To what extent should a theory be explicitly described in RACK evidence? Should it be opaque (i.e., read a sperate document) or should a theory’s claims/proofs should be explicitly modeled in RACK?</td>
-<td><strong>Action</strong>: <strong>Waiting</strong> on specific theories proposal <del>from Bren</del>.</td>
+<td><strong>Action</strong>: <strong>Waiting</strong> on specific theories proposal.</td>
 </tr>
 <tr class="even">
 <td>Tool Qual</td>
 <td>[SRI] Tool installation and qualification data: Besides the tool version, the actual installation configuration of the tool on a particular PC/OS is essential to establish confidence that the tool invocation produces correct results. The tool installation instructions must come with the installation configuration/verification checklist that should be filled in for this purpose when the tool is installed. Also, tool qualification data (pertaining to the particular tool version) must be included in the evidence</td>
-<td><strong>Short-term</strong>: Will be there in v9.0. RACK Issue <a href="https://github.com/ge-high-assurance/RACK/issues/574"><u>#574</u></a>.</td>
+<td><strong>Short-term</strong>: Will be there in v9.0. RACK Issue <a href="https://github.com/ge-high-assurance/RACK/issues/574"><u>#574</u></a>. Has been pushed into master branch.</td>
 </tr>
 <tr class="odd">
 <td></td>
@@ -913,9 +910,7 @@ Problem is due to
 </tbody>
 </table>
 
-## 
-
-## c.ii) Query engine limitations
+# Problem is due to Query engine limitations
 
 <table>
 <colgroup>
@@ -948,7 +943,8 @@ Problem is due to
 <p>Others are available through the ontology. We could add to python API.</p>
 <p>Need to convene session to flesh this out and assess priority.</p>
 <p>–Paul</p>
-<p>Partially addressed with explore tab: Release 8.</p></td>
+<p>Partially addressed with explore tab: Release 8.</p>
+<p>Created <a href="https://github.com/ge-high-assurance/RACK/issues/583">https://github.com/ge-high-assurance/RACK/issues/583</a> - but it would be nice to confirm that python is the missing piece for JHU. The system does provide this information in other ways.</p></td>
 </tr>
 <tr class="even">
 <td></td>
@@ -959,15 +955,15 @@ Problem is due to
 </ul></td>
 <td><p>There seems to be consensus this would be useful. It is longer-term to design &amp; build. -Paul</p>
 <p>Needs team effort to define this task.</p>
-<p>PESQS-754</p></td>
+<p>This could be a big task. Important to talk to folks and get the requirements correct.</p>
+<p>https://github.com/ge-high-assurance/RACK/issues/584</p></td>
 </tr>
 <tr class="odd">
 <td></td>
 <td><p>[LM-ATL] Query engine lacks a fast method for iteratively identifying all direct links to/from a given object within the RACK i.e. when looking at a particular TEST, I should be able to quickly find all other objects with a direct relationship to that TEST and then, without writing any querying language</p>
 <p>or performing any drag-and-drop operations, I should be able to select one of the objects that had a relationship to the TEST and find all of its direct relations</p></td>
 <td><p>This would be a useful explore tool. It could be built in the medium term. SPARQL fully supports this type of thing. -Paul</p>
-<p>PESQS-755</p>
-<p>(Release 9)</p></td>
+<p>(Release 9) https://github.com/ge-high-assurance/RACK/issues/585</p></td>
 </tr>
 <tr class="even">
 <td>Constraints</td>
@@ -978,7 +974,7 @@ Problem is due to
 <td>Constraints</td>
 <td>[RTX] When variables are used in the filter, they need to be returned. If not, the data is not filtered.</td>
 <td><p>Sounds like a bug worthy of short term solution - Paul</p>
-<p>Release 8. Is this fixed in v 8.0???</p></td>
+<p>Release 8. Is this fixed in v 8.0??? Yes. Confirmed fixed. I can’t find the issue</p></td>
 </tr>
 <tr class="even">
 <td>Delete</td>
@@ -996,8 +992,8 @@ Problem is due to
 <td>Nodegroup Editing</td>
 <td>[RTX] Having an undo, copy (a specific portion of the query from another node group), and paste mechanism would help a lot (if it already exists then it would be good to learn where to find it).</td>
 <td><p>Undo would be useful and is doable in the short-medium term.</p>
-<p>PESQS-756</p>
-<p>Copy/paste/merge should be part of the “join / intersect” task above. (PESQS-754) -Paul</p></td>
+<p>https://github.com/ge-high-assurance/RACK/issues/586</p>
+<p>Copy/paste/merge should be part of the “join / intersect” task above. RACK issue 584 -Paul</p></td>
 </tr>
 <tr class="even">
 <td>Performance</td>
@@ -1041,14 +1037,20 @@ Problem is due to
 </ul></td>
 <td><p>Short term –Paul</p>
 <p>SPARQLgraph remembers default query type, and REST endpoint availabile in Release 8.</p>
-<p>Add to python interface PESQS-757</p>
-<p>Fully support ASK PESQS-758</p></td>
+<p><a href="https://github.com/ge-high-assurance/RACK/issues/587">https://github.com/ge-high-assurance/RACK/issues/587</a></p>
+<p>Add to python interface</p>
+<p>https://github.com/ge-high-assurance/RACK/issues/588</p>
+<p>Fully support ASK</p>
+<p>https://github.com/ge-high-assurance/RACK/issues/395</p></td>
 </tr>
 <tr class="odd">
 <td>Query Types</td>
 <td>[Adelard] SparqlGraph does not support aggregate queries (e.g. GROUP BY / HAVING)</td>
 <td><p>GROUP BY and aggregate functions are in next release. Release 8.</p>
-<p>HAVING clause PESQS-759</p></td>
+<p>done</p>
+<p>HAVING clause</p>
+<p>Added HAVING to tech debt</p>
+<p>https://github.com/ge-high-assurance/RACK/issues/590</p></td>
 </tr>
 <tr class="even">
 <td>Query Types</td>
@@ -1061,14 +1063,12 @@ Problem is due to
 <ul>
 <li><p>E.g. count how many times the word “shall” appears in each requirement</p></li>
 </ul></td>
-<td>aggregate functions are in next release.</td>
+<td>aggregate functions are in next release. done</td>
 </tr>
 </tbody>
 </table>
 
-## 
-
-Problem has not been root caused, but still needs addressed
+# Problem has not been root caused, but still needs addressed
 
 <table>
 <colgroup>
