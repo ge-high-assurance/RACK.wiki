@@ -556,7 +556,7 @@
 <tr class="even">
 <td>ACTIVITY</td>
 <td>[SRI] Tool invocation by activities: Often, an activity invokes a tool in a specific context, passing specific parameters and options to the tool. This needs to be captured independently of the activity. We added a ToolInvocationInstance class and relationship to this from each subclass of activity</td>
-<td><strong>Short term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#504</a>. Has been pushed into master branch.</td>
+<td><strong>Short term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#540</a>. Has been pushed into master branch.</td>
 </tr>
 <tr class="odd">
 <td>Ambiguity</td>
@@ -592,7 +592,7 @@
 <tr class="even">
 <td>ANALYSIS</td>
 <td>[RTX] Analysis is a key component of our approach. It is important to define what is the claim that the analysis provide. For example, “REQUIREMENT_CONSISTENCY_ANALYSIS” analysis if the requirements are consistent</td>
-<td><strong>Short-term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> (especially <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement/sadl-examples">sadl-examples</a>) and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#504</a> Has been pushed into master branch.</td>
+<td><strong>Short-term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> (especially <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement/sadl-examples">sadl-examples</a>) and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#540</a> Has been pushed into master branch.</td>
 </tr>
 <tr class="odd">
 <td>ANALYSIS</td>
@@ -606,7 +606,7 @@
 <p>The ANALYSIS_OUTPUT should record the result of the analysis without any pre-judgment about whether the analysis passed or failed - the outcome of the analysis should be captured by an ANALYSIS_MODEL.</p>
 <p>The purpose of ANALYSIS_ANNOTATION and ANALYSIS_ANNOTATION_TYPE is not clear - they seem to be associated with a particular kind of analysis and therefore don’t belong in the core ontology.</p></td>
 <td><p><strong>Short term</strong>: ACTIVITY and Plan, working on a new idea to ingest information from Apache PSAQ and SDP – Dan &amp; Kit &amp; Greg K.</p>
-<p><strong>Short term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#504</a> Has been pushed into master branch.</p></td>
+<p><strong>Short term</strong>: We are updating the ontology in V9.0 to provide such structure. See branch <a href="https://github.com/ge-high-assurance/RACK/tree/analysis-enhancement">analysis-enhancement</a> and RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#540</a> Has been pushed into master branch.</p></td>
 </tr>
 <tr class="even">
 <td>DOCUMENT vs. COLLECTION</td>
@@ -771,7 +771,7 @@
 </blockquote>
 <p>The note refers to “tasks from a process” rather than “activities” - why introduce new terminology unnecessarily?</p>
 <p>The note also refers to “evidence that must be provided”, but this isn’t reflected in the definition of OBJECTIVE, which simply links objectives to activities.</p></td>
-<td><strong>Short-term</strong>: In V9.0 there will be additional updates to OBJECTIVE. A “note” is just a textual string to try and give some color to the concepts.</td>
+<td><strong>Short-term</strong>: In V9.0 there will be additional updates to OBJECTIVE. A “note” is just a textual string to try and give some color to the concepts. Somewhat related to this is RACK PR <a href="https://github.com/ge-high-assurance/RACK/pull/540">#540</a> which has been pushed into master branch.</td>
 </tr>
 <tr class="odd">
 <td>Process of updating</td>
