@@ -2,12 +2,16 @@
 <!-- markdownlint-disable line-length -->
 
 ### Phase 2
+
 Below are target dates for major RACK releases during Phase 2 of ARCOS. See also RACK [release notes](https://github.com/ge-high-assurance/RACK/releases).
+
 - v9.0 - December 13, 2021 (to align with TA1-TA2 Initial Assessment dated to begin 2/2022)
-- v10.0 - March 7, 2022 (to align with TA2-TA3 Initial Assessment dated to begin 4/2022) 
+- v10.0 - March 7, 2022 (to align with TA2-TA3 Initial Assessment dated to begin 4/2022)
 
 ### Phase 1
+
 Below are the dates of major RACK releases during Phase 1 of the program.
+
 - v0.0 - July 06, 2020
 - v1.0 - August 03, 2020
 - v2.0 - August 31, 2020
