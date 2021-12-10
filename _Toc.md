@@ -22,4 +22,6 @@
 - [[RACK-ontology-detailed-changelogs]]
 - [[Multiple-Source-Data-Resolution]]
 - [[Open-Ontology-Questions]]
+- [[CSV-Files]]
+- [[FILE-vs-DOCUMENT]]
 - [[Copyright]]
