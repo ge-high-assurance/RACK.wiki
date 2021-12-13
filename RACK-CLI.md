@@ -20,6 +20,15 @@ The rack program requires the
 [semtk-python3](https://github.com/ge-semtk/semtk-python3) package and
 other requirements listed in `requirements.txt`.
 
+> **_NOTE_** these programs and dependencies are already installed in
+> the Rack-in-a-Box docker and VM images; no further installation is
+> necessary for those environments, which can be used directly
+> (e.g. `docker exec -it CONTAINER-ID-OR-NAME /bin/bash`).
+>
+> In general, RACK is accessed via network-based operations, so
+> running the tools from within a RACK-in-a-Box environment or the
+> user's local environment should be equivalent.
+
 We recommend installing these dependencies in an isolated virtual
 environment to ensure reproducibility of results.
 
@@ -46,12 +55,13 @@ python setup.py install
 
 ## Initialize RACK-in-a-Box
 
-RACK-in-a-Box comes setup with the core ontology. From time to time, you may
-want to revert to the initial RACK state. You will need to setup your local drive with the 
-necessary files. We have written a shell script called `setup-owl.sh` which will 
-copy the OWL files, ingestion nodegroups, and CDR (common data representation .csv templates) 
-to your local drive. It is assumed that you already have a docker container running.  Here is what 
-the output may look like:
+RACK-in-a-Box comes setup with the core ontology. From time to time,
+you may want to revert to the initial RACK state. You will need to
+setup your local drive with the necessary files. We have written a
+shell script called `setup-owl.sh` which will copy the OWL files,
+ingestion nodegroups, and CDR (common data representation .csv
+templates) to your local drive. It is assumed that you already have a
+docker container running.  Here is what the output may look like:
 
 ```shell
 $ ./setup-owl.sh
@@ -59,6 +69,7 @@ Found container d8140c00ce3
 Copying OwlModels
 Copying nodegroups
 ```
+
 We have written a shell script called `setup-rack.sh` which will call
 the `rack` program to initialize a RACK-in-a-Box instance with the
 RACK core ontology model.  It is assumed that you are
@@ -199,50 +210,13 @@ These examples uses the virtual environment as defined in the
 
 ### Import data
 
-This example populates the *Turnstile* example into a RACK-in-a-Box
-instance running in a Docker container on `localhost`:
+See the `setup-turnstile.sh` as an example for populating the model
+and nodegroups for the *Turnstile* example into RACK-in-a-Box.
 
-```shell
-$ source venv/bin/activate
-(venv) $ rack model import ../Turnstile-Ontology/99-Utils/import.yaml
-Ingesting ../Turnstile-Ontology/99-Utils/../OwlModels/DevelopmentPlan.owl...   OK
-
-(venv) $ rack nodegroups import ../Turnstile-Ontology/99-Utils/NodeGroups
-Storing nodegroups...
-
-(venv) $ rack data import --clear ../RACK-Ontology/OwlModels/DO-178C.yaml
-Clearing graph
-Success Update succeeded
-Ingesting DO-178C.owl                     OK
-
-(venv) $ rack data import --clear ../Turnstile-Ontology/99-Utils/Data/Model.yaml
-Clearing graph
-Success Update succeeded
-Loading Ingest-DataAndControlCouple...             OK Records: 24
-Loading Ingest-DataDictionary...                   OK Records: 5
-Loading Ingest-Engineer...                         OK Records: 3
-Loading Ingest-HAZARD...                           OK Records: 4
-Loading Ingest-HighLevelRequirements...            OK Records: 3
-Loading Ingest-LowLevelRequirements...             OK Records: 13
-Loading Ingest-Objective...                        OK Records: 99
-Loading Ingest-SoftwareComponentTest...            OK Records: 4
-Loading Ingest-SoftwareComponentTestExecution...   OK Records: 2
-Loading Ingest-SoftwareComponentTestResult...      OK Records: 8
-Loading Ingest-SoftwareDesign...                   OK Records: 2
-Loading Ingest-SoftwareDesignReview...             OK Records: 11
-Loading Ingest-SoftwareDesignReviewArtifacts...    OK Records: 11
-Loading Ingest-SoftwareRequirementsDefinition...   OK Records: 1
-Loading Ingest-SoftwareRequirementsReview...       OK Records: 9
-Loading Ingest-SoftwareRequirementsReviewArtifacts...OK Records: 3
-Loading Ingest-SoftwareThread...                   OK Records: 6
-Loading Ingest-SoftwareUnitTest...                 OK Records: 4
-Loading Ingest-SoftwareUnitTestExecution...        OK Records: 2
-Loading Ingest-SoftwareUnitTestResult...           OK Records: 8
-Loading Ingest-SystemComponent...                  OK Records: 4
-Loading Ingest-SystemInterfaceDefinition...        OK Records: 7
-Loading Ingest-SystemRequirement...                OK Records: 3
-Loading Ingest-SoftwareComponent...                OK Records: 3
-```
+See the
+`../Turnstile-Example/Turnstile-IngestionPackage/Load-TurnstileData.sh`
+as an example for populating data for the *Turnstile* example into
+Rack-in-a-Box.
 
 ### Export data
 
@@ -252,7 +226,7 @@ container on `localhost`:
 
 ```shell
 $ source venv/bin/activate
-(venv) $ rack data export --data-graph http://rack001/data "Ingest-SystemComponent"
+(venv) $ rack data export --data-graph http://rack001/turnstiledata ingest_turnstile_SystemComponent
 identifier_SystemComponent    identifier_SYSTEM
 ----------------------------  -------------------
 Counter Application           Turnstile
@@ -289,13 +263,13 @@ Examples:
 ```shell
 # Example using exact matches
 rack data export "query Requirements decomposition" \
-  --data-graph http://rack001/data \
+  --data-graph http://rack001/turnstiledata \
   --constraint req=HLR-1 \
   --constraint decomposition=IN-LLR-2
 
 # Example using regular expressions
 rack data export "query Requirements decomposition" \
-  --data-graph http://rack001/data \
+  --data-graph http://rack001/turnstiledata \
   --constraint "req~^HLR-.$" \
   --constraint "decomposition~^IN-"
 ```
