@@ -13,6 +13,19 @@ While RACK aims to support the needs of ARCOS performers, we emphasize
 that RACK is research-grade platform with an evolving data model. See our
 release schedule [here](Release-Schedule).
 
+## Log4j Security Update
+
+Both the Semantics Toolkit and Apache Fuseki components of RACK are susceptible to the [log4j vulnerability](https://logging.apache.org/log4j/2.x/security.html).   Since new releases of log4j and Fuseki are still frequent, we will keep a **dev version** up to date, and provide an incremental release when the situation appears to have fully stabilized.
+
+Please use the latest dev version, and **not v9.0**.  It can be used with this docker command:
+
+`docker pull gehighassurance/rack-box:dev`
+
+Latest status:
+* 12/20/2021 log4j 2.0.16 is announced to contain a denial of service vulnerability.  RACK will address this as soon as possible.
+* 12/17/2021 the dev version is upgraded to **log4j 2.0.16** to address the vulnerability.
+* 12/13/2021 <font color="red">V9.0 contains the apache vulnerabilities</font> - please use the latest dev version.
+
 ## Installation Instructions
 
 **RACK-in-a-Box** (RiB) is a fully functional version of RACK, deployable in a [Docker](https://www.docker.com/) container or as a [virtual machine](https://www.virtualbox.org/). We use [containers](https://en.wikipedia.org/wiki/List_of_Linux_containers) because they allow easy deployment of packaged applications including all required libraries and dependencies, without requiring additional effort by the user to install RACK.
