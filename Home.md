@@ -22,6 +22,7 @@ Please use the latest dev version, and **not v9.0**.  It can be used with this d
 `docker pull gehighassurance/rack-box:dev`
 
 Latest status:
+* 12/20/2021 SemTK upgraded to log4j 2.0.17.   **Fuseki** is upgraded to latest 4.3.2, which still uses log4j 2.0.16 and is **still vulnerable to denial-of-service attack**.
 * 12/20/2021 log4j 2.0.16 is announced to contain a denial of service vulnerability.  RACK will address this as soon as possible.
 * 12/17/2021 the dev version has SemTK upgraded to **log4j 2.0.16** to address the vulnerability.  Fuseki is updated to 4.3.1, which has upgraded only to **log4j 2.0.15**
 * 12/13/2021 V9.0 contains the apache vulnerabilities - please use the latest dev version.
