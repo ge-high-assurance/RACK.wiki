@@ -23,7 +23,7 @@ Please use the latest dev version, and **not v9.0**.  It can be used with this d
 
 Latest status:
 * 12/20/2021 log4j 2.0.16 is announced to contain a denial of service vulnerability.  RACK will address this as soon as possible.
-* 12/17/2021 the dev version is upgraded to **log4j 2.0.16** to address the vulnerability.
+* 12/17/2021 the dev version is upgraded to **log4j 2.0.16** to address the vulnerability.  Fuseki is updated to 4.3.1.
 * 12/13/2021 <font color="red">V9.0 contains the apache vulnerabilities</font> - please use the latest dev version.
 
 ## Installation Instructions
