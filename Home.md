@@ -15,15 +15,16 @@ release schedule [here](Release-Schedule).
 
 ## Log4j Security Update
 
-Both the Semantics Toolkit and Apache Fuseki components of RACK are susceptible to the [log4j vulnerability](https://logging.apache.org/log4j/2.x/security.html).   Since new releases of log4j and Fuseki are still frequent, we will keep a **dev version** up to date, and provide an incremental release when the situation appears to have fully stabilized.
+Both the Semantics Toolkit and Apache Fuseki components of RACK v9.0 are susceptible to the [log4j vulnerability](https://logging.apache.org/log4j/2.x/security.html).   Since new releases of log4j and Fuseki are still frequent, we will keep a **dev version** up to date, and provide an incremental release when the situation appears to have fully stabilized.
 
-Please use the latest dev version, and **not v9.0**.  It can be used with this docker command:
+**Please use the latest dev version, and not v9.0**.  It can be used with this docker command:
 
 `docker pull gehighassurance/rack-box:dev`
 
-### Latest status:
+### Latest status of 'dev':
+* 12/21/2021 SemTK v2.0.4-20211221 upgraded to **log4j 2.0.17**.    Fuseki is upgraded to latest 4.3.2, which uses only **log4j 2.0.16** and is `still vulnerable to a denial-of-service attack` but not the more serious original vulnerability.  RACK will be updated again as soon as Fuseki 4.3.3 is available.
 * 12/20/2021 log4j 2.0.16 is announced to contain a denial of service vulnerability.  RACK will address this as soon as possible.
-* 12/17/2021 the dev version has SemTK upgraded to **log4j 2.0.16** to address the vulnerability.  Fuseki is updated to 4.3.1, which has upgraded only to **log4j 2.0.15**
+* 12/17/2021 SemTK upgraded to **log4j 2.0.16** to address the vulnerability.  Fuseki is updated to 4.3.1, which has upgraded only to **log4j 2.0.15**
 * 12/13/2021 V9.0 contains the apache vulnerabilities - please use the latest dev version.
 
 ## Installation Instructions
