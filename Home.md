@@ -22,6 +22,7 @@ Both the Semantics Toolkit and Apache Fuseki components of RACK v9.0 are suscept
 `docker pull gehighassurance/rack-box:dev`
 
 ### Latest status of 'dev':
+* Fuseki 4.4.0 release is unknown, and does not appear imminent according to this [discussion thread](https://lists.apache.org/thread/cfs4q489lplsmskfgxqbo8tglzqd2ooz)
 * 01/05/2022 Semtk v2.0.4.20220105 upgraded to **log4j 2.17.1**.    (Fuseki is still 4.3.2 and requires upgrade when it is released)
 * 12/21/2021 SemTK v2.0.4-20211221 upgraded to **log4j 2.17.0**.    Fuseki is upgraded to latest 4.3.2, which uses only **log4j 2.0.16** and is `still vulnerable to a denial-of-service attack` but not the more serious original vulnerability.  RACK will be updated again as soon as Fuseki 4.3.3 is available.
 * 12/20/2021 log4j 2.16.0 is announced to contain a denial of service vulnerability.  RACK will address this as soon as possible.
