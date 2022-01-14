@@ -7,8 +7,8 @@ Below are target dates for major RACK releases during Phase 2 of
 ARCOS.  See also RACK [release
 notes](https://github.com/ge-high-assurance/RACK/releases).
 
-- v9.1 - January 14, 2022 (to replace v9.0 due to log4j changes)
 - v9.0 - December 13, 2021 (to align with TA1-TA2 Initial Assessment dated to begin 2/2022)
+- v9.1 - January 14, 2022 (to replace v9.0 due to log4j security update)
 - v10.0 - March 7, 2022 (to align with TA2-TA3 Initial Assessment dated to begin 4/2022)
 
 ### Phase 1
