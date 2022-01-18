@@ -179,3 +179,49 @@ Sys-R-1
 ```
 
 Then the REQUIREMENT2.csv will be ingested correctly regardless of how the nodegroup is constructed as the lookup of Sys-R-1 while ingesting Sw-R-1 will find the intended REQUIREMENT since that was created as part of ingesting REQUIREMENT1.csv.
+
+# Advanced Ingestion Techniques
+Since ultimately ingestion packages are some data with a shell script with instructions for the commands that is used to load the data into RACK the shell scripting capabilities can be used make the data more dynamic.  These examples are not the limit of what can be accomplished with ingestion packages but rather are to serve as examples as to how the packages can be leveraged to a greater extent.
+
+## Variable Expansion
+
+The first example is to use shell script to update a file with a local file reference. Within the CSV files in a ingestion package a variable expansion tag can be defined `{{BASEURL}}`. The ingestion shell script is then used to replace this tag with a URLBASE that was determined at ingestion time in the shell script. This allows the FILE entityURL to be defined to a file included within the ingestion packages, so that if someone follows the url it will take them to the specific file that was included in the ingestion package.  
+
+**Notes:** This assumes that the ingestion package is unzipped to a local hard drive and not removed following the ingestion of the data. Furthermore, while this example makes accommodations for execution on linux or windows systems. The approach demonstrated below is limited to the situation where the machine hosting the ingestion package is the same as the one following the URL. Modifications could me made adapt to a shared drive or file server, but it would be situation dependent. This example also make the assumption that you will not move the files after ingestion, and try to re-ingestion in the new location, the script modifies the CSV file in place so to re-ingestion with the files in a new location would require re-unzipping the ingestion package. Again modifications could be made to address this is beyond the scope of this example.
+
+Example CSV File:
+```
+identifier, entityUrl,
+fileName,{{BASEURL}}folderFromIngestionPackage/filenName.txt,
+```
+This simple example CSV file just uses the defined tag with the data.
+
+Example Shell Script:
+```
+if test "$OSTYPE" == "cygwin" -o "$OSTYPE" == "msys"; then
+URLBASE="file://$(cygpath -m "$BASEDIR")"
+else
+URLBASE="file://$BASEDIR"
+fi
+
+echo "Updating File references..."	echo "Updating File references..."
+find "$BASEDIR" -name "*.csv" -exec sed -i -e "s|{{URLBASE}}|$URLBASE|g" {} +
+```
+The behavior for the script above is to:
+1) determine the URL base based on the shell $OSTYPE 
+    if the script is being run in a cygwin or msys shell the path should use windows formatting ("c:/") that is provided by the cygpath utility
+    otherwise just use the filepath of the BASEDIR which is file location of the ingestion script this would be using unix-like file paths ("/usr/home/")
+2) find all the csv files in the BASEDIR using the `find` utility, and for each file use `sed` to replace `{{URLBASE}} with the `URLBASE` determined in the first step.
+
+Example Resulting CSV File (for a windows environment):
+```
+identifier, entityUrl,
+fileName,file://C:/UnzippedLocation/folderFromIngestionPackage/filenName.txt,
+```
+
+Example Resulting CSV File (for a unix-like environment):
+```
+identifier, entityUrl,
+fileName,file://c/UnzippedLocation/folderFromIngestionPackage/filenName.txt,
+```
+These resulting CSV files show what the CSV would look like after running the shell script (one if ran for windows, one for if ran in linux).
