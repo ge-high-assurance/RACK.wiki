@@ -43,7 +43,7 @@ The ingestion script for an ingestion package is a simple sh script that is used
 Example.zip/Load-IngestionExample.sh contents:
 
 ```shell
-#!/bin/sh
+#!/bin/bash
 # Copyright (c) 2020, General Electric Company and Galois, Inc.
 set -eu
 BASEDIR=$(dirname "$0")
@@ -212,6 +212,8 @@ The behavior that is being added is:
     - if the script is being run in a cygwin or msys shell the path should use windows formatting ("c:/"). This is provided by the cygpath utility, the -m option will cause the path to be with forward slashes, resulting in a valid URL.
     - otherwise just use the filepath of the `$BASEDIR` which is file location of the ingestion script this would be using unix-like file paths ("/home/username")
 2) Find all the CSV files in the current directory (`$BASEDIR`) using the `find` utility, and for each file use `sed` to replace `{{URLBASE}}` with the `$URLBASE` determined in the first step.
+
+**Note:** BASH shell (#!/bin/bash) should be used as the `$OSTYPE` is not available for the original Bourne shell that is commonly associated with simple shell scripts (#!/bin/sh).
 
 After the execution of these shell commands the CSV file will no longer contain the expansion variable `{{URLBASE}}`, and the resulting update would be OS dependent:
 
