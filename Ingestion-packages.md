@@ -209,19 +209,19 @@ find "$BASEDIR" -name "*.csv" -exec sed -i -e "s|{{URLBASE}}|$URLBASE|g" {} +
 ```
 The behavior that is being added is:
 1) Determine the URL base based on the shell $OSTYPE 
-    if the script is being run in a cygwin or msys shell the path should use windows formatting ("c:/") that is provided by the cygpath utility (-m with use windows path with forward slashes, resulting in a valid URL)
-    otherwise just use the filepath of the BASEDIR which is file location of the ingestion script this would be using unix-like file paths ("/home/username")
-2) Find all the CSV files in the BASEDIR using the `find` utility, and for each file use `sed` to replace `{{URLBASE}}` with the `$URLBASE` determined in the first step.
+    - if the script is being run in a cygwin or msys shell the path should use windows formatting ("c:/"). This is provided by the cygpath utility, the -m option will cause the path to be with forward slashes, resulting in a valid URL.
+    - otherwise just use the filepath of the `$BASEDIR` which is file location of the ingestion script this would be using unix-like file paths ("/home/username")
+2) Find all the CSV files in the current directory (`$BASEDIR`) using the `find` utility, and for each file use `sed` to replace `{{URLBASE}}` with the `$URLBASE` determined in the first step.
 
 After the execution of these shell commands the CSV file will no longer contain the expansion variable `{{URLBASE}}`, and the resulting update would be OS dependent:
 
-Example Resulting CSV File (for a windows environment):
+Example Resulting CSV File (in a windows environment):
 ```csv
 identifier, entityUrl,
 fileName,file://C:/UnzippedLocation/folderFromIngestionPackage/filenName.txt,
 ```
 
-Example Resulting CSV File (for a unix-like environment):
+Example Resulting CSV File (in a unix-like environment):
 ```csv
 identifier, entityUrl,
 fileName,file:///home/username/UnzippedLocation/folderFromIngestionPackage/filenName.txt,
