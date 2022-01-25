@@ -5,6 +5,11 @@ The RACK tooling provides multiple methods for verifying the data that
 is loaded into RACK:
 
 * The `check` tool in the ASSIST toolset
+  * Example run of check against RACK-in-a-box image (run this locally or within the Docker/VM):
+    ``` 
+    $ check -m http://localhost:3030/
+    ```
+    See https://github.com/ge-high-assurance/RACK/tree/master/assist#assist-dv----data-verification and https://github.com/ge-high-assurance/RACK/tree/master/assist/bin#command-line-usage for more information.
 * SemTK `ingest` performs verifications against both the model and nodegroup ingestion rules.
 
 The SemTK verification is performed when ingesting via the nodegroup.
