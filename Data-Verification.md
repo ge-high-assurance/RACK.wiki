@@ -9,6 +9,11 @@ is loaded into RACK:
     ``` 
     $ check -m http://localhost:3030/
     ```
+    Note that the above requires the installation of SWI Prolog.  This is already available and installed in the RACK Docker image, so this command can be run via a `docker exec` command, but it is also possible to run it locally if SWI Prolog is installed.  The `check` script is written as a Unix script with a shebang line to run the `swipl` SWI Prolog command, but it is possible to run `check` in non-Unix environments by invoking it via swipl directly:
+    ```
+    $ swipl -s assist/bin/check -- -m http://localhost:3030/
+    ``` 
+
     See https://github.com/ge-high-assurance/RACK/tree/master/assist#assist-dv----data-verification and https://github.com/ge-high-assurance/RACK/tree/master/assist/bin#command-line-usage for more information.
 * SemTK `ingest` performs verifications against both the model and nodegroup ingestion rules.
 
