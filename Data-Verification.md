@@ -9,10 +9,19 @@ is loaded into RACK:
     ``` 
     $ check -m http://localhost:3030/
     ```
-    Note that the above requires the installation of SWI Prolog.  This is already available and installed in the RACK Docker image, so this command can be run via a `docker exec` command, but it is also possible to run it locally if SWI Prolog is installed.  The `check` script is written as a Unix script with a shebang line to run the `swipl` SWI Prolog command, but it is possible to run `check` in non-Unix environments by invoking it via swipl directly:
+    Note that the above requires the installation of SWI Prolog.  This is already available and installed in the RACK Docker image, so this command can be run via a `docker exec` command:
+    ```
+    $ docker container ls
+    CONTAINER ID   IMAGE                            ...   NAME
+    1ab3beb878d7   gehighassurance/rack-box:...           festive_einstein
+    ...
+    $ docker exec -it {CONTAINER_ID_or_NAME} /home/ubuntu/RACK/assist/check -m http://localhost:3030/
+    ```
+    It is also possible to run it locally if SWI Prolog is installed.  The `check` script is written as a Unix script with a shebang line to run the `swipl` SWI Prolog command, but it is possible to run `check` in non-Unix environments by invoking it via swipl directly:
     ```
     $ swipl -s assist/bin/check -- -m http://localhost:3030/
     ``` 
+    If you receive a "Connection refused" message when running it locally, check to make sure you are running the RACK docker or VM image with port 3030 enabled (you can also visit `http://localhost:3030/` in your browser to verify this is available; that URL should serve an "Apache Jena Fuseki" page).
 
     See https://github.com/ge-high-assurance/RACK/tree/master/assist#assist-dv----data-verification and https://github.com/ge-high-assurance/RACK/tree/master/assist/bin#command-line-usage for more information.
 * SemTK `ingest` performs verifications against both the model and nodegroup ingestion rules.
