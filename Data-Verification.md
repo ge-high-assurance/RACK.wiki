@@ -15,7 +15,7 @@ is loaded into RACK:
     CONTAINER ID   IMAGE                            ...   NAME
     1ab3beb878d7   gehighassurance/rack-box:...           festive_einstein
     ...
-    $ docker exec -it {CONTAINER_ID_or_NAME} /home/ubuntu/RACK/assist/check -m http://localhost:3030/
+    $ docker exec -it {CONTAINER_ID_or_NAME} /home/ubuntu/RACK/assist/bin/check -m http://localhost:3030/
     ```
     It is also possible to run it locally if SWI Prolog is installed.  The `check` script is written as a Unix script with a shebang line to run the `swipl` SWI Prolog command, but it is possible to run `check` in non-Unix environments by invoking it via swipl directly:
     ```
