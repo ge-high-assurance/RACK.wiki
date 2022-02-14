@@ -1,6 +1,8 @@
 <!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 
+# Verification Methodology
+
 The RACK tooling provides multiple methods for verifying the data that
 is loaded into RACK:
 
@@ -26,10 +28,17 @@ is loaded into RACK:
     See https://github.com/ge-high-assurance/RACK/tree/master/assist#assist-dv----data-verification and https://github.com/ge-high-assurance/RACK/tree/master/assist/bin#command-line-usage for more information.
 * SemTK `ingest` performs verifications against both the model and nodegroup ingestion rules.
 
+## Which methodology to use
+
 The SemTK verification is performed when ingesting via the nodegroup.
+
 The `check` tool verifications can be run at any time on either local
 OWL files or a live RACK database to perform verification on the
 existing data.
+
+There are significant overlaps between the two methods: many issues will be detected by either method (see the table below).  The SemTK verification is explicitly defined and estensible via creation of another nodegroup query (via the SemTK UI).  The `check` verification provides both  automatic and explicit verification (by editing the `assist/bin/checks` files).  A common methodology might be for a user exploration process to update or create new query nodegroups, whereas an automated process like CI testing would utilize the `check` tool which does not require any user interaction (and nodegroups created by the SemTK process can be migrated into the `check` process as they are determined to be viable and desireable verification).
+
+# Types of Verification
 
 There are two types of verification:
 
