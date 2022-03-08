@@ -36,7 +36,9 @@ From the Welcome page, click on the link **SPARQLgraph** to bring up the followi
 
 ![SPARQLgraph-main.png](images/SPARQLgraph-main.png)
 
-The left hand side is the ontology model pane and the larger pane to the right is the main canvas for building nodegroups. RiB comes preloaded with RACK's core ontology. A quick summary of terms you'll want to understand about SPARQLgraph:
+The left hand side is the ontology model pane and the larger pane to the right is the main canvas for building nodegroups. 
+
+Here's a quick summary of terms you'll want to understand about SPARQLgraph:
 
 * it works on top of a semantic triplestore. In this installation we use [Apache Fuskeki Server](https://jena.apache.org/documentation/fuseki2/fuseki-main.html).
 * it manages "connections" to the triplestore, which include at least one graph that holds the ontology model and one that holds data
