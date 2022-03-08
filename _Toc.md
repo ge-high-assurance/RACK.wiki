@@ -1,8 +1,9 @@
 <!-- markdownlint-disable first-line-heading -->
 - [[Home]]
-- [[Release-Schedule]]
-- [[Install-a-Virtual-RACK-Box]]
-- [[Install-a-Docker-RACK-Box]]
+- [[01-Release-Schedule]]
+- [[02-Install-a-Docker-RACK-Box]]
+- [[03-Install-a-Virtual-RACK-Box]]
+- [[04-Getting-Started]]
 - [[RACK-CLI]]
 - [[RACK-Assist-Tools]]
 - [[RACK-Assist-Bin-Tools]]
