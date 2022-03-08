@@ -47,7 +47,7 @@ Note that there are significant differences between using a Docker container and
 
 ## Getting Started
 
-You can get started with RACK by following the steps on the [Getting Started](04-Getting-Started) page which walks you through how to load and query data using the [Turnstile](Turnstile-Example) which is a simple example that provides a small set of "realistic" evidence. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data is part of the RACK repo and includes CSV files, ingestion templates, and ontology overlays.
+You can get started with RACK by following the steps on the [Getting Started](04-Getting-Started) page which walks you through how to load and query data using a simple example that provides a small set of "realistic" evidence. The [Turnstile](Turnstile-Example) describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data is part of the RACK repo and includes CSV files, ingestion templates, and ontology overlays.
 
 Users may also wish to familiarize themselves with RACK's graphical interface called SPARQLgraph. Review the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki).
 
