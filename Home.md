@@ -11,7 +11,7 @@ performers, a query interface for use by ARCOS TA3 performers, and a
 data model browsing interface for use by all ARCOS performers.  While
 RACK aims to support the needs of ARCOS performers, we emphasize that
 RACK is research-grade platform with an evolving data model.  See our
-release schedule [here](Release-Schedule).
+release schedule [here](01-Release-Schedule).
 
 ## Log4j Security Update
 
@@ -40,10 +40,16 @@ vulnerabilities.
 
 RiB runs on Windows, Linux, and MacOS host platforms. We know of no significant resource requirements or version constraints (assuming that your host platform is reasonably current).
 
-* [Instructions](Install-a-Virtual-RACK-Box) for installing RiB as a virtual machine (VM)
-* [Instructions](Install-a-Docker-RACK-Box) for installing RiB as a Docker container
+* [Instructions](02-Install-a-Docker-RACK-Box) for installing RiB as a Docker container
+* [Instructions](03-Install-a-Virtual-RACK-Box) for installing RiB as a virtual machine (VM)
 
 Note that there are significant differences between using a Docker container and a VM. Docker containers are faster to transfer and easy to execute, but they do not conveniently allow for session state to easily be retained from one use to the next. In contrast, VM images tend to be very large and somewhat more complex to bring up, but they _do_ allow for saving state and resuming with no lost context. We provide both options. See the section on _How to save your changes in Docker_ [here](Install-a-Docker-RACK-Box#tutorial-how-to-save-changes-to-your-docker-rack-box) for instructions on how to save state if you choose our Docker distribution.
+
+## Getting Started
+
+You can get started with RACK by following the steps on the [Getting Started](04-Getting-Started) page which walks you through how to load and query data using the [Turnstile](Turnstile-Example) which is a simple example that provides a small set of "realistic" evidence. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data is part of the RACK repo and includes CSV files, ingestion templates, and ontology overlays.
+
+Users may also wish to familiarize themselves with RACK's graphical interface called SPARQLgraph. Review the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki).
 
 ## APIs and Tools
 
@@ -52,16 +58,7 @@ We provide the following interfaces to RACK. We also provide some tooling to hel
 * [CLI](RACK-CLI): Command-line interface can initialize RiB, import data into RiB from CSV files, and export data from RiB to CSV files. Other useful features are also available. CLI should meet most high-level needs for interacting with the RACK system.
 * [ASSIST](RACK-Assist-Tools)
 * [ASSIST bin tools](RACK-Assist-Bin-Tools)
-* [SPARQLgraph](SPARQLgraph-Startup): we consider SPARQLgraph as the semantic expert's view, but may also be useful for the end-user to explore the imported instance data.
 * [REST API Swagger](REST-API-Swagger-Demo): REST calls are available if none of the other interfaces meet your needs. Swagger is one of the many ways a REST API can be explored.
-
-## Example Data and Query Set
-
-The [Turnstile](Turnstile-Example) is a simple example that provides a small set of "realistic" evidence that is captured in RACK. The Turnstile Example describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data for this example is part of the RACK repo - data includes CSV files, ingestion templates, and ontology extensions.
-
-RiB comes preloaded with [sample query set](RACK-Predefined-Queries). This allows users to start exploring RACK and exercise queries immediately without having to provide their own data. Users can load the Turnstile data by running the [Load-TurnstileData.sh script](https://github.com/ge-high-assurance/RACK/blob/master/Turnstile-Example/Turnstile-IngestionPackage/Load-TurnstileData.sh).
-
-Users may wish to familiarize themselves with RACK via SPARQLgraph. Review the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki). Then, follow these instructions to [ingest Turnstile data](TA1-SPARQLgraph-Turnstile-Demo) and [query Turnstile data](TA3-SPARQLgraph-Turnstile-Demo).
 
 ## Preparing your own data
 
