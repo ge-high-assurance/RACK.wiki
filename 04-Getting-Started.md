@@ -1,10 +1,10 @@
 <!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 
-To get started with RiB, **install the command-line interface (RACK CLI)** following the instructions [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI#install-dependencies). The rest of this page walks you through how to get started with RiB using both the CLI and the graphical interface SPARQLgraph with the Turnstile as an example. 
+This page walks you through how to get started with RiB running as an instance in a Docker container on `localhost`. We will use an isolated Python virtual environment. To get started, _**install the command-line interface (RACK CLI)**_ following the instructions [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI#install-dependencies). The steps below will demonstrate how to use both the CLI and the graphical interface SPARQLgraph with the Turnstile as an example. 
 
 ## Initialize RiB for the Turnstile Example
-Perform the following steps to initialize RiB for the Turnstile Example.
+Perform the following steps to initialize RiB for the Turnstile Example. Here RiB instance is running in a Docker container on `localhost`
 
 ```
 $ cd RACK/cli
@@ -75,7 +75,7 @@ A table of results is returned when running "select distinct" query which contai
 
 Feel free to try out other queries from the nodegroup store and run them.  Descriptions of the preloaded queries are found in the [RACK Predefined Queries](RACK-Predefined-Queries) page.
 
-Queries can also be run using the RACK CLI. Below shows how to run the hazard structure query. In particular, the command below says to export data from the data-graph "http://rack001/turnstiledata" which is the same as what is in the SPARQLgraph Connection **Conn:** RACK local fuseki; the name of the query json file which is "query Hazard structure.json". By default the CLI command is looking for the localhost running in a Docker container. See [RACK CLI -> Export data section](https://github.com/ge-high-assurance/RACK/tree/master/cli#export-data) for more options such as specifying the base url, setting runtime constraints, and saving results to a CSV file.
+Queries can also be run using the RACK CLI. Below shows how to run the hazard structure query. In particular, the command below says to export data from the data-graph "http://rack001/turnstiledata" which is the same as what is in the SPARQLgraph Connection **Conn:** RACK local fuseki; the name of the query json file which is "query Hazard structure.json". By default the CLI command is looking for `localhost` running in a Docker container. See [RACK CLI -> Export data section](https://github.com/ge-high-assurance/RACK/tree/master/cli#export-data) for more options such as specifying the base url, setting runtime constraints, and saving results to a CSV file.
 
 ```sh
 (venv) $ rack data export --data-graph http://rack001/turnstiledata "query Hazard structure"
