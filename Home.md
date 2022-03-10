@@ -43,7 +43,7 @@ RiB runs on Windows, Linux, and MacOS host platforms. We know of no significant 
 * [Instructions](02-Install-a-Docker-RACK-Box) for installing RiB as a Docker container
 * [Instructions](03-Install-a-Virtual-RACK-Box) for installing RiB as a virtual machine (VM)
 
-Note that there are significant differences between using a Docker container and a VM. Docker containers are faster to transfer and easy to execute, but they do not conveniently allow for session state to easily be retained from one use to the next. In contrast, VM images tend to be very large and somewhat more complex to bring up, but they _do_ allow for saving state and resuming with no lost context. We provide both options. See the section on _How to save your changes in Docker_ [here](Install-a-Docker-RACK-Box#tutorial-how-to-save-changes-to-your-docker-rack-box) for instructions on how to save state if you choose our Docker distribution.
+Note that there are significant differences between using a Docker container and a VM. Docker containers are faster to transfer and easy to execute, but they do not conveniently allow for session state to easily be retained from one use to the next. In contrast, VM images tend to be very large and somewhat more complex to bring up, but they _do_ allow for saving state and resuming with no lost context. We provide both options. See the section on _How to save your changes in Docker_ [here](02-Install-a-Docker-RACK-Box#tutorial-how-to-save-changes-to-your-docker-rack-box) for instructions on how to save state if you choose our Docker distribution.
 
 ## Getting Started
 
