@@ -32,33 +32,43 @@ This brings up the Welcome page which identifies the RACK Release version and re
 
 ![SPARQLgraph-welcomepage.png](images/SPARQLgraph-welcomepage.png)
 
-From the Welcome page, click on the link **SPARQLgraph** to bring up the following:
+From the Welcome page, click on the link **SPARQLgraph** to bring up the below. The left hand side is the ontology model pane and the larger pane to the right is the main canvas for building nodegroups. 
 
 ![SPARQLgraph-main.png](images/SPARQLgraph-main.png)
 
-The left hand side is the ontology model pane and the larger pane to the right is the main canvas for building nodegroups. 
-
-Here's a quick summary of terms you'll want to understand about SPARQLgraph:
-
-* it works on top of a semantic triplestore. In this installation we use [Apache Fuskeki Server](https://jena.apache.org/documentation/fuseki2/fuseki-main.html).
-* it manages "connections" to the triplestore, which include at least one graph that holds the ontology model and one that holds data
-* it manages queries (SELECT, INSERT, and others) through a construct called "nodegroups", which are displayed graphically on the main canvas
-* nodegroups can be stored in the nodegroup store or as json files
+> Here's a quick summary of terms you'll want to understand about SPARQLgraph:
+> * it works on top of a semantic triplestore. In this installation we use [Apache Fuskeki Server](https://jena.apache.org/documentation/fuseki2/fuseki-main.html).
+> * it manages "connections" to the triplestore, which include at least one graph that holds the ontology model and one that holds data
+> * it manages queries (SELECT, INSERT, and others) through a construct called "nodegroups", which are displayed graphically on the main canvas
+> * nodegroups can be stored in the nodegroup store or as json files
 
 Let's load a nodegroup from the store.
 
-* choose **Nodegroup->Load from store...** from the menu
+* choose **Nodegroup->Open the store...** from the menu.
 * click on any entry that starts with "query". This page walks through "query Hazard Structure".
-* hit the "OK" button
+* hit the "Load" button.
 * you may be asked to save the connection locally.  Hit "Save" to store this connection in your browser for use later.
-* if you are prompted with "Nodegroup is from a different SPARQL connection," choose "From file"
+* if you are prompted with "Nodegroup is from a different SPARQL connection," choose "From Nodegroup".
 
 ![SPARQLgraph-hazards.png](images/SPARQLgraph-hazards.png)
 
-Here are a few things to notice. The left hand side ontology model pane is now populated with classes from the model. Clicking the class name will expand it to show its properties and subclasses. (*Note: The ontology is subject to change since this is an active research program on DARPA ARCOS. The ontology in the picture may be different.*) To the right, the main canvas displays the nodegroup graphically. The + and - buttons on the bottom-right of the main canvas allows you to zoom in and out; there is also a refresh button to recenter the nodegroup on the canvas. The directional arrows on the bottom-left allows you to pan around the main canvas. In the top-middle, **Conn** identifies the connection currently being used by this nodegroup. Clicking the "Connection" menu item will take you to another page that shows the names of the ontology model graph and the data model graph saved under what's called "RACK local fuseki". Below the main canvas is the type of query to be run. The default is "select distinct". This is what we will walk through in the next section. 
+Here are a few things to notice. The left hand side ontology model pane is now populated with classes from the model. Clicking a class name will expand it to show its properties and subclasses. (*Note: The ontology is subject to change since this is an active research program on DARPA ARCOS. The ontology in the picture may be different from the current release.*) To the right, the main canvas displays the nodegroup graphically. The + and - buttons on the bottom-right of the main canvas allows you to zoom in and out; there is also a refresh button to recenter the nodegroup on the canvas. The directional arrows on the bottom-left allows you to pan around the main canvas. In the top-middle, **Conn** identifies the connection currently being used by this nodegroup. Clicking the "Connection" menu item will bring up a dialog box that shows the names of the ontology model graph and the data model graph saved under what's called "RACK local fuseki". We'll walk through this in the next section.
+
+## Connection
+
+Choose **Connection->Load** from the menu, and you will see a dialog that looks like this:
+
+![SPARQLgraph-conn-load-model.png](images/SPARQLgraph-conn-load-model.png)
+
+This dialog shows the named profiles in the left panel, with fields at the right for configuring and building new connections. The most important features of a connection are the graph names and SPARQL endpoint(s) that specify where the ontology model and data are loaded. Here we see the model graph is `http://rack001/model`.
+
+To view the data graph, click the "1" next to "data". Change the "Graph:" entry to `http://rack001/turnstiledata`. Hit "Submit".
+
+You have now set up the connection to run the query on the Turnstile data in the next step.
 
 ## Run the Query
 
+Below the main canvas is the type of query to be run. The default is "select distinct". This is what we will walk through in the next section. 
 Hit "Run". The "query Hazard Structure" contains a runtime constraint which will bring up a dialog that looks like this:
 
 ![SPARQLgraph-rtconstraints.png](images/SPARQLgraph-rtconstraints.png)
