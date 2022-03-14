@@ -34,7 +34,7 @@ vulnerabilities.
 * 12/17/2021 SemTK v2.4.0-20211217 upgraded to **log4j 2.16.0**. Fuseki upgraded to 4.3.1, which uses only **log4j 2.15.0**.
 * 12/13/2021 Both SemTK and Fuseki in RACK v9.0 are vulnerable. Please use the latest dev version, not v9.0.
 
-## Installation Instructions
+# Installation Instructions
 
 **RACK-in-a-Box** (RiB) is a fully functional version of RACK, deployable in a [Docker](https://www.docker.com/) container or as a [virtual machine](https://www.virtualbox.org/). We use [containers](https://en.wikipedia.org/wiki/List_of_Linux_containers) because they allow easy deployment of packaged applications including all required libraries and dependencies, without requiring additional effort by the user to install RACK.
 
@@ -45,13 +45,13 @@ RiB runs on Windows, Linux, and MacOS host platforms. We know of no significant 
 
 Note that there are significant differences between using a Docker container and a VM. Docker containers are faster to transfer and easy to execute, but they do not conveniently allow for session state to easily be retained from one use to the next. In contrast, VM images tend to be very large and somewhat more complex to bring up, but they _do_ allow for saving state and resuming with no lost context. We provide both options. See the section on _How to save your changes in Docker_ [here](02-Install-a-Docker-RACK-Box#tutorial-how-to-save-changes-to-your-docker-rack-box) for instructions on how to save state if you choose our Docker distribution.
 
-## Getting Started
+# Getting Started
 
 You can get started with RACK by following the steps on the [Getting Started](04-Getting-Started) page which walks you through how to load and query data using a simple example that provides a small set of "realistic" evidence. The [Turnstile](Turnstile-Example) describes a small system that you may see at a security gate. This example is created as a living system and as such is expected to change and evolve with the development of the RACK tool suite. The data is part of the RACK repo and includes CSV files, ingestion templates, and ontology overlays.
 
 Users may also wish to familiarize themselves with RACK's graphical interface called SPARQLgraph. Review the [generic SemTK wiki](https://github.com/ge-semtk/semtk/wiki).
 
-## APIs and Tools
+# APIs and Tools
 
 We provide the following interfaces to RACK. We also provide some tooling to help the end user.
 
@@ -60,7 +60,7 @@ We provide the following interfaces to RACK. We also provide some tooling to hel
 * [ASSIST bin tools](RACK-Assist-Bin-Tools)
 * [REST API Swagger](REST-API-Swagger-Demo): REST calls are available if none of the other interfaces meet your needs. Swagger is one of the many ways a REST API can be explored.
 
-## Preparing your own data
+# Preparing your own data
 
 Here are some useful topics to help users prepare their own data.
 
@@ -74,13 +74,13 @@ Here are some useful topics to help users prepare their own data.
 
 RACK represents instances of things that _have happened_, rather than things that might happen or the ways in which things happen in general. That's why activities or entities in RACK typically contain _timestamps_: they say when things happened or were created (or deleted), for example. When you create data to ingest into RACK, or when you query RACK data to construct an assurance case, remember that it's all about the past.
 
-## Data Model
+# Data Model
 
 RACK is built on a data model with a [core ontology](RACK-Data-Model). The data model includes a way to capture the [software structure](Software-Structure) of a system. There is also a [MODEL](Using-MODEL) class that can be used on performer-specific ontology overlays.
 
 The core RACK ontology is subject to change. We provide the following [changelog](RACK-ontology-detailed-changelogs) to assist with forward compatibility.
 
-## Open Questions
+# Open Questions
 
 * [Multiple Source Data Resolution](Multiple-Source-Data-Resolution)
 * [Open Ontology Questions](Open-Ontology-Questions)
