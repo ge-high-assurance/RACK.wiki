@@ -64,7 +64,9 @@ This dialog shows the named profiles in the left panel, with fields at the right
 
 To view the data graph, click the "1" next to "data". Change the "Graph:" entry to `http://rack001/turnstiledata`. Hit "Submit".
 
-You have now set up the connection to run the query on the Turnstile data in the next step.
+![SPARQLgraph-conn-load-data.png](images/SPARQLgraph-conn-load-data.png)
+
+You have now set up the connection to run queries on the Turnstile data in the next step.
 
 ## Run the Query
 
