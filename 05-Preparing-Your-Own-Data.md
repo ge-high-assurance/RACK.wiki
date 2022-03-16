@@ -1,9 +1,13 @@
 <!-- markdownlint-disable line-length -->
 
+You can create your own data in an ingestion package that can be shared for others to load into RiB. This page will walk you through the following: 
 
-# Introduction
+* what to include in an ingestion package
+* how `dateTime` is formatted
+* how to populate `dataInsertedBy` to capture how item was collected for insertion into RACK
 
-You can create your own data in an ingestion package that can be shared for others to load into RiB. First step for creating ingestion packages is to understand what ingestion packages are. An ingestion package is simply a zip file that includes RACK data that can be loaded into a RACK-in-a-box instance. A good, well-formed ingestion package should have no dependencies outside the base RACK Ontology and should include a RACK [CLI](RACK-CLI) ingestion script. When properly created all that should be required to load an ingestion package into RACK is to simply unzip the file and run the load script.
+# Ingestion Package
+First step for creating ingestion packages is to understand what ingestion packages are. An ingestion package is simply a zip file that includes RACK data that can be loaded into a RACK-in-a-box instance. A good, well-formed ingestion package should have no dependencies outside the base RACK Ontology and should include a RACK [CLI](RACK-CLI) ingestion script. When properly created all that should be required to load an ingestion package into RACK is to simply unzip the file and run the load script.
 
 Example Zip File Contents:
 
@@ -230,3 +234,34 @@ identifier, entityUrl,
 fileName,file:///home/username/UnzippedLocation/folderFromIngestionPackage/filenName.txt,
 ```
 Now that the CSV files have been updated with the expansion variable regular data ingestion can continue as described in the above.
+
+#  How `dateTime` is formatted
+Here is how to provide dateTime information in a csv data file. Use a value like "Thu Mar 23 03:03:16 PDT 2017" in the csv file (this is the value used for the column generatedAtTime_SoftwareUnitTestResult in the data file SoftwareUnitTestResult.csv in the Turnstile-Ontology). When this dateTime value which is in local dateTime format is ingested in SemTK, it is converted to UTC format which is shown as "2017-03-23T03:03:16-07:00" when appropriate query is run.
+
+Additional resources: <https://github.com/ge-semtk/semtk/wiki/Ingestion-Type-Handling>
+
+## Populating `dataInsertedby`
+
+`dataInsertedBy` is a property that is on all `ENTITY`s, `ACTIVITY`s, and `AGENT`s (`THING`s within the ontology).  It is intended for the capturing of how the item was collected for insertion into RACK.  This differs from the the more standard relationship to `ACTIVITY`s as it not related to the create of the data, rather to the collecting of the data.
+
+As an example the extraction of `ENTITY`s from a pdf, the extraction processes should be captured by the `dataInsertedBy` activity, while the creation of the originating `ENTITY`s would be captured by `wasGeneratedBy` or some sub-property of `wasGeneratedBy`.
+
+The best practice for RACK is that all items should have a `dataInsertedBy` relationship to an `ACTIVITY`. This `ACTIVTIY` should have at a minimum:
+
+1. `identifier`
+1. `endedAtTime`
+1. `wasAssociatedWith`
+1. `description`
+
+the `AGENT` that is the target of  `wasAssoicatedWith` should have at a minimum:
+
+1. `identifier`
+1. `description`
+
+A single `THING` may have multiple `dataInsertedBy` relationships, if the item was identified in multiple sources. For example a `REQUIREMENT` may be identified as part of a extracting from a Requirements Specification, as well as it my be found as trace data in the extraction of `TEST`s from a test procedure. In This case both the requirement should have a `dataInsertedBy` relationship to both `ACTIVITY`s (extraction from Requirements Specification and extraction from the Test Procedure).
+
+## Searching for `dataInsertedBy` information
+
+Given the usefulness of this `dataInsertedby` information there is a predefined nodegroup, **query Get DataInsertedBy From Guid**, is preloaded into RACK that allows one to find this information for a given guid. To run the query in SemTK simply load the nodegroup and select run, a dialog will be presented that will allow you to select the guid for which you wish to get the 'dataInsertedBy'. This nodegroup can also be run programmatically just as any other runtime constrained nodegroup can be.
+
+An important thing to note, especially while running this query programmatically, is that as described above a single `THING` can and often will have multiple `dataInsertedBy` `ACTIVITY`s that will be returned, so any handling of the resultant data should account for the multiple rows of data.
