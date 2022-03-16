@@ -1,11 +1,11 @@
 <!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 
-This page gives a deeper dive into some of the features in SPARQLgraph beyond what's covered in the Getting Started page.  
+This page gives a deeper dive into some of the features in SPARQLgraph beyond what's covered in the Getting Started page.
 
 ## Check Services
 
-Select the menu **Help > Check services...** to check that all services are reached. Your popup dialog should look like this: 
+Select the menu **Help > Check services...** to check that all services are reached. Your popup dialog should look like this:
 
 ![SPARQLgraph-checkservices.png](images/SPARQLgraph-checkservices.png)
 

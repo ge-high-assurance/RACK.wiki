@@ -13,27 +13,6 @@ RACK aims to support the needs of ARCOS performers, we emphasize that
 RACK is research-grade platform with an evolving data model.  See our
 release schedule [here](01-Release-Schedule).
 
-## Log4j Security Update
-
-Both the Semantics Toolkit and Apache Fuseki components of RACK v9.0
-are susceptible to critical
-[log4j](https://logging.apache.org/log4j/2.x/security.html) security
-problems.  We have provided a RACK v9.1 release which closes these
-vulnerabilities.
-
-**Please use v9.1, not v9.0**.  You can pull it with this docker command:
-
-`docker pull gehighassurance/rack-box:v9.1`
-
-### Latest Status of RACK:
-
-* 01/14/2022 We have released RACK v9.1. Please use v9.1, not the latest dev version.
-* 01/12/2022 Next Fuseki release does not appear imminent according to this [discussion](https://lists.apache.org/thread/cfs4q489lplsmskfgxqbo8tglzqd2ooz).
-* 01/05/2022 Semtk v2.4.0.20220105 upgraded to **log4j 2.17.1**. Fuseki is still 4.3.2.
-* 12/21/2021 SemTK v2.4.0-20211221 upgraded to **log4j 2.17.0**. Fuseki upgraded to 4.3.2, which uses only **log4j 2.16.0** but is vulnerable only on a compromised machine or compromised image.
-* 12/17/2021 SemTK v2.4.0-20211217 upgraded to **log4j 2.16.0**. Fuseki upgraded to 4.3.1, which uses only **log4j 2.15.0**.
-* 12/13/2021 Both SemTK and Fuseki in RACK v9.0 are vulnerable. Please use the latest dev version, not v9.0.
-
 # Installation Instructions
 
 **RACK-in-a-Box** (RiB) is a fully functional version of RACK, deployable in a [Docker](https://www.docker.com/) container or as a [virtual machine](https://www.virtualbox.org/). We use [containers](https://en.wikipedia.org/wiki/List_of_Linux_containers) because they allow easy deployment of packaged applications including all required libraries and dependencies, without requiring additional effort by the user to install RACK.
@@ -66,11 +45,9 @@ Here are some useful topics to help users prepare their own data.
 
 * Create an [ingestion package](Ingestion-packages) that can be shared for others to load into RiB.
   * _**Note**: at present, the recommended order of operation is to first clear existing data in RACK, then ingest an entire set of instance data. This is reflected in the instructions on how to create an ingestion package. In the future, we will support the ability to update and "fit" new data into RACK._
-* [dateTime](RACK-dateTime) formatting
 * Several methods to [verify the data in RACK](Data-Verification)
-* Use `dataInsertedBy` to capture how item was [collected for insertion into RACK](How-to-use-dataInsertedBy)
 
-### The nature of time in RACK
+## The nature of time in RACK
 
 RACK represents instances of things that _have happened_, rather than things that might happen or the ways in which things happen in general. That's why activities or entities in RACK typically contain _timestamps_: they say when things happened or were created (or deleted), for example. When you create data to ingest into RACK, or when you query RACK data to construct an assurance case, remember that it's all about the past.
 

@@ -2,14 +2,23 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v9.1 Notes
+## RACK Release v10 Notes
 
 This release has the following changes:
 
-- Upgraded to SemTK v2.4.0.20220114 and Fuseki 4.3.2 due to critical [log4j](https://logging.apache.org/log4j/2.x/security.html) security problems.
-- Added new flags to cli/setup-owl.sh [#631](https://github.com/ge-high-assurance/RACK/pull/631), [#637](https://github.com/ge-high-assurance/RACK/pull/637)
-- Updated Turnstile and Scraping Toolkit for v9 ontology changes [#632](https://github.com/ge-high-assurance/RACK/pull/632)
-- Added Baselines to Turnstile [#633](https://github.com/ge-high-assurance/RACK/pull/633)
+- Add flags to specify reports in nodegroup interface [#678](https://github.com/ge-high-assurance/RACK/issues/678)
+- Update SRI.sadl [#676](https://github.com/ge-high-assurance/RACK/issues/676)
+- Turnstile: created a new ACTIVITY instance for SoftwareThread [#675](https://github.com/ge-high-assurance/RACK/issues/675)
+- Checking in SRI-SS.sadl [#673](https://github.com/ge-high-assurance/RACK/issues/673)
+- Correcting Turnstile overlay [#672](https://github.com/ge-high-assurance/RACK/issues/672)
+- Updated SRI overlay ontology [#668](https://github.com/ge-high-assurance/RACK/issues/668)
+- Cleaned up ontology [#665](https://github.com/ge-high-assurance/RACK/issues/665)
+- Put a dataVer report into RACK [#663](https://github.com/ge-high-assurance/RACK/issues/663)
+- Remove SOFTWARE#performedBy and SOFTWARE#compiledBy [#662](https://github.com/ge-high-assurance/RACK/issues/662)
+- Incorporate MITRE CWE into the core ontology [#660](https://github.com/ge-high-assurance/RACK/issues/660)
+- Add range restrictions on wasGeneratedBy for well-known generation activities [#653](https://github.com/ge-high-assurance/RACK/issues/653)
+- Add nodegroup store and count to import.yaml [#642](https://github.com/ge-high-assurance/RACK/issues/642)
+- Updates to ASSIST-DV checks [#641](https://github.com/ge-high-assurance/RACK/issues/641)
 
 ## RACK Services
 

@@ -5,6 +5,7 @@
 - [[03-Install-a-Virtual-RACK-Box]]
 - [[04-Getting-Started]]
 - [[05-Preparing-Your-Own-Data]]
+- [[SPARQLgraph-Deeper-Dive]]
 - [[RACK-CLI]]
 - [[RACK-Assist-Tools]]
 - [[RACK-Assist-Bin-Tools]]

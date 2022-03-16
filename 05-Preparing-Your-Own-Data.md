@@ -1,12 +1,14 @@
+<!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 
-You can create your own data in an ingestion package that can be shared for others to load into RiB. This page will walk you through the following: 
+You can create your own data in an ingestion package that can be shared for others to load into RiB. This page will walk you through the following:
 
 * what to include in an ingestion package
 * how `dateTime` is formatted
 * how to populate `dataInsertedBy` to capture how item was collected for insertion into RACK
 
 # Ingestion Package
+
 First step for creating ingestion packages is to understand what ingestion packages are. An ingestion package is simply a zip file that includes RACK data that can be loaded into a RACK-in-a-box instance. A good, well-formed ingestion package should have no dependencies outside the base RACK Ontology and should include a RACK [CLI](RACK-CLI) ingestion script. When properly created all that should be required to load an ingestion package into RACK is to simply unzip the file and run the load script.
 
 Example Zip File Contents:
@@ -165,22 +167,26 @@ Sys-R-1
 Then the REQUIREMENT2.csv will be ingested correctly regardless of how the nodegroup is constructed as the lookup of Sys-R-1 while ingesting Sw-R-1 will find the intended REQUIREMENT since that was created as part of ingesting REQUIREMENT1.csv.
 
 # Advanced Ingestion Techniques
+
 Since ultimately ingestion packages are data with a shell script containing instructions for loading the data into RACK shell scripting capabilities can be used make the data more dynamic and adaptable to the host environment.  These examples are not the limits of what can be accomplished within ingestion packages but rather are to serve as examples.
 
 ## Variable Expansion
 
-The first example is to use shell script to update a file with a local file reference. Within the CSV files in a ingestion package a variable expansion tag can be defined `{{BASEURL}}`. The ingestion shell script is then used to replace this tag with a URLBASE that was determined at ingestion time in the shell script prior to loading the data into RACK. This allows the FILE entityURL to be defined with a URL that specifies a file included within the ingestion packages, so that if someone follows the url it will take them to the specific file that was included in the ingestion package.  
+The first example is to use shell script to update a file with a local file reference. Within the CSV files in a ingestion package a variable expansion tag can be defined `{{BASEURL}}`. The ingestion shell script is then used to replace this tag with a URLBASE that was determined at ingestion time in the shell script prior to loading the data into RACK. This allows the FILE entityURL to be defined with a URL that specifies a file included within the ingestion packages, so that if someone follows the url it will take them to the specific file that was included in the ingestion package.
 
 **Notes:** This assumes that the ingestion package is unzipped to a local hard drive and not removed following the ingestion of the data. Furthermore, while this example makes accommodations for execution on Linux or Windows systems. The approach demonstrated below is limited to the situation where the machine hosting the ingestion package is the same as the one following the URL. Modifications could me made adapt to a shared drive or file server, but it would be situation dependent. This example also make the assumption that you will not move the files after ingestion, and will try to re-ingestion in the new location, as the script modifies the CSV file in place (i.e. no expansion variables remain). To re-ingestion with the files in a new location the user is required to replace the modified CSV with the original version from the zipped ingestion package (i.e. with the expansion variables). Modifications could be made to address this is beyond the scope of this example.
 
 Example CSV File:
+
 ```csv
 identifier, entityUrl,
 fileName,{{BASEURL}}folderFromIngestionPackage/filenName.txt,
 ```
-This example CSV file uses a tag within the data to identify the place in the data where the expansion variable should be populated. The script below is a section of shell script that needs to be added to the standard ingestion script. It should be included before the ingestion of the CSV files, but should be after the definition of the `$BASEDIR` variable. 
+
+This example CSV file uses a tag within the data to identify the place in the data where the expansion variable should be populated. The script below is a section of shell script that needs to be added to the standard ingestion script. It should be included before the ingestion of the CSV files, but should be after the definition of the `$BASEDIR` variable.
 
 Example Shell Script:
+
 ```shell
 if test "$OSTYPE" == "cygwin" -o "$OSTYPE" == "msys"; then
 URLBASE="file://$(cygpath -m "$BASEDIR")"
@@ -191,10 +197,14 @@ fi
 echo "Updating CSV files with URL Base ..."
 find "$BASEDIR" -name "*.csv" -exec sed -i -e "s|{{URLBASE}}|$URLBASE|g" {} +
 ```
+
 The behavior that is being added is:
-1) Determine the URL base based on the shell $OSTYPE 
-    - if the script is being run in a cygwin or msys shell the path should use windows formatting ("c:/"). This is provided by the cygpath utility, the -m option will cause the path to be with forward slashes, resulting in a valid URL.
-    - otherwise just use the filepath of the `$BASEDIR` which is file location of the ingestion script this would be using unix-like file paths ("/home/username")
+
+1) Determine the URL base based on the shell $OSTYPE
+
+    * if the script is being run in a cygwin or msys shell the path should use windows formatting ("c:/"). This is provided by the cygpath utility, the -m option will cause the path to be with forward slashes, resulting in a valid URL.
+    * otherwise just use the filepath of the `$BASEDIR` which is file location of the ingestion script this would be using unix-like file paths ("/home/username")
+
 2) Find all the CSV files in the current directory (`$BASEDIR`) using the `find` utility, and for each file use `sed` to replace `{{URLBASE}}` with the `$URLBASE` determined in the first step.
 
 **Note:** BASH shell (#!/bin/bash) should be used as the `$OSTYPE` is not available for the original Bourne shell that is commonly associated with simple shell scripts (#!/bin/sh).
@@ -202,19 +212,23 @@ The behavior that is being added is:
 After the execution of these shell commands the CSV file will no longer contain the expansion variable `{{URLBASE}}`, and the resulting update would be OS dependent:
 
 Example Resulting CSV File (in a windows environment):
+
 ```csv
 identifier, entityUrl,
 fileName,file://C:/UnzippedLocation/folderFromIngestionPackage/filenName.txt,
 ```
 
 Example Resulting CSV File (in a unix-like environment):
+
 ```csv
 identifier, entityUrl,
 fileName,file:///home/username/UnzippedLocation/folderFromIngestionPackage/filenName.txt,
 ```
+
 Now that the CSV files have been updated with the expansion variable regular data ingestion can continue as described in the above.
 
-#  How `dateTime` is formatted
+# How `dateTime` is formatted
+
 Here is how to provide dateTime information in a csv data file. Use a value like "Thu Mar 23 03:03:16 PDT 2017" in the csv file (this is the value used for the column generatedAtTime_SoftwareUnitTestResult in the data file SoftwareUnitTestResult.csv in the Turnstile-Ontology). When this dateTime value which is in local dateTime format is ingested in SemTK, it is converted to UTC format which is shown as "2017-03-23T03:03:16-07:00" when appropriate query is run.
 
 Additional resources: <https://github.com/ge-semtk/semtk/wiki/Ingestion-Type-Handling>

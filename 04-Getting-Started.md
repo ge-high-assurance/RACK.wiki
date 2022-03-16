@@ -1,12 +1,13 @@
 <!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 
-This page walks you through how to get started with RiB running as an instance in a Docker container on `localhost`. We will use an isolated Python virtual environment. To get started, _**install the command-line interface (RACK CLI)**_ following the instructions [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI#install-dependencies). The steps below will demonstrate how to use both the CLI and the graphical interface SPARQLgraph with the Turnstile as an example. 
+This page walks you through how to get started with RiB running as an instance in a Docker container on `localhost`. We will use an isolated Python virtual environment. To get started, _**install the command-line interface (RACK CLI)**_ following the instructions [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI#install-dependencies). The steps below will demonstrate how to use both the CLI and the graphical interface SPARQLgraph with the Turnstile as an example.
 
 ## Initialize RiB for the Turnstile Example
+
 Perform the following steps to initialize RiB for the Turnstile Example. Here RiB instance is running in a Docker container on `localhost`
 
-```
+```shell
 $ cd RACK/cli
 $ . venv/bin/activate
 (venv) $ ./setup-owl.sh
@@ -16,27 +17,31 @@ $ . venv/bin/activate
 [setup-owl.sh](https://github.com/ge-high-assurance/RACK/tree/master/cli/setup-owl.sh) copies files out of the RiB and saves them onto your local hard drive. [setup-turnstile.sh](https://github.com/ge-high-assurance/RACK/tree/master/cli/setup-turnstile.sh) loads the data model files and nodegroups for the Turnstile example into RiB.
 
 ## Load the Turnstile data into RiB
+
 Once initialized, data can be loaded into RiB. We created a sample ingestion package for the Turnstile Example.
 
-```
+```shell
 (venv) $ cd RACK/Turnstile-Example/Turnstile-IngestionPackage
 (venv) $ ./Load-TurnstileData.sh
 ```
 
 ## RiB's Graphical Interface
+
 Up to now we have interacted with RiB using the CLI. RiB also comes with a graphical user interface called SPARALgraph. Visit your RiB's welcome page by typing either one of the below in your web brower's address bar and hitting Enter.
-* ``http://localhost`` if running Docker 
+
+* ``http://localhost`` if running Docker
 * ``http://the IP address`` if using VirtualBox
 
-This brings up the Welcome page which identifies the RACK Release version and release notes, lists RACK services, and provide links to RACK User Guide and Documentation. 
+This brings up the Welcome page which identifies the RACK Release version and release notes, lists RACK services, and provide links to RACK User Guide and Documentation.
 
 ![SPARQLgraph-welcomepage.png](images/SPARQLgraph-welcomepage.png)
 
-From the Welcome page, click on the link **SPARQLgraph** to bring up the below. The left hand side is the ontology model pane and the larger pane to the right is the main canvas for building nodegroups. 
+From the Welcome page, click on the link **SPARQLgraph** to bring up the below. The left hand side is the ontology model pane and the larger pane to the right is the main canvas for building nodegroups.
 
 ![SPARQLgraph-main.png](images/SPARQLgraph-main.png)
 
 > Here's a quick summary of terms you'll want to understand about SPARQLgraph:
+>
 > * it works on top of a semantic triplestore. In this installation we use [Apache Fuskeki Server](https://jena.apache.org/documentation/fuseki2/fuseki-main.html).
 > * it manages "connections" to the triplestore, which include at least one graph that holds the ontology model and one that holds data
 > * it manages queries (SELECT, INSERT, and others) through a construct called "nodegroups", which are displayed graphically on the main canvas
@@ -72,7 +77,7 @@ Here are a few things to notice. The left hand side ontology model pane is now p
 
 ## Run the Query
 
-Below the main canvas is the type of query to be run. The default is "select distinct". This is what we will walk through in the next section. 
+Below the main canvas is the type of query to be run. The default is "select distinct". This is what we will walk through in the next section.
 Hit "Run". The "query Hazard Structure" contains a runtime constraint which will bring up a dialog that looks like this:
 
 ![SPARQLgraph-rtconstraints.png](images/SPARQLgraph-rtconstraints.png)
@@ -95,12 +100,14 @@ Queries can also be run using the RACK CLI. Below shows how to run the hazard st
 (venv) $ rack data export --data-graph http://rack001/turnstiledata "query Hazard structure"
 testcase  req    hazard  source
 --------  -----  ------  ------
-TC-1-1    HLR-1  H-1.2   H-1 
-TC-1-2    HLR-1  H-1.2   H-1 
-TC-1-3    HLR-1  H-1.2   H-1 
-TC-1-4    HLR-1  H-1.2   H-1 
+TC-1-1    HLR-1  H-1.2   H-1
+TC-1-2    HLR-1  H-1.2   H-1
+TC-1-3    HLR-1  H-1.2   H-1
+TC-1-4    HLR-1  H-1.2   H-1
 ...
 ```
-## Deeper Dives 
+
+## Deeper Dives
+
 * For more on SPARQLgraph, see [this page](https://github.com/ge-high-assurance/RACK/wiki/SPARQLgraph-Deeper-Dive).
 * For more on CLI, see [this page](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI).
