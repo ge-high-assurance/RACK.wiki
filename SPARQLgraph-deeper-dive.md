@@ -1,17 +1,19 @@
 <!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 
-This page walks gives a deeper dive into some of the features in SPARQLgraph beyond what's covered in the Getting Started page.  
+This page gives a deeper dive into some of the features in SPARQLgraph beyond what's covered in the Getting Started page.  
 
 ## Check Services
 
 Select the menu **Help > Check services...** to check that all services are reached. Your popup dialog should look like this: 
+
 ![SPARQLgraph-checkservices.png](images/SPARQLgraph-checkservices.png)
+
 You may need to restart the Docker/VM if services continue to be down.
 
 ## Set up a Graph Connection
 
-You can set up a separate data graph to load your own data into. Choose **Connection > Load** from the menu, and you will see a dialog that looks like this:
+You can set up a separate data graph to load your own data into. Choose **Connection > Load** from the menu and you will see a dialog that looks like this:
 
 ![SPARQLgraph-conn-load1.png](images/SPARQLgraph-conn-load1.png)
 
@@ -31,7 +33,7 @@ Data can be loaded into RACK using SPARALgraph. We'll demonstrate how to do this
 
 ### Choose nodegroup from the Query Tab
 
-Make sure your connection is to the "RACK test data" created following instructions from the previous section. This is displayed in the top-middle over the main canvas next to "**Conn:**". From the menu, choose **Nodegroup > Open the store...**. The dialog box will look something like the picture below. Pick the nodegroup **ingest_HAZARD**. Hit "Load"
+While on the Query tab, make sure your connection is to the "RACK test data" created following instructions from the previous section. This is displayed in the top-middle over the main canvas next to "**Conn:**". From the menu, choose **Nodegroup > Open the store...**. The dialog box will look something like the picture below. Pick the nodegroup **ingest_HAZARD**. Hit "Load"
 
 ![SPARQLgraph-ngstore2.png](images/SPARQLgraph-ngstore2.png)
 
