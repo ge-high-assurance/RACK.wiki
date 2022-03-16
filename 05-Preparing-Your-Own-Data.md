@@ -48,28 +48,7 @@ The ingestion script for an ingestion package is a simple sh script that is used
 Example.zip/Load-IngestionExample.sh contents:
 
 ```shell
-#!/bin/bash
-# Copyright (c) 2020, General Electric Company and Galois, Inc.
-set -eu
-BASEDIR=$(dirname "$0")
-echo "$BASEDIR"
-if ! command -v rack > /dev/null
-then
-    cat <<-END
-        ERROR: rack cli tool not found in PATH
-
-        Installation instructions are available at
-        https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI#install-dependencies
-        or locally in README.md
-
-        If you've already installed RACK CLI, please activate your virtual environment
-
-        macOS/Linux: source venv/bin/activate
-        Windows:     venv\\Scripts\\activate.bat
-        PowerShell:  venv\\Scripts\\Activate.ps1
-    END
-    exit 1
-fi
+./ensure-cli-in-PATH.sh
 
 rack model import $BASEDIR/OwlModels/import.yaml
 
@@ -81,19 +60,19 @@ rack data import --clear $BASEDIR/InstanceData/import.yaml
 Those familiar with shell scripting will likely need no explanation but for others a short description is as follows:
 
 1. Find the folder that this script is located and store this as a variable BASEDIR
-1. Check to see if the RACK CLI is available. If not, print a message about activating the CLI and quit the script.
+1. Check to see if the RACK CLI is available
 1. Use RACK CLI to load ontology specified by a import.yaml file located in the OwlModels subdirectory of the BASEDIR
 1. Use RACK CLI to load nodegroups specified by a store_data.csv file located in the nodegroups subdirectory of the BASEDIR
 1. Use RACK CLI to clear then load instance data specified by a import.yaml file located in the InstanceData subdirectory of the BASEDIR
    * _**Note**: at present, the recommended order of operation is to first clear existing data in RACK, then ingest an entire set of instance data. In the future, we will support the ability to update and "fit" new data into RACK._
 
-This order of loading into RACK is typically important--the loading of Instance Data may be dependent on Additional Nodegroups, and those nodegroups may be dependent on the Ontology Updates. While this may not always be the case, it is best to use this ingestion order to mitigate any risk of unknown dependencies.
+This order of loading into RACK is typically important--the loading of instance data may be dependent on additional Nodegroups, and those nodegroups may be dependent on the ontology updates. While this may not always be the case, it is best to use this ingestion order to mitigate any risk of unknown dependencies.
 
 Additionally multiple lines for each RACK CLI step could be included. If multiple lines are used care should be taken on the ingestion of Instance Data to ensure that there is a correct load order for the multiple lines.  Typically data should be ingested in the order from a higher level to a lower level (i.e. System Requirements are ingested before Software Requirements, Software Requirements are ingested before Source or Testing Data).
 
 ## Ontology Updates
 
-Ontology Updates are provided in owl formats. Generation of the owl files is outside the scope of this article, but typically the owl files are created through the use of another tool such as [SADL](https://github.com/SemanticApplicationDesignLanguage/sadl). One or more Owl Model can be housed in the directory and the import.yaml file defines what is to be loaded into RACK at ingestion time.
+Ontology updates are provided in owl formats. Generation of the owl files is outside the scope of this article, but typically the owl files are created through the use of another tool such as [SADL](https://github.com/SemanticApplicationDesignLanguage/sadl). One or more Owl Model can be housed in the directory and the import.yaml file defines what is to be loaded into RACK at ingestion time.
 
 Example.zip/OwlModels/import.yaml contents:
 
