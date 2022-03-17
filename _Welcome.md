@@ -6,19 +6,22 @@ Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  Th
 
 This release has the following changes:
 
-- Add flags to specify reports in nodegroup interface [#678](https://github.com/ge-high-assurance/RACK/issues/678)
-- Update SRI.sadl [#676](https://github.com/ge-high-assurance/RACK/issues/676)
-- Turnstile: created a new ACTIVITY instance for SoftwareThread [#675](https://github.com/ge-high-assurance/RACK/issues/675)
-- Checking in SRI-SS.sadl [#673](https://github.com/ge-high-assurance/RACK/issues/673)
-- Correcting Turnstile overlay [#672](https://github.com/ge-high-assurance/RACK/issues/672)
-- Updated SRI overlay ontology [#668](https://github.com/ge-high-assurance/RACK/issues/668)
-- Cleaned up ontology [#665](https://github.com/ge-high-assurance/RACK/issues/665)
-- Put a dataVer report into RACK [#663](https://github.com/ge-high-assurance/RACK/issues/663)
-- Remove SOFTWARE#performedBy and SOFTWARE#compiledBy [#662](https://github.com/ge-high-assurance/RACK/issues/662)
-- Incorporate MITRE CWE into the core ontology [#660](https://github.com/ge-high-assurance/RACK/issues/660)
-- Add range restrictions on wasGeneratedBy for well-known generation activities [#653](https://github.com/ge-high-assurance/RACK/issues/653)
-- Add nodegroup store and count to import.yaml [#642](https://github.com/ge-high-assurance/RACK/issues/642)
-- Updates to ASSIST-DV checks [#641](https://github.com/ge-high-assurance/RACK/issues/641)
+- Core Ontology (see also the [detailed changelogs](RACK-core-ontology-detailed-changelogs.md))
+	- Cleaned up ontology [#665](https://github.com/ge-high-assurance/RACK/issues/665)
+	- Removed SOFTWARE#performedBy and SOFTWARE#compiledBy [#662](https://github.com/ge-high-assurance/RACK/issues/662)
+	- Incorporated MITRE CWE into the core ontology [#660](https://github.com/ge-high-assurance/RACK/issues/660)
+	- Added range restrictions on wasGeneratedBy for well-known generation activities [#653](https://github.com/ge-high-assurance/RACK/issues/653)
+- SRI Overlay
+	- Updated SRI.sadl [#676](https://github.com/ge-high-assurance/RACK/issues/676)
+	- Checked in SRI-SS.sadl (model for safety and security) [#673](https://github.com/ge-high-assurance/RACK/issues/673)
+- RACK CLI, ASSIST, and Report
+	- Added nodegroup store and count to import.yaml [#642](https://github.com/ge-high-assurance/RACK/issues/642)
+	- Added flags to specify reports in nodegroup interface [#678](https://github.com/ge-high-assurance/RACK/issues/678)
+	- Updated ASSIST-DV checks [#641](https://github.com/ge-high-assurance/RACK/issues/641)
+	- Added data verification queries into RACK report [#663](https://github.com/ge-high-assurance/RACK/issues/663)
+- Turnstile Example
+	- Created a new ACTIVITY instance for SoftwareThread [#675](https://github.com/ge-high-assurance/RACK/issues/675)
+	- Made corrections to the Turnstile overlay [#672](https://github.com/ge-high-assurance/RACK/issues/672)
 
 ## RACK Services
 
