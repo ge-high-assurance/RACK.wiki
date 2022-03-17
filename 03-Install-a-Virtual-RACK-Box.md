@@ -14,9 +14,9 @@ machine so you'll need to install it on your system.
 If Oracle VirtualBox is not installed on your system, go to
 VirtualBox's [downloads
 page](https://www.virtualbox.org/wiki/Downloads), download the latest
-version (6.1.18 or later), and run the VirtualBox installer.  If you
-have VirtualBox installed but it is not up to date, you should
-consider updating it to the most recent version.
+version, and run the VirtualBox installer.  If you have VirtualBox
+installed but it is not up to date, you should consider updating it to
+the most recent version.
 
 <details><summary>Caveat for Windows Users of VirtualBox</summary>
 
@@ -128,12 +128,12 @@ split zip files.
 
 ## Step 3: Download a VirtualBox rack-box image
 
-To get a VirtualBox rack-box image, you will need to download [two
-files](https://github.com/ge-high-assurance/RACK/releases/):
-rack-box-virtualbox-v10.0.zip00 and rack-box-virtualbox-v10.0.zip01.
-You will need to concatenate the split zip files back together into an
-unsplit zip file, then run unzip to unpack the VirtualBox rack-box
-image:
+To get a VirtualBox rack-box image, you will need to download two
+or three split zip files: rack-box-virtualbox-v10.0.zip00, 
+rack-box-virtualbox-v10.0.zip01, and rack-box-virtualbox-v10.0.zip02
+(if it exists).  You will need to concatenate the split zip files 
+back together into an unsplit zip file, then run unzip to unpack the
+VirtualBox rack-box image:
 
 ```shell
 $ cat rack-box-virtualbox-v10.0.zip?? > rack-box-virtualbox-v10.0.zip
