@@ -47,19 +47,17 @@ From the Welcome page, click on the link **SPARQLgraph** to bring up the below. 
 > * it manages queries (SELECT, INSERT, and others) through a construct called "nodegroups", which are displayed graphically on the main canvas
 > * nodegroups can be stored in the nodegroup store or as json files
 
-## Connection
+## Create and Save a New Connection
 
-Choose **Connection > Load** from the menu, and you will see a dialog that looks like this:
+Choose **Connection > Load** from the menu. A dialog will come up to create a new Server Profile. The fields at the right under Profile is for configuring and building new connections. The most important features of a connection are the graph names and SPARQL endpoint(s) that specify where the ontology model and data are loaded. Click "New" and enter the information so that it looks like this:
 
 ![SPARQLgraph-conn-load-model.png](images/SPARQLgraph-conn-load-model.png)
 
-This dialog shows the named profiles in the left panel, with fields at the right for configuring and building new connections. The most important features of a connection are the graph names and SPARQL endpoint(s) that specify where the ontology model and data are loaded. Here we see the model graph is `http://rack001/model`.
-
-To view the data graph, click the "1" next to "data". Change the "Graph:" entry to `http://rack001/turnstiledata`. Hit "Submit".
+Click the "1" next to "data" and change the "Graph:" entry to `http://rack001/turnstiledata`. Hit "Submit".
 
 ![SPARQLgraph-conn-load-data.png](images/SPARQLgraph-conn-load-data.png)
 
-You have now set up the connection to run queries on the Turnstile data in the next step.
+You have now set up the connection to run queries via SPARQLgraph on the Turnstile data in the next step.
 
 ## Load a Nodegroup
 
@@ -69,11 +67,11 @@ Let's load a nodegroup from the store.
 * click on any entry that starts with "query". This page walks through "query Hazard Structure".
 * hit the "Load" button.
 * you may be asked to save the connection locally.  Hit "Save" to store this connection in your browser for use later.
-* if you are prompted with "Nodegroup is from a different SPARQL connection," choose "From Nodegroup".
+* if you are prompted with "Nodegroup is from a different SPARQL connection," choose "Keep Current". (This means to use the connection created in the previous step instead of the default connection contained in the nodegroup.)
 
 ![SPARQLgraph-hazards.png](images/SPARQLgraph-hazards.png)
 
-Here are a few things to notice. The left hand side ontology model pane is now populated with classes from the model. Clicking a class name will expand it to show its properties and subclasses. (*Note: The ontology is subject to change since this is an active research program on DARPA ARCOS. The ontology in the picture may be different from the current release.*) To the right, the main canvas displays the nodegroup graphically. The + and - buttons on the bottom-right of the main canvas allows you to zoom in and out; there is also a refresh button to recenter the nodegroup on the canvas. The directional arrows on the bottom-left allows you to pan around the main canvas. In the top-middle, **Conn** identifies the connection currently being used by this nodegroup. Clicking the "Connection" menu item will bring up a dialog box that shows the names of the ontology model graph and the data model graph saved under what's called "RACK local fuseki". We'll walk through this in the next section.
+Here are a few things to notice. The left hand side ontology model pane is populated with classes from the model. Clicking a class name will expand it to show its properties and subclasses. (*Note: The ontology is subject to change since this is an active research program on DARPA ARCOS. The ontology in the picture may be different from the current release.*) To the right, the main canvas displays the nodegroup graphically. The + and - buttons on the bottom-right of the main canvas allows you to zoom in and out; there is also a refresh button to recenter the nodegroup on the canvas. The directional arrows on the bottom-left allows you to pan around the main canvas. In the top-middle, **Conn** identifies the connection currently being used by this nodegroup. Clicking the "Connection" menu item will bring up a dialog box that shows the names of the ontology model graph and the data model graph saved under what's called "RACK local fuseki". We'll walk through this in the next section.
 
 ## Run the Query
 
