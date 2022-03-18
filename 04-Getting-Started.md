@@ -80,7 +80,7 @@ Hit "Run". The "query Hazard Structure" contains a runtime constraint which will
 
 ![SPARQLgraph-rtconstraints.png](images/SPARQLgraph-rtconstraints.png)
 
-This is allowing you to narrow the values for "hazard".  You may ignore this dialog or try it out by doing the following:
+This is allowing you to narrow the values for "hazard".  You may ignore this dialog by hitting "Run" or try it out by doing the following:
 
 * keep the default "=" to search only for information about hazards equal to a particular id
 * hit the ">>" button to ask SPARQLgraph to generate a query to find all existing values.  Choose one.
@@ -92,7 +92,13 @@ A table of results is returned when running "select distinct" query which contai
 
 Feel free to try out other queries from the nodegroup store and run them.  Descriptions of the preloaded queries are found in the [RACK Predefined Queries](RACK-Predefined-Queries) page.
 
-Queries can also be run using the RACK CLI. Below shows how to run the hazard structure query. In particular, the command below says to export data from the data-graph `http://rack001/turnstiledata` which is the same as what is in the SPARQLgraph Connection **Conn:** RACK local fuseki; the name of the query json file which is "query Hazard structure.json". By default the CLI command is looking for `localhost` running in a Docker container. See [RACK CLI -> Export data section](https://github.com/ge-high-assurance/RACK/tree/master/cli#export-data) for more options such as specifying the base url, setting runtime constraints, and saving results to a CSV file.
+Queries can also be run using the RACK CLI. Below shows how to run the hazard structure query. The command below specifies the following:
+
+* export data
+* the data-graph which is `http://rack001/turnstiledata`, same as what was saved in **Conn:** RACK local fuseki
+* name of the query json file which is "query Hazard structure.json"
+
+By default the CLI command is looking for `localhost` running in a Docker container. See [RACK CLI -> Export data section](https://github.com/ge-high-assurance/RACK/tree/master/cli#export-data) for more options such as specifying the base url, setting runtime constraints, and saving results to a CSV file.
 
 ```sh
 (venv) $ rack data export --data-graph http://rack001/turnstiledata "query Hazard structure"
