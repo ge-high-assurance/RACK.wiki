@@ -43,7 +43,7 @@ We provide the following interfaces to RACK. We also provide some tooling to hel
 
 Here are some useful topics to help users prepare their own data.
 
-* Create an [ingestion package](Ingestion-packages) that can be shared for others to load into RiB.
+* Create an [ingestion package](05-Preparing-Your-Own-Data) that can be shared for others to load into RiB.
   * _**Note**: at present, the recommended order of operation is to first clear existing data in RACK, then ingest an entire set of instance data. This is reflected in the instructions on how to create an ingestion package. In the future, we will support the ability to update and "fit" new data into RACK._
 * Several methods to [verify the data in RACK](Data-Verification)
 
