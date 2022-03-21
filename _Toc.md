@@ -16,7 +16,7 @@
 - [[RACK-Data-Model]]
 - [[Using-MODEL]]
 - [[Software-Structure]]
-- [[RACK-ontology-detailed-changelogs]]
+- [[RACK-core-ontology-detailed-changelogs]]
 - [[Multiple-Source-Data-Resolution]]
 - [[Open-Ontology-Questions]]
 - [[CSV-Files]]
