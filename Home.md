@@ -16,31 +16,31 @@ release schedule [here](01-Release-Schedule).
 # Installation Instructions
 
 **RACK-in-a-Box** (RiB) is a fully functional version of RACK which
-can be run using a [Linux container](https://www.docker.com/) or a
-[virtual machine](https://www.virtualbox.org/). We favor
-[containers](https://en.wikipedia.org/wiki/List_of_Linux_containers)
-because they allow easy deployment of packaged applications including
-all required libraries and dependencies without requiring additional
-effort by the user to install RACK.
+can be run using a
+[container](https://en.wikipedia.org/wiki/OS-level_virtualization) or
+a [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine). We
+favor containers because they allow easy deployment of packaged
+applications including all required libraries and dependencies without
+requiring additional effort by the user to install RACK.
 
 RiB runs on Windows, Linux, and MacOS host platforms. We know of no
 significant resource requirements or version constraints (assuming
 that your host platform is reasonably current).
 
-* [Instructions](02-Install-a-Docker-RACK-Box) for installing RiB
-  using a Linux container image
-* [Instructions](03-Install-a-Virtual-RACK-Box) for installing RiB
-  using a virtual machine image
+* [Instructions](02-Run-a-RACK-Box-container) for running RiB using a
+  Linux container
+* [Instructions](03-Run-a-RACK-Box-VM) for installing RiB using a
+  virtual machine
 
-Note that there are significant differences between using a Linux
-container and a virtual machine. Linux container images are faster to
-transfer and easy to execute, but they do not allow session state to
-be easily persisted from one use to the next. In contrast, VM images
-tend to be very large and somewhat more complex to bring up, but they
-_do_ allow their state to be saved and resumed with no lost context.
-We provide both options.  See the section on _How to save your changes
-to your RACK box container_
-[here](02-Install-a-Docker-RACK-Box#tutorial-how-to-save-changes-to-your-rack-box-container)
+Note that there are significant differences between using a container
+and a virtual machine. Linux container images are faster to transfer
+and easy to execute, but they do not allow session state to be easily
+persisted from one use to the next. In contrast, virtual machine
+images tend to be very large and somewhat more complex to bring up,
+but they _do_ allow their state to be saved and resumed with no lost
+context.  We provide both options.  See the section on _How to save
+your changes to your RACK box container_
+[here](02-Run-a-RACK-Box-container#tutorial-how-to-save-changes-to-your-rack-box-container)
 for instructions on how to save state if you choose our Linux
 container image.
 

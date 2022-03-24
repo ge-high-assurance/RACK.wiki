@@ -67,13 +67,14 @@ again although VirtualBox will have a VT-x error again.
 ## Step 2: Install cat and unzip if necessary
 
 You will need `cat` and `unzip` programs to concatenate the split zip
-files and unpack the VM image after you download the split zip files.
-All Unix-like systems already have `cat` since it is a standard Unix
-programs and Windows computers can use the `type` command in place of
-`cat` in command.com, cmd.exe, and PowerShell terminals.  Nearly all
-computers have GUI file explorer programs which can unpack zip files
-too.  However, here are instructions to add `cat` or `unzip` programs
-to Mac, Linux, and Windows computers in case you need them.
+files and unpack the virtual machine after you download the split zip
+files.  All Unix-like systems already have `cat` since it is a
+standard Unix programs and Windows computers can use the `type`
+command in place of `cat` in command.com, cmd.exe, and PowerShell
+terminals.  Nearly all computers have GUI file explorer programs which
+can unpack zip files too.  However, here are instructions to add `cat`
+or `unzip` programs to Mac, Linux, and Windows computers in case you
+need them.
 
 <details><summary>Linux</summary>
 
@@ -126,14 +127,14 @@ split zip files.
 
 </details>
 
-## Step 3: Download a VirtualBox rack-box image
+## Step 3: Download a rack-box virtual machine
 
-To get a VirtualBox rack-box image, you will need to download two
-or three split zip files: rack-box-virtualbox-v10.0.zip00,
+To get a rack-box virtual machine, you will need to download two or
+three split zip files: rack-box-virtualbox-v10.0.zip00,
 rack-box-virtualbox-v10.0.zip01, and rack-box-virtualbox-v10.0.zip02
-(if it exists).  You will need to concatenate the split zip files
-back together into an unsplit zip file, then run unzip to unpack the
-VirtualBox rack-box image:
+(if it exists).  You will need to concatenate the split zip files back
+together into an unsplit zip file, then run unzip to unpack the
+rack-box virtual machine:
 
 ```shell
 $ cat rack-box-virtualbox-v10.0.zip?? > rack-box-virtualbox-v10.0.zip
@@ -144,8 +145,8 @@ Archive:  rack-box-virtualbox-v10.0.zip
   inflating: rack-box-virtualbox-v10.0/rack-box-v10.0.ovf
 ```
 
-To import the rack-box image into VirtualBox, perform the following
-steps:
+To import the rack-box virtual machine into VirtualBox, perform the
+following steps:
 
 1. Start VirtualBox.
 2. Click "Import" to start importing the RACK box.
@@ -153,16 +154,16 @@ steps:
    rack-box-virtualbox-v10.0 folder and tell it to open the ".ovf" file
    in that folder.
 4. Keep clicking through the wizard to the end and let VirtualBox
-   import the rack-box image.
+   import the rack-box virtual machine.
 
 ## Step 3: Change your RACK box's network adapter
 
-Once the import is complete, you will find the imported VM with the
-name "rack-box-v10.0" in VirtualBox's list of virtual machines.  Click on
-the VM's name to select it and then click on "Settings" to change the
-VM's network adapter's setting from NAT to Bridged.  If you keep using
-the NAT adapter, you will not be able to view the RACK box's welcome
-page in your browser.
+Once the import is complete, you will find the imported virtual
+machine with the name "rack-box-v10.0" in VirtualBox's list of virtual
+machines.  Click on the virtual machine's name to select it and then
+click on "Settings" to change the VM's network adapter's setting from
+NAT to Bridged.  If you keep using the NAT adapter, you will not be
+able to view the RACK box's welcome page in your browser.
 
 Change the first network adapter from NAT to Bridged and bind
 whichever one of your existing network adapters you are currently
@@ -178,16 +179,16 @@ the Settings window to save the change.
 
 ## Step 4. Start your RACK box
 
-In the VirtualBox window, click on "Start" to start the VM running.
-"Start" will pop up a new window and show you the virtual machine's
-console output while it is running (you will see all the boot and log
-messages in real time).
+In the VirtualBox window, click on "Start" to start the virtual
+machine running.  "Start" will pop up a new window and show you the
+virtual machine's console output while it is running (you will see all
+the boot and log messages in real time).
 
 ## Step 5. Visit your RACK box's welcome page
 
-You will need to know which IP address the VM is using after it starts
-up.  If you can't find the IP address any other way, you can use the
-VM window to log into the VM and print the IP address:
+You will need to know which IP address the virtual machine is using
+after it starts up.  If you can't find the IP address any other way,
+you can use the VM window to log into the VM and print the IP address:
 
 1. Click in the VM's window.
 2. Type "ubuntu" at the username prompt.

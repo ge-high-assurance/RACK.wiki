@@ -49,7 +49,7 @@ Here is a quick tutorial for getting started with Podman:
 From here on, simply replace `docker` with `podman` whenever you need
 to type a `docker` command below.
 
-## Step 2: Download a rack-box image
+## Step 2: Download a rack-box container image
 
 If this is the very first time you are using Docker, you may want to
 test a tiny "hello world" image to make sure Docker is working

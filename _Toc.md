@@ -1,8 +1,8 @@
 <!-- markdownlint-disable first-line-heading -->
 - [[Home]]
 - [[01-Release-Schedule]]
-- [[02-Install-a-Docker-RACK-Box]]
-- [[03-Install-a-Virtual-RACK-Box]]
+- [[02-Run-a-RACK-Box-container]]
+- [[03-Run-a-RACK-Box-VM]]
 - [[04-Getting-Started]]
 - [[05-Preparing-Your-Own-Data]]
 - [[SPARQLgraph-Deeper-Dive]]

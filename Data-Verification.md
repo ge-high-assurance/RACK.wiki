@@ -29,7 +29,7 @@ is loaded into RACK:
     swipl -s assist/bin/check -- -m http://localhost:3030/
     ```
 
-    If you receive a "Connection refused" message when running it locally, check to make sure you are running the RACK docker or VM image with port 3030 enabled (you can also visit `http://localhost:3030/` in your browser to verify this is available; that URL should serve an "Apache Jena Fuseki" page).
+    If you receive a "Connection refused" message when running it locally, check to make sure you are running the RACK box with port 3030 enabled (you can also visit `http://localhost:3030/` in your browser to verify this is available; that URL should serve an "Apache Jena Fuseki" page).
 
     See <https://github.com/ge-high-assurance/RACK/tree/master/assist#assist-dv----data-verification> and <https://github.com/ge-high-assurance/RACK/tree/master/assist/bin#command-line-usage> for more information.
 
