@@ -129,9 +129,9 @@ split zip files.
 ## Step 3: Download a VirtualBox rack-box image
 
 To get a VirtualBox rack-box image, you will need to download two
-or three split zip files: rack-box-virtualbox-v10.0.zip00, 
+or three split zip files: rack-box-virtualbox-v10.0.zip00,
 rack-box-virtualbox-v10.0.zip01, and rack-box-virtualbox-v10.0.zip02
-(if it exists).  You will need to concatenate the split zip files 
+(if it exists).  You will need to concatenate the split zip files
 back together into an unsplit zip file, then run unzip to unpack the
 VirtualBox rack-box image:
 

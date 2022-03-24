@@ -7,13 +7,13 @@ The RACK tooling provides multiple methods for verifying the data that
 is loaded into RACK:
 
 * The `check` tool in the ASSIST toolset
-  * Example run of check against RACK-in-a-box image (run this locally or within the Docker/VM):
+  * Example run of check against RACK-in-a-box image (run this locally or within the container/VM):
 
     ```shell
     check -m http://localhost:3030/
     ```
 
-    Note that the above requires the installation of SWI Prolog.  This is already available and installed in the RACK Docker image, so this command can be run via a `docker exec` command:
+    Note that the above requires the installation of SWI Prolog.  This is already available and installed in the RACK box image, so this command can be run via a `docker exec` command:
 
     ```shell
     $ docker container ls

@@ -9,7 +9,7 @@ Select the menu **Help > Check services...** to check that all services are reac
 
 ![SPARQLgraph-checkservices.png](images/SPARQLgraph-checkservices.png)
 
-You may need to restart the Docker/VM if services continue to be down.
+You may need to restart the container or VM if services continue to be down.
 
 ## Set up a Graph Connection
 
