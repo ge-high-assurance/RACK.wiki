@@ -12,7 +12,7 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 
 ---
 
-# Changes for [v10.0](TAG TO BE SET)
+# Changes for [v10.0](https://github.com/ge-high-assurance/RACK/tree/v10.0)
 
 [Merge pull request #665 from ge-high-assurance/am-cleanup](https://github.com/ge-high-assurance/RACK/commit/4687eafdd03e7c4ff6888691ed51c8ef388935b2)
 
