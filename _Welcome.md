@@ -2,26 +2,14 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v10 Notes
+## RACK Release v10.1 Notes
 
 This release has the following changes:
 
-- Core Ontology (see also the [detailed changelogs](RACK-core-ontology-detailed-changelogs.md))
-  - Cleaned up ontology [#665](https://github.com/ge-high-assurance/RACK/issues/665)
-  - Removed SOFTWARE#performedBy and SOFTWARE#compiledBy [#662](https://github.com/ge-high-assurance/RACK/issues/662)
-  - Incorporated MITRE CWE into the core ontology [#660](https://github.com/ge-high-assurance/RACK/issues/660)
-  - Added range restrictions on wasGeneratedBy for well-known generation activities [#653](https://github.com/ge-high-assurance/RACK/issues/653)
-- SRI Overlay
-  - Updated SRI.sadl [#676](https://github.com/ge-high-assurance/RACK/issues/676)
-  - Checked in SRI-SS.sadl (model for safety and security) [#673](https://github.com/ge-high-assurance/RACK/issues/673)
-- RACK CLI, ASSIST, and Report
-  - Added nodegroup store and count to import.yaml [#642](https://github.com/ge-high-assurance/RACK/issues/642)
-  - Added flags to specify reports in nodegroup interface [#678](https://github.com/ge-high-assurance/RACK/issues/678)
-  - Updated ASSIST-DV checks [#641](https://github.com/ge-high-assurance/RACK/issues/641)
-  - Added data verification queries into RACK report [#663](https://github.com/ge-high-assurance/RACK/issues/663)
-- Turnstile Example
-  - Created a new ACTIVITY instance for SoftwareThread [#675](https://github.com/ge-high-assurance/RACK/issues/675)
-  - Made corrections to the Turnstile overlay [#672](https://github.com/ge-high-assurance/RACK/issues/672)
+- Fix issue in Scraping Tool Kit [#646](https://github.com/ge-high-assurance/RACK/pull/646)
+- Add missing SRI-SS.owl to import.yaml [e9d313b](https://github.com/ge-high-assurance/RACK/commit/e9d313bc026e89bb2fb30c0d8b72f251290318d5)
+- Add missing CWE entries [#687](https://github.com/ge-high-assurance/RACK/pull/687)
+- Add RTX overlay to support synthetic analysis outputs [#689](https://github.com/ge-high-assurance/RACK/pull/689)
 
 ## RACK Services
 
