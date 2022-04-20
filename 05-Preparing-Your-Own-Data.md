@@ -72,6 +72,36 @@ This order of loading into RACK is typically important--the loading of instance 
 
 Additionally multiple lines for each RACK CLI step could be included. If multiple lines are used care should be taken on the ingestion of Instance Data to ensure that there is a correct load order for the multiple lines.  Typically data should be ingested in the order from a higher level to a lower level (i.e. System Requirements are ingested before Software Requirements, Software Requirements are ingested before Source or Testing Data).
 
+## Ingestion Nodegroups and CDRs
+
+Ingestion packages may use the ingestion nodegroups and CDRs that are included in each RACK release or custom ingestion nodegroups.   The former for simplicity, and the latter for efficiency.  To learn more about custom ingestion nodegroups and templates, see [SemTK Wiki](https://github.com/ge-semtk/semtk/wiki) and it's pages on ingestion.
+
+The included ingestion nodegroups can be found under **nodegroups/ingestion** and are arranged such that:
+* they are grouped in sub-folders by model prefix (roughly matching overlays)
+* there is one ingestion nodegroup per class
+* there is a sample CSV file found under **nodegroups/CDR**
+
+Below is a sample, the nodegroup for ingesting AGENTs, called "ingest_AGENT.json":
+![ingest_AGENT](../images/ingest_AGENT.png)
+
+And the corresponding empty csv "ingest_AGENT.csv".  Files are empty except for the headers.  The example below contains a row of annotations:
+
+|description|identifier|title|definedIn_identifier|actedOnBehalfOf_identifier|dataInsertedBy_identifier|
+|-----------|----------|-----|--------------------|--------------------------|-------------------------|
+| optional|optional|required|must exist if non-empty|must exist if non-empty|must exist if non-empty|
+
+The columns behave such that:
+1. **identifier** should not be empty, as it is the identifier of the instance to be ingested.  SemTK uses **createIfMissing** mode.
+1. all other columns are optional
+1. the data properties (in this case: "description" and "title") must be the correct type.  See [SemTK Ingestion Type Handling](https://github.com/ge-semtk/semtk/wiki/Ingestion-Type-Handling)
+1. columns ending in "_identifier" are links to other instances that have already been ingested. SemTK uses **errorIfMissing** mode. 
+
+The **errorIfMissing** on connections to other instances creates a requirement that ingestion files be run in the correct order.   If this is burdensome or impractical for your data, custom ingestion templates should be used instead.
+
+For simplicity and consistency, RACK ingestion scripts usually run each ingestion nodegroup twice:  first with a csv containing only identifiers, then with the full csv.   This practice ensures that if instances are ingested with links to other instances of the same type, all instances will exist before the second pass of the full ingestion.   This approach does come with a performance cost, and usually isn't unnecessary.
+
+Since these default ingestion nodegroups do a URI lookup with **createIfMissing** on the identifier of the main class, the same identifier can appear in multiple rows, possible spread across multiple ingestions.  Any columns that are empty are ignored.   Any column that is not empty will be ingested.  Multiple values for one property can be ingested by repeating the identifier in two rows and putting each property value in one of the rows. Cardinality is not checked at ingestion-time (but can be checked with the Report tool).
+
 ## Ontology Updates
 
 Ontology updates are provided in owl formats. Generation of the owl files is outside the scope of this article, but typically the owl files are created through the use of another tool such as [SADL](https://github.com/SemanticApplicationDesignLanguage/sadl). One or more Owl Model can be housed in the directory and the import.yaml file defines what is to be loaded into RACK at ingestion time.
