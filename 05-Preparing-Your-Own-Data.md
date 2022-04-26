@@ -96,11 +96,15 @@ The columns behave such that:
 1. the data properties (in this case: "description" and "title") must be the correct type.  See [SemTK Ingestion Type Handling](https://github.com/ge-semtk/semtk/wiki/Ingestion-Type-Handling)
 1. columns ending in "_identifier" are links to other instances that have already been ingested. SemTK uses **errorIfMissing** mode. 
 
-The **errorIfMissing** on connections to other instances creates a requirement that ingestion files be run in the correct order.   If this is burdensome or impractical for your data, custom ingestion templates should be used instead.
+Since **errorIfMissing** requires that an instance exists before the ingestion step begins, the **errorIfMissing** on connections to other instances creates a requirement that ingestion files be run in the correct order.   If this is burdensome or impractical for your data, custom ingestion templates can be used instead.
 
-For simplicity and consistency, RACK ingestion scripts usually run each ingestion nodegroup twice:  first with a csv containing only identifiers, then with the full csv.   This practice ensures that if instances are ingested with links to other instances of the same type, all instances will exist before the second pass of the full ingestion.   This approach does come with a performance cost, and usually isn't unnecessary.
+The default ingestion nodegroups do a URI lookup with **createIfMissing** on the identifier of the main class, which means the instance is first looked up, then created if not found.  This means the same identifier can appear in multiple rows, and also spread across multiple ingestions.  Any columns that are empty are ignored.   Any column that is not empty will be ingested against the looked-up or created instance.  Multiple values for one property can be ingested by repeating the identifier in two rows and putting each property value in one of the rows.  Cardinality is not checked at ingestion-time (but can be checked with the Report tool).
 
-Since these default ingestion nodegroups do a URI lookup with **createIfMissing** on the identifier of the main class, the same identifier can appear in multiple rows, possible spread across multiple ingestions.  Any columns that are empty are ignored.   Any column that is not empty will be ingested.  Multiple values for one property can be ingested by repeating the identifier in two rows and putting each property value in one of the rows. Cardinality is not checked at ingestion-time (but can be checked with the Report tool).
+### Two step ingestion
+
+Notice in the example above that **actedOnBehalfOf** connects the AGENT to another AGENT.   Since the predicate is **errorIfMissing** it must exist before this ingestion step begins.
+
+For simplicity and consistency, RACK ingestion scripts usually run each ingestion nodegroup twice:  first with a csv containing only identifiers, then with the full csv.   This practice ensures that if instances are ingested with links to other instances of the same type, all instances will exist before the second pass of the full ingestion.   This approach does come with a performance cost, and often isn't unnecessary.
 
 ## Ontology Updates
 
