@@ -84,11 +84,15 @@ The included ingestion nodegroups can be found under **nodegroups/ingestion** an
 Below is a sample, the nodegroup for ingesting AGENTs, called "ingest_AGENT.json":
 ![ingest_AGENT](images/ingest_AGENT.png)
 
+It is very important to note that in these auto-generated ingestion nodegroups:
+1. the main class (AGENT) is **createIfMissing**.  It will be looked up and if found, new data linked to it. Otherwise it will be created.
+2. the other linked classes are **errorIfMissing**, and instances with the given identifiers must exist or the ingestion will fail.
+
 And the corresponding empty csv "ingest_AGENT.csv".  Files are empty except for the headers.  The example below contains a row of annotations:
 
 |description|identifier|title|definedIn_identifier|actedOnBehalfOf_identifier|dataInsertedBy_identifier|
 |-----------|----------|-----|--------------------|--------------------------|-------------------------|
-| optional|optional|required|must exist if non-empty|must exist if non-empty|must exist if non-empty|
+| optional|required|optional|must exist if non-empty|must exist if non-empty|must exist if non-empty|
 
 The columns behave such that:
 1. **identifier** should not be empty, as it is the identifier of the instance to be ingested.  SemTK uses **createIfMissing** mode.
@@ -96,15 +100,17 @@ The columns behave such that:
 1. the data properties (in this case: "description" and "title") must be the correct type.  See [SemTK Ingestion Type Handling](https://github.com/ge-semtk/semtk/wiki/Ingestion-Type-Handling)
 1. columns ending in "_identifier" are links to other instances that have already been ingested. SemTK uses **errorIfMissing** mode. 
 
-Since **errorIfMissing** requires that an instance exists before the ingestion step begins, the **errorIfMissing** on connections to other instances creates a requirement that ingestion files be run in the correct order.   If this is burdensome or impractical for your data, custom ingestion templates can be used instead.
-
 The default ingestion nodegroups do a URI lookup with **createIfMissing** on the identifier of the main class, which means the instance is first looked up, then created if not found.  This means the same identifier can appear in multiple rows, and also spread across multiple ingestions.  Any columns that are empty are ignored.   Any column that is not empty will be ingested against the looked-up or created instance.  Multiple values for one property can be ingested by repeating the identifier in two rows and putting each property value in one of the rows.  Cardinality is not checked at ingestion-time (but can be checked with the Report tool).
+
+Since **errorIfMissing** requires that an instance exists before the ingestion step begins, the **errorIfMissing** on connections to other instances creates a requirement that ingestion files be run in the correct order.   If this is burdensome or impractical for your data, custom ingestion templates can be used instead.
 
 ### Two step ingestion
 
 Notice in the example above that **actedOnBehalfOf** connects the AGENT to another AGENT.   Since the predicate is **errorIfMissing** it must exist before this ingestion step begins.
 
-For simplicity and consistency, RACK ingestion scripts usually run each ingestion nodegroup twice:  first with a csv containing only identifiers, then with the full csv.   This practice ensures that if instances are ingested with links to other instances of the same type, all instances will exist before the second pass of the full ingestion.   This approach does come with a performance cost, and often isn't unnecessary.
+For simplicity and consistency, RACK ingestion scripts usually run each ingestion nodegroup twice:  first with a csv containing only identifiers, then with the full csv.   Using this ingestion pattern, the instances are ingested with only their identifiers in the first pass.   In the second pass they are looked up and always exist, so the data properties can be added and any links to an instance of the same type will already exist.
+
+When there are not any object property links to instances of the same class, this two-step ingestion process is not required.
 
 ## Ontology Updates
 
