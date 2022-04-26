@@ -82,7 +82,7 @@ The included ingestion nodegroups can be found under **nodegroups/ingestion** an
 * there is a sample CSV file found under **nodegroups/CDR**
 
 Below is a sample, the nodegroup for ingesting AGENTs, called "ingest_AGENT.json":
-![ingest_AGENT](../images/ingest_AGENT.png)
+![ingest_AGENT](images/ingest_AGENT.png)
 
 And the corresponding empty csv "ingest_AGENT.csv".  Files are empty except for the headers.  The example below contains a row of annotations:
 
