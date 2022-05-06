@@ -77,6 +77,7 @@ Additionally multiple lines for each RACK CLI step could be included. If multipl
 Ingestion packages may use the ingestion nodegroups and CDRs that are included in each RACK release or custom ingestion nodegroups.   The former for simplicity, and the latter for efficiency.  To learn more about custom ingestion nodegroups and templates, see [SemTK Wiki](https://github.com/ge-semtk/semtk/wiki) and it's pages on ingestion.
 
 The included ingestion nodegroups can be found under **nodegroups/ingestion** and are arranged such that:
+
 * they are grouped in sub-folders by model prefix (roughly matching overlays)
 * there is one ingestion nodegroup per class
 * there is a sample CSV file found under **nodegroups/CDR**
@@ -85,6 +86,7 @@ Below is a sample, the nodegroup for ingesting AGENTs, called "ingest_AGENT.json
 ![ingest_AGENT](images/ingest_AGENT.png)
 
 It is very important to note that in these auto-generated ingestion nodegroups:
+
 1. the main class (AGENT) is **createIfMissing**.  It will be looked up and if found, new data linked to it. Otherwise it will be created.
 2. the other linked classes are **errorIfMissing**, and instances with the given identifiers must exist or the ingestion will fail.
 
@@ -95,10 +97,11 @@ And the corresponding empty csv "ingest_AGENT.csv".  Files are empty except for 
 | optional|required|optional|must exist if non-empty|must exist if non-empty|must exist if non-empty|
 
 The columns behave such that:
+
 1. **identifier** should not be empty, as it is the identifier of the instance to be ingested.  SemTK uses **createIfMissing** mode.
 1. all other columns are optional
 1. the data properties (in this case: "description" and "title") must be the correct type.  See [SemTK Ingestion Type Handling](https://github.com/ge-semtk/semtk/wiki/Ingestion-Type-Handling)
-1. columns ending in "_identifier" are links to other instances that have already been ingested. SemTK uses **errorIfMissing** mode. 
+1. columns ending in "_identifier" are links to other instances that have already been ingested. SemTK uses **errorIfMissing** mode.
 
 The default ingestion nodegroups do a URI lookup with **createIfMissing** on the identifier of the main class, which means the instance is first looked up, then created if not found.  This means the same identifier can appear in multiple rows, and also spread across multiple ingestions.  Any columns that are empty are ignored.   Any column that is not empty will be ingested against the looked-up or created instance.  Multiple values for one property can be ingested by repeating the identifier in two rows and putting each property value in one of the rows.  Cardinality is not checked at ingestion-time (but can be checked with the Report tool).
 

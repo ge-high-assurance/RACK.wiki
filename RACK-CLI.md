@@ -163,10 +163,12 @@ The import configuration files are YAML files that specify the target
 to a `rack data import` command.
 
 `data-graph` is a graph identifier URL. A graph is a distinct namespace
-within the triplestore.  Data will be ingested into this graph.
+within the triplestore in order to allow multiple datasets to be stored
+without overwriting each other.  Data will be ingested into this graph.
 
-`extra-data-graphs` are additional graph identifiers that are used
-for URI lookups.
+`extra-data-graphs` is a list of additional graph identifiers that are
+used for URI lookups.  While `data-graph` will be used to store the
+ingested data, `extra-data-graphs` will be used only to look up data.
 
 `ingestion-steps` takes an ordered list of CSV and OWL file imports
 used to populate the graph.
@@ -178,9 +180,11 @@ RACK. CSV paths are resolved relative to the configuration file.
 OWL files can be ingested by adding list elements containing an `owl`
 path to the OWL file.
 
-```text
+```yaml
 data-graph: "http://rack001/data"
-extra-data-graphs: ["http://rack001/another”]
+extra-data-graphs:
+- "http://rack001/otherdata"
+- "http://rack001/somedata"
 ingestion-steps:
 - {nodegroup: "ingest_SYSTEM",    csv: "SYSTEM.csv"}
 - {nodegroup: "ingest_INTERFACE", csv: "INTERFACE.csv"}
