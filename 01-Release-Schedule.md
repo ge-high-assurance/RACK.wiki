@@ -8,7 +8,8 @@ ARCOS.  See also RACK [release
 notes](https://github.com/ge-high-assurance/RACK/releases).
 
 - v11.0 - August 2022 (to align with Final Assessment)
-- v10.1 - April 11, 2022 (fixes the following-- 1) import.yaml for SRI-SS.owl; 2) adds CWE instances; 3) adds RTX overlay)
+- v10.2 - May 9, 2022 (to distinguish hw/sw components, update Boeing & SRI overlays)
+- v10.1 - April 11, 2022 (to fix import.yaml for SRI-SS.owl, add CWE instances & RTX overlay)
 - v10.0 - March 21, 2022 (to support tool release date for all TAs on 4/4/2022)
 - v9.1 - January 14, 2022 (to replace v9.0 due to log4j security update)
 - v9.0 - December 13, 2021 ~~(to align with TA1-TA2 Initial Assessment dated to begin 2/2022)~~

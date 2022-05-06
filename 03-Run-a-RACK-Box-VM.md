@@ -28,7 +28,7 @@ version of VirtualBox older than 6.1.16, you will get an error message
 when you try to start your RACK box:
 
 ```text
-Failed to open a session for the virtual machine rack-box-v10.1.
+Failed to open a session for the virtual machine rack-box-v10.2.
 VMMR0_DO_NEM_INIT_VM failed: VERR_NEM_MISSING_KERNEL_API (VERR_NEM_MISSING_KERNEL_API).
 VT-x is not available (VERR_VMX_NO_VMX).
 ```
@@ -130,19 +130,19 @@ split zip files.
 ## Step 3: Download a rack-box virtual machine
 
 To get a rack-box virtual machine, you will need to download two or
-three split zip files: rack-box-virtualbox-v10.1.zip00,
-rack-box-virtualbox-v10.1.zip01, and rack-box-virtualbox-v10.1.zip02
+three split zip files: rack-box-virtualbox-v10.2.zip00,
+rack-box-virtualbox-v10.2.zip01, and rack-box-virtualbox-v10.2.zip02
 (if it exists).  You will need to concatenate the split zip files back
 together into an unsplit zip file, then run unzip to unpack the
 rack-box virtual machine:
 
 ```shell
-$ cat rack-box-virtualbox-v10.1.zip?? > rack-box-virtualbox-v10.1.zip
-$ unzip rack-box-virtualbox-v10.1.zip
-Archive:  rack-box-virtualbox-v10.1.zip
-   creating: rack-box-virtualbox-v10.1/
-  inflating: rack-box-virtualbox-v10.1/rack-box-v10.1-disk001.vmdk
-  inflating: rack-box-virtualbox-v10.1/rack-box-v10.1.ovf
+$ cat rack-box-virtualbox-v10.2.zip?? > rack-box-virtualbox-v10.2.zip
+$ unzip rack-box-virtualbox-v10.2.zip
+Archive:  rack-box-virtualbox-v10.2.zip
+   creating: rack-box-virtualbox-v10.2/
+  inflating: rack-box-virtualbox-v10.2/rack-box-v10.2-disk001.vmdk
+  inflating: rack-box-virtualbox-v10.2/rack-box-v10.2.ovf
 ```
 
 To import the rack-box virtual machine into VirtualBox, perform the
@@ -151,7 +151,7 @@ following steps:
 1. Start VirtualBox.
 2. Click "Import" to start importing the RACK box.
 3. Tell the import wizard where to find the unzipped
-   rack-box-virtualbox-v10.1 folder and tell it to open the ".ovf" file
+   rack-box-virtualbox-v10.2 folder and tell it to open the ".ovf" file
    in that folder.
 4. Keep clicking through the wizard to the end and let VirtualBox
    import the rack-box virtual machine.
@@ -159,7 +159,7 @@ following steps:
 ## Step 3: Change your RACK box's network adapter
 
 Once the import is complete, you will find the imported virtual
-machine with the name "rack-box-v10.1" in VirtualBox's list of virtual
+machine with the name "rack-box-v10.2" in VirtualBox's list of virtual
 machines.  Click on the virtual machine's name to select it and then
 click on "Settings" to change the VM's network adapter's setting from
 NAT to Bridged.  If you keep using the NAT adapter, you will not be

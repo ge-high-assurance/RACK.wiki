@@ -2,14 +2,15 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v10.1 Notes
+## RACK Release v10.2 Notes
 
 This release has the following changes:
 
-- Fix issue in Scraping Tool Kit [#646](https://github.com/ge-high-assurance/RACK/pull/646)
-- Add missing SRI-SS.owl to import.yaml [e9d313b](https://github.com/ge-high-assurance/RACK/commit/e9d313bc026e89bb2fb30c0d8b72f251290318d5)
-- Add missing CWE entries [#687](https://github.com/ge-high-assurance/RACK/pull/687)
-- Add RTX overlay to support synthetic analysis outputs [#689](https://github.com/ge-high-assurance/RACK/pull/689)
+- Distinguish HW/SW components, correct notes to use THREAT not HAZARD [#693](https://github.com/ge-high-assurance/RACK/pull/693)
+- Let RACK CLI display nodegroup sparql query [#695](https://github.com/ge-high-assurance/RACK/pull/695)
+- Update SRI ontology overlay [#697](https://github.com/ge-high-assurance/RACK/pull/697)
+- Update Boeing ontology overlay [#699](https://github.com/ge-high-assurance/RACK/pull/699)
+- Load the NIST-800-53 control instances [cf4a7f1](https://github.com/ge-high-assurance/RACK/commit/cf4a7f1e43afcf2cbfb39f37adcf66d83b640ec1)
 
 ## RACK Services
 
