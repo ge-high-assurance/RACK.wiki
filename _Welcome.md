@@ -10,7 +10,7 @@ This release has the following changes:
 - Let RACK CLI display nodegroup sparql query [#695](https://github.com/ge-high-assurance/RACK/pull/695)
 - Update SRI ontology overlay [#697](https://github.com/ge-high-assurance/RACK/pull/697)
 - Update Boeing ontology overlay [#699](https://github.com/ge-high-assurance/RACK/pull/699)
-- Load the NIST-800-53 control instances [cf4a7f1](https://github.com/ge-high-assurance/RACK/commit/cf4a7f1e43afcf2cbfb39f37adcf66d83b640ec1)
+- Load the NIST-800-53 control instances from setup-arcos.sh [cf4a7f1](https://github.com/ge-high-assurance/RACK/commit/cf4a7f1e43afcf2cbfb39f37adcf66d83b640ec1)
 
 ## RACK Services
 
