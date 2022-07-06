@@ -139,11 +139,6 @@ optional arguments:
   --log-level LOG_LEVEL
                         Assign logger severity level
 ```
-The following options default to their matching ENVIRONMENT variables if they exist:
-* --base-url : $BASE_URL
-* --triple-store : $TRIPLE_STORE
-* --log-level : $LOG_LEVEL
-
 The `rack` command is split into three subcommands: `data`, `model`,
 and `nodegroups`. Each of these subcommands offers its own help
 listing. For example try `rack data --help` for more information about
@@ -159,6 +154,14 @@ persisting your generated nodegroups across RACK instances.
 The `data` subcommand is used to import CSV and OWL data files using
 the RACK ontology as well as exporting CSV files using nodegroups
 stored in SemTK.
+
+The following options default to their matching ENVIRONMENT variables if they exist:
+* --base-url : $BASE_URL
+* --triple-store : $TRIPLE_STORE
+* --log-level : $LOG_LEVEL
+
+For example, **ingestion warnings can be suppressed** by either using ```rack --log-level ERROR data import...``` or by executing this command in a bash script before calling 'rack':```export LOG_LEVEL=ERROR```
+
 
 ## Data Ingestion Configuration file format
 
