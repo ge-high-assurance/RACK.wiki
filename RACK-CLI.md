@@ -139,6 +139,10 @@ optional arguments:
   --log-level LOG_LEVEL
                         Assign logger severity level
 ```
+The following options default to their matching ENVIRONMENT variables if they exist:
+* --base-url : $BASE_URL
+* --triple-store : $TRIPLE_STORE
+* --log-level : $LOG_LEVEL
 
 The `rack` command is split into three subcommands: `data`, `model`,
 and `nodegroups`. Each of these subcommands offers its own help
