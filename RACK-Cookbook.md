@@ -15,6 +15,18 @@ This recipe recommends how hierarchical structure of systems can be represented.
 
 ![ReviewModel](images/cookbook/recipe-system.png)
 
+### Recipe 1a - Systems and Their Components
+
+System development is a type of ACTIVITY related to the creation of one or more system components.
+
+![ReviewModel](images/cookbook/recipe-systemdevelopment.png)
+
+### Recipe 1b - Systems Interfaces
+
+INTERFACE describes directed connections between a SYSTEM, providing what another SYSTEM requires. Source SYSTEM provides what the INTERFACE offers; destination SYSTEM requires what the INTERFACE offers. The INTERFACE commodity (with values of type string) is the thing conveyed by the INTERFACE.
+
+![ReviewModel](images/cookbook/recipe-systeminterface.png)
+
 ### Recipe 2 - Testing of System Implementation
 
 This recipe recommends how test procedure, test steps, and tests are modeled. This recipe also recommends how test log, test records, and test results are modeled. The contents of test procedures are test steps, and the contents of test steps are tests. Analogously, the contents of test logs are test records, and the contents of test records are test results.
