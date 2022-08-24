@@ -1,12 +1,11 @@
-<!-- markdownlint-disable first-line-heading -->
-<!-- markdownlint-disable line-length -->
 
 :construction: :construction:
-:construction_worker: Dave Archer (dwa@galois.com)
+:construction_worker: Dave Archer (dwa@galois.com) / :construction_worker: Kit Siu (siu@ge.com)
+:construction: :construction:
 
 ## Introduction
 
-This cookbook aims to provide a common usage guide for the RACK data model, so that data providers and data consumers can find common ground in how our model is used. Currently, the cookbook is very preliminary. As we work with other ARCOS performers, recipes appropriate to the systems and evidence relevant to the program will be added here. In many cases, noted in _red_, we need to modify or add detail to the RACK data model to accommodate the recipes shown here. As updates are made, notes in _red_ will be removed. Titled boxes shown in _green_ either refer to other recipes in this cookbook, or those that will be added later.
+This cookbook aims to provide a common usage guide for the RACK data model, so that data providers and data consumers can find common ground in how our model is used. As we work with other ARCOS performers, recipes appropriate to the systems and evidence relevant to the program will be added here.
 
 ## Recipes
 
@@ -18,9 +17,28 @@ This recipe recommends how hierarchical structure of systems can be represented.
 
 ### Recipe 2 - Testing of System Implementation
 
-This recipe recommends how tests, test suites, and test resuits can be modeled. For now, we support the notions that tests are part of test suites, and that test results _use_ (rely on) tests and the components that they test. Elements shown _outside_ the green box are additional parts of the RACK data model related to, but not directly part of, testing. Note that as of this initial draft, we do not include a full recipe for the process of test development or test execution activities.
+This recipe recommends how test procedure, test steps, and tests are modeled. This recipe also recommends how test log, test records, and test results are modeled. The contents of test procedures are test steps, and the contents of test steps are tests. Analogously, the contents of test logs are test records, and the contents of test records are test results.
 
 ![ReviewModel](images/cookbook/recipe-testing.png)
+
+Test records logs test steps, while test results confirms tests. This is how the two sides link. 
+
+![ReviewModel](images/cookbook/recipe-testing2.png)
+
+Test Execution is a type of ACTIVITY, where test procedure is what was executed.
+
+![ReviewModel](images/cookbook/recipe-testing3.png)
+
+Test step sequences are specified by _nextStep_. Analogously, test record sequences are specified by _nextRecord_.
+
+![ReviewModel](images/cookbook/recipe-testing4.png)
+
+![ReviewModel](images/cookbook/recipe-testing5.png)
+
+Finally, test verifies an ENTITY (such as a REQUIREMENT).
+
+![ReviewModel](images/cookbook/recipe-testing6.png)
+
 
 ### Recipe 3 - High and Low Level Requirements
 
