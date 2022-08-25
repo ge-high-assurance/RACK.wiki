@@ -60,7 +60,7 @@ This recipe recommends how low level and high level requirements can be modeled,
 
 ### Recipe 4 - Structural Coverage Analysis
 
-This recipe recommends how to structure evidence about structural coverage analysis, based on test suite results and requirements specifications for coverage.
+This recipe recommends how to structure evidence about structural coverage analysis. The structural coverage ANALYSIS _used_ an executable object FILE and a TEST_PROCEDURE. The ANALYSIS is _runBy_ a test engineer and was _analyzedWith_ a structural analysis tool. The ANALYSIS_OUTPUT _wasGeneratedBy_ the ANALYSIS. The sturctural coverage analysis is on a source code file, which is specified in the  _analyzes_ relation of ANALYSIS_OUTPUT. 
 
 ![ReviewModel](images/cookbook/recipe-structural-coverage.png)
 
