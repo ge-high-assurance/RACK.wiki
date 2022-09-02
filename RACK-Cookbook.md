@@ -5,7 +5,7 @@
 
 ## Introduction
 
-This cookbook aims to provide a common usage guide for the RACK data model, so that data providers and data consumers can find common ground in how our model is used. As we work with other ARCOS performers, recipes appropriate to the systems and evidence relevant to the program will be added here. In many cases, noted in _red_, we need to modify or add detail to the RACK data model to accommodate the recipes shown here. As updates are made, notes in _red_ will be removed. Titled boxes shown in _green_ either refer to other recipes in this cookbook, or those that will be added later.
+This cookbook aims to provide a common usage guide for the RACK data model, so that data providers and data consumers can find common ground in how our model is used. As we work with other ARCOS performers, recipes appropriate to the systems and evidence relevant to the program will be added here.
 
 ## Recipes
 
