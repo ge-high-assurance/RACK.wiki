@@ -1,5 +1,3 @@
-<!-- markdownlint-disable first-line-heading -->
-<!-- markdownlint-disable line-length -->
 
 :construction: :construction:
 
@@ -15,11 +13,48 @@ This recipe recommends how hierarchical structure of systems can be represented.
 
 ![ReviewModel](images/cookbook/recipe-system.png)
 
+Click here to download [Recipe 1](recipeNodegroups/recipe01-system.json).
+
+### Recipe 1a - Systems and Their Components
+
+System development is a type of ACTIVITY related to the creation of one or more system components.
+
+![ReviewModel](images/cookbook/recipe-systemdevelopment.png)
+
+Click here to download [Recipe 1a](recipeNodegroups/recipe01a-systemdevelopment.json).
+
+### Recipe 1b - Systems Interfaces
+
+INTERFACE describes directed connections between a SYSTEM, providing what another SYSTEM requires. Source SYSTEM provides what the INTERFACE offers; destination SYSTEM requires what the INTERFACE offers. The INTERFACE commodity (with values of type string) is the thing conveyed by the INTERFACE.
+
+![ReviewModel](images/cookbook/recipe-systeminterface.png)
+
+Click here to download [Recipe 1b](recipeNodegroups/recipe01b-systemInterface.json).
+
 ### Recipe 2 - Testing of System Implementation
 
-This recipe recommends how tests, test suites, and test resuits can be modeled. For now, we support the notions that tests are part of test suites, and that test results _use_ (rely on) tests and the components that they test. Elements shown _outside_ the green box are additional parts of the RACK data model related to, but not directly part of, testing. Note that as of this initial draft, we do not include a full recipe for the process of test development or test execution activities.
+This recipe recommends how test procedure, test steps, and tests are modeled. This recipe also recommends how test log, test records, and test results are modeled. The contents of test procedures are test steps, and the contents of test steps are tests. Analogously, the contents of test logs are test records, and the contents of test records are test results.
 
 ![ReviewModel](images/cookbook/recipe-testing.png)
+
+Test records logs test steps, while test results confirms tests. This is how the two sides link. 
+
+![ReviewModel](images/cookbook/recipe-testing2.png)
+
+Test Execution is a type of ACTIVITY, where test procedure is what was executed.
+
+![ReviewModel](images/cookbook/recipe-testing3.png)
+
+Test step sequences are specified by _nextStep_. Analogously, test record sequences are specified by _nextRecord_.
+
+![ReviewModel](images/cookbook/recipe-testing4.png)
+
+![ReviewModel](images/cookbook/recipe-testing5.png)
+
+Finally, test verifies an ENTITY (such as a REQUIREMENT).
+
+![ReviewModel](images/cookbook/recipe-testing6.png)
+
 
 ### Recipe 3 - High and Low Level Requirements
 
@@ -27,11 +62,15 @@ This recipe recommends how low level and high level requirements can be modeled,
 
 ![ReviewModel](images/cookbook/recipe-requirements.png)
 
+Click here to download [Recipe 3](recipeNodegroups/recipe03-requirements.json).
+
 ### Recipe 4 - Structural Coverage Analysis
 
-This recipe recommends how to structure evidence about structural coverage analysis, based on test suite results and requirements specifications for coverage.
+This recipe recommends how to structure evidence about structural coverage analysis. The structural coverage ANALYSIS _used_ an executable object FILE and a TEST_PROCEDURE. The ANALYSIS is _runBy_ a test engineer and was _analyzedWith_ a structural analysis tool. The ANALYSIS_OUTPUT _wasGeneratedBy_ the ANALYSIS. The sturctural coverage analysis is on a source code file, which is specified in the  _analyzes_ relation of ANALYSIS_OUTPUT. 
 
 ![ReviewModel](images/cookbook/recipe-structural-coverage.png)
+
+Click here to download [Recipe 4](recipeNodegroups/recipe04-structuralCoverage.json).
 
 ### Recipe 5 - Requirement Verification to Standards
 
