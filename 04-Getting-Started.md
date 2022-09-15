@@ -9,34 +9,9 @@ command-line interface (RACK CLI)**_ following the instructions
 steps below will demonstrate how to use both the CLI and the graphical
 interface SPARQLgraph with the Turnstile as an example.
 
-## Initialize RiB for the Turnstile Example
+## Setting up RACK
 
-Perform the following steps to initialize RiB for the Turnstile
-Example. Here the RiB instance is running in a Linux container on
-`localhost`:
-
-```shell
-$ cd RACK/cli
-$ . venv/bin/activate
-(venv) $ ./setup-owl.sh
-(venv) $ ./setup-turnstile.sh
-```
-
-[setup-owl.sh](https://github.com/ge-high-assurance/RACK/tree/master/cli/setup-owl.sh)
-copies files out of the RiB and saves them onto your local hard
-drive. [setup-turnstile.sh](https://github.com/ge-high-assurance/RACK/tree/master/cli/setup-turnstile.sh)
-loads the data model files and nodegroups for the Turnstile example
-into RiB.
-
-## Load the Turnstile data into RiB
-
-Once initialized, data can be loaded into RiB. We created a sample
-ingestion package for the Turnstile Example.
-
-```shell
-(venv) $ cd RACK/Turnstile-Example/Turnstile-IngestionPackage
-(venv) $ ./Load-TurnstileData.sh
-```
+[old](#Loading-with-local-python)
 
 ## RiB's Graphical Interface
 
@@ -169,8 +144,40 @@ TC-1-3    HLR-1  H-1.2   H-1
 TC-1-4    HLR-1  H-1.2   H-1
 ...
 ```
+# Loading with local python
 
-## Deeper Dives
+Optionally, instead of using the newer **rack-ui** above, you can use the original process of setting up a local python environment.
+
+## Initialize RiB for the Turnstile Example
+
+Perform the following steps to initialize RiB for the Turnstile
+Example. Here the RiB instance is running in a Linux container on
+`localhost`:
+
+```shell
+$ cd RACK/cli
+$ . venv/bin/activate
+(venv) $ ./setup-owl.sh
+(venv) $ ./setup-turnstile.sh
+```
+
+[setup-owl.sh](https://github.com/ge-high-assurance/RACK/tree/master/cli/setup-owl.sh)
+copies files out of the RiB and saves them onto your local hard
+drive. [setup-turnstile.sh](https://github.com/ge-high-assurance/RACK/tree/master/cli/setup-turnstile.sh)
+loads the data model files and nodegroups for the Turnstile example
+into RiB.
+
+## Load the Turnstile data into RiB
+
+Once initialized, data can be loaded into RiB. We created a sample
+ingestion package for the Turnstile Example.
+
+```shell
+(venv) $ cd RACK/Turnstile-Example/Turnstile-IngestionPackage
+(venv) $ ./Load-TurnstileData.sh
+```
+
+# Deeper Dives
 
 * For more on SPARQLgraph, see [this
   page](https://github.com/ge-high-assurance/RACK/wiki/SPARQLgraph-Deeper-Dive).
