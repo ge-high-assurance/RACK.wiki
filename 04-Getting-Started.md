@@ -9,9 +9,10 @@ command-line interface (RACK CLI)**_ following the instructions
 steps below will demonstrate how to use both the CLI and the graphical
 interface SPARQLgraph with the Turnstile as an example.
 
-## Setting up RACK
+## Loading data into RACK
+```The new rack-ui allows setup without installing python```
 
-[old](#Loading-with-local-python)
+The legacy process for setting up a local python environment to launch the command line interface and load pacakges from disk is no longer needed, but still documented below.  See [Loading with local python](#Loading-with-local-python).
 
 ## RiB's Graphical Interface
 
@@ -146,7 +147,7 @@ TC-1-4    HLR-1  H-1.2   H-1
 ```
 # Loading with local python
 
-Optionally, instead of using the newer **rack-ui** above, you can use the original process of setting up a local python environment.
+Optionally, instead of using the newer **rack-ui** above, you can use the original process of setting up a local python environment described below.
 
 ## Initialize RiB for the Turnstile Example
 
