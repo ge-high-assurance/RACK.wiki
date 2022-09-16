@@ -79,3 +79,19 @@ This recipe recommends how to model standards documents and verification about c
 ![ReviewModel](images/cookbook/recipe-verification.png)
 
 Click here to download [Recipe 5](recipeNodegroups/recipe05-verification.json).
+
+### Recipe 6 - Hazard Structure
+
+This recipe recommends how to model hazards and they are mitigated. Additionally, traceability of the hazard can be captured using _wasDerivedFrom_.
+
+![ReviewModel](images/cookbook/recipe-hazard.png)
+
+Click here to download [Recipe 6](recipeNodegroups/recipe06-hazard.json).
+
+### Recipe 7 - Models
+
+This recipe recommends how to connect an ENTITY to its MODEL and where that model is used. In this example, the MODELs of REQUIREMENTs that are used for requirement ANALYSIS such as completeness or conflict.
+
+![ReviewModel](images/cookbook/recipe-models.png)
+
+Click here to download [Recipe 7](recipeNodegroups/recipe07-models.json).
