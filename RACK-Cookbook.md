@@ -92,6 +92,14 @@ Click here to download [Recipe 6](recipeNodegroups/recipe06-hazard.json).
 
 This recipe recommends how to connect an ENTITY to its MODEL and where that model is used. In this example, the MODELs of REQUIREMENTs that are used for requirement ANALYSIS such as completeness or conflict.
 
-![ReviewModel](images/cookbook/recipe-models.png)
+![ReviewModel](images/cookbook/recipe-model.png)
 
 Click here to download [Recipe 7](recipeNodegroups/recipe07-models.json).
+
+### Recipe 8 - Data Dictionary Terms
+
+This recipe recommends how to connect connect DATA_DICTIONARY_TERMs to an ENTITY (such as a REQUIREMENT) that provides it, and also how to connect to an ENTITY that consumes it.
+
+![ReviewModel](images/cookbook/recipe-datadictionary.png)
+
+Click here to download [Recipe 8](recipeNodegroups/recipe08-datadictionary.json).
