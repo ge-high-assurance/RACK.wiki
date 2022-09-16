@@ -72,8 +72,10 @@ This recipe recommends how to structure evidence about structural coverage analy
 
 Click here to download [Recipe 4](recipeNodegroups/recipe04-structuralCoverage.json).
 
-### Recipe 5 - Requirement Verification to Standards
+### Recipe 5 - Verification Activity to Standards
 
 This recipe recommends how to model standards documents and verification about compliance to them.
 
 ![ReviewModel](images/cookbook/recipe-verification.png)
+
+Click here to download [Recipe 5](recipeNodegroups/recipe05-verification.json).
