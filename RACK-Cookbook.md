@@ -15,7 +15,7 @@ This recipe recommends how hierarchical structure of systems can be represented.
 
 Click here to download [Recipe 1](recipeNodegroups/recipe01-system.json).
 
-### Recipe 1a - Systems and Their Components
+### Recipe 1a - Creation of Systems
 
 System development is a type of ACTIVITY related to the creation of one or more system components.
 
