@@ -2,15 +2,32 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
 
-## RACK Release v10.2 Notes
+## RACK Release v10.9 Notes
 
 This release has the following changes:
 
-- Distinguish HW/SW components, correct notes to use THREAT not HAZARD [#693](https://github.com/ge-high-assurance/RACK/pull/693)
-- Let RACK CLI display nodegroup sparql query [#695](https://github.com/ge-high-assurance/RACK/pull/695)
-- Update SRI ontology overlay [#697](https://github.com/ge-high-assurance/RACK/pull/697)
-- Update Boeing ontology overlay [#699](https://github.com/ge-high-assurance/RACK/pull/699)
-- Load the NIST-800-53 control instances from setup-arcos.sh [cf4a7f1](https://github.com/ge-high-assurance/RACK/commit/cf4a7f1e43afcf2cbfb39f37adcf66d83b640ec1)
+* Update CPS.sadl by @AbhaMoitra in https://github.com/ge-high-assurance/RACK/pull/704
+* fix rack-migration re. PEP508 by @Ptival in https://github.com/ge-high-assurance/RACK/pull/706
+* Support semtk's class-derived ingestion mechanism by @glguy in https://github.com/ge-high-assurance/RACK/pull/709
+* Fixed errors in Load-TurnstileData by @cuddihyge in https://github.com/ge-high-assurance/RACK/pull/705
+* cli: Add --triple-store-type flag by @glguy in https://github.com/ge-high-assurance/RACK/pull/723
+* Ontology vis and overlay checking by @AbhaMoitra in https://github.com/ge-high-assurance/RACK/pull/724
+* Update turnstile data generation to use new automatic CDRs by @glguy in https://github.com/ge-high-assurance/RACK/pull/728
+* Add IDD message-signal data-dictionary support to Boeing ontology by @glguy in https://github.com/ge-high-assurance/RACK/pull/729
+* bump cli requirements by @glguy in https://github.com/ge-high-assurance/RACK/pull/738
+* Add an import manifest format/command by @glguy in https://github.com/ge-high-assurance/RACK/pull/746
+* Add RACK UI by @weisenje in https://github.com/ge-high-assurance/RACK/pull/752
+* Capture manifest structure into its own class by @glguy in https://github.com/ge-high-assurance/RACK/pull/753
+* Make model-graphs configurable in rack cli by @glguy in https://github.com/ge-high-assurance/RACK/pull/755
+* Stk autogeneration by @russell-d-e in https://github.com/ge-high-assurance/RACK/pull/749
+* [ASSIST] Update analyze for recent changes in core ASSIST functionality. by @kquick in https://github.com/ge-high-assurance/RACK/pull/710
+* Improve RACK UI code patterns by @weisenje in https://github.com/ge-high-assurance/RACK/pull/764
+* RACK UI: show manifest details before loading, add default graph option by @weisenje in https://github.com/ge-high-assurance/RACK/pull/765
+* RACK UI: Consolidate 2 callbacks. Move styles to css by @weisenje in https://github.com/ge-high-assurance/RACK/pull/769
+* RACK UI: display package description if available from manifest by @weisenje in https://github.com/ge-high-assurance/RACK/pull/770
+* RACK UI: add capability to load Turnstile data, run ASSIST data verification by @weisenje in https://github.com/ge-high-assurance/RACK/pull/777
+* updates Boeing ontology overlay for IDD and Tests by @AbhaMoitra in https://github.com/ge-high-assurance/RACK/pull/732
+* Compile SADL files by @tuxji in https://github.com/ge-high-assurance/RACK/pull/778
 
 ## RACK Services
 
