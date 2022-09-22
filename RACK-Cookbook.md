@@ -31,7 +31,7 @@ INTERFACE describes directed connections between a SYSTEM, providing what anothe
 
 Click here to download [Recipe 1b](recipeNodegroups/recipe01b-systemInterface.json).
 
-### Recipe 2 - Testing of System Implementation
+### Recipe 2 - Testing
 
 This recipe recommends how test procedure, test steps, and tests are modeled. This recipe also recommends how test log, test records, and test results are modeled. The contents of test procedures are test steps, and the contents of test steps are tests. Analogously, the contents of test logs are test records, and the contents of test records are test results.
 
@@ -49,12 +49,11 @@ Test step sequences are specified by _nextStep_. Analogously, test record sequen
 
 ![ReviewModel](images/cookbook/recipe-testing4.png)
 
-![ReviewModel](images/cookbook/recipe-testing5.png)
-
 Finally, test verifies an ENTITY (such as a REQUIREMENT).
 
 ![ReviewModel](images/cookbook/recipe-testing6.png)
 
+Click here to download [Recipe 2 (1)](recipeNodegroups/recipe02-testing1.json), [(2)](recipeNodegroups/recipe02-testing2.json), [(3)](recipeNodegroups/recipe02-testing6.json).
 
 ### Recipe 3 - High and Low Level Requirements
 
