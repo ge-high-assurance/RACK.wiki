@@ -33,7 +33,11 @@ This release has the following changes:
 
 RACK is a research-grade database providing a structured semantic data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program.  RACK provides a data ingestion interface for use by ARCOS TA1 performers, a query interface for use by ARCOS TA3 performers, and a data model browsing interface for use by all ARCOS performers.  While RACK aims to support the needs of ARCOS performers, we emphasize that RACK is research-grade software with a preliminary data model.
 
-Use the Command-line Interface (CLI) to initialize RACK, import data from CSV files, and export data to CSV files. Other useful features are also available, documented here:
+Use the **RACK-UI** to initilize RACK, load, or verify data. It can be found at:
+- [RACK-UI](http://localhost:8050) when the docker container is running, or
+- _http://your-ip-address:8050_ for some other installation configurations
+
+The Command-line Interface (CLI) can be used for custom or complex operations including initializing RACK, importing data from CSV files, and exporting data to CSV files. Other useful features are also available, documented here:
 
 - [RACK-CLI](documentation.html#RACK-CLI)
 
@@ -47,10 +51,6 @@ If none of these interfaces meet your needs, REST endpoints are available, docum
 
 ## RACK User Guide and Documentation
 
-You can read our RACK wiki.  If you don't know where it is,
+Full documentation is available online in the [RACK Wiki](https://github.com/ge-high-assurance/RACK/wiki/).
 
-- Go to the [RACK Wiki](https://github.com/ge-high-assurance/RACK/wiki/) now.
-
-You also can read an offline copy of the RACK wiki converted to a single HTML file in case you have no access to the online version:
-
-- Read the [RACK Documentation](documentation.html) now.
+An offline copy of the RACK wiki is [here](documentation.html).
