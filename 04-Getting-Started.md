@@ -10,14 +10,17 @@ steps below will demonstrate how to use both the CLI and the graphical
 interface SPARQLgraph with the Turnstile as an example.
 
 ## Loading data into RACK
-The new RACK UI allows setup without installing Python.  The RACK UI can be found at `http://localhost:8050` when running the Docker container.
+The new RACK UI allows setup without installing Python.  The RACK UI can be found at:
+* ``http://localhost:8050`` if using Docker
+* ``http://the IP address:8050`` if using VirtualBox
+
 
 The legacy process for setting up a local python environment to launch the command line interface and load packages from disk is no longer needed, but still documented below.  See [Loading with local python](#Loading-with-local-python).
 
 ## RiB's Graphical Interface
 
 Up to now we have interacted with RiB using the CLI. RiB also comes
-with a graphical user interface called SPARALgraph. Visit your RiB's
+with a graphical user interface called SPARQLgraph. Visit your RiB's
 welcome page by typing either one of the below in your web brower's
 address bar and hitting Enter.
 
