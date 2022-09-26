@@ -10,7 +10,7 @@ steps below will demonstrate how to use both the CLI and the graphical
 interface SPARQLgraph with the Turnstile as an example.
 
 ## Loading data into RACK
-The new RACK UI allows setup without installing Python.
+The new RACK UI allows setup without installing Python.  The RACK UI can be found at `http://localhost:8050` when running the Docker container.
 
 The legacy process for setting up a local python environment to launch the command line interface and load packages from disk is no longer needed, but still documented below.  See [Loading with local python](#Loading-with-local-python).
 
