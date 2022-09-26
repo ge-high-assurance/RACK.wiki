@@ -2,32 +2,25 @@
 <!-- markdownlint-disable line-length -->
 
 This page walks you through how to get started with RiB running as an
-instance in a Linux container on `localhost`. We will use an isolated
-Python virtual environment. To get started, _**install the
-command-line interface (RACK CLI)**_ following the instructions
-[here](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI#install-dependencies). The
-steps below will demonstrate how to use both the CLI and the graphical
-interface SPARQLgraph with the Turnstile as an example.
+instance in a Linux container on your local machine, using the provided Turnstile example data.
 
 ## Loading data into RACK _(NEW!)_
 The easiest way to load data is via the RACK UI:
 * ``http://localhost:8050`` if using Docker
 * ``http://the IP address:8050`` if using VirtualBox
 
+The RACK UI provides a button to load the Turnstile example data.
 
 The legacy process for setting up a local Python environment to launch the command line interface and load packages from disk is no longer needed, but still documented below.  See [Loading with local python](#Loading-with-local-python).
 
-## RiB's Graphical Interface
+## RiB's Graphical Interface (SPARQLgraph)
 
-Up to now we have interacted with RiB using the CLI. RiB also comes
-with a graphical user interface called SPARQLgraph. Visit your RiB's
-welcome page by typing either one of the below in your web brower's
-address bar and hitting Enter.
+RiB also comes with a graphical user interface called SPARQLgraph, which can be accessed from the RiB Welcome page at:
 
 * ``http://localhost:8080`` if using Docker
 * ``http://the IP address:8080`` if using VirtualBox
 
-This brings up the Welcome page which identifies the RACK Release
+The Welcome page identifies the RACK Release
 version and release notes, lists RACK services, and provide links to
 RACK User Guide and Documentation.
 
@@ -148,9 +141,10 @@ TC-1-3    HLR-1  H-1.2   H-1
 TC-1-4    HLR-1  H-1.2   H-1
 ...
 ```
-# Loading with local python
+# Loading with local Python
 
-Optionally, instead of using the newer **rack-ui** above, you can use the original process of setting up a local python environment described below.
+Optionally, instead of using the new **RACK UI** (above), you can use the original process of setting up a local Python environment described below.
+To get started, _**install the command-line interface (RACK CLI)**_ following the instructions [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI#install-dependencies). 
 
 ## Initialize RiB for the Turnstile Example
 
