@@ -1,6 +1,6 @@
 # Welcome to RACK-in-a-Box
 
-Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box software appliance.  The goal of our release is to familiarize ARCOS users with RACK's data model, data ingestion interface, and query interface.  We are soliciting feedback on the kind of data that should be supported in RACK's data model, the usability of the data ingestion interface, and the expressivity of the query language.
+Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box. RACK is a database providing a structured semantic data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program. It contains a data ingestion interface for use by ARCOS TA1 performers, a query interface for use by ARCOS TA3 performers, and a data model browsing interface for use by all ARCOS performers. Additionally, we offer a suite of tools for data curation and assurance interpretation. While RACK aims to support the needs of ARCOS performers, we emphasize that it is research-grade software with an evolving data model.
 
 ## RACK Release v10.9 Notes
 
@@ -30,8 +30,6 @@ This release has the following changes:
 * Compile SADL files by @tuxji in https://github.com/ge-high-assurance/RACK/pull/778
 
 ## RACK Services
-
-RACK is a research-grade database providing a structured semantic data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program.  RACK provides a data ingestion interface for use by ARCOS TA1 performers, a query interface for use by ARCOS TA3 performers, and a data model browsing interface for use by all ARCOS performers.  While RACK aims to support the needs of ARCOS performers, we emphasize that RACK is research-grade software with a preliminary data model.
 
 Use the **RACK-UI** to initilize RACK, load, or verify data. It can be found at:
 - [RACK-UI](http://localhost:8050) when the docker container is running, or
