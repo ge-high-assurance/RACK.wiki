@@ -6,28 +6,17 @@ Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box. RACK is a database pro
 
 This release has the following changes:
 
-* Update CPS.sadl by @AbhaMoitra in https://github.com/ge-high-assurance/RACK/pull/704
-* fix rack-migration re. PEP508 by @Ptival in https://github.com/ge-high-assurance/RACK/pull/706
-* Support semtk's class-derived ingestion mechanism by @glguy in https://github.com/ge-high-assurance/RACK/pull/709
-* Fixed errors in Load-TurnstileData by @cuddihyge in https://github.com/ge-high-assurance/RACK/pull/705
-* cli: Add --triple-store-type flag by @glguy in https://github.com/ge-high-assurance/RACK/pull/723
-* Ontology vis and overlay checking by @AbhaMoitra in https://github.com/ge-high-assurance/RACK/pull/724
-* Update turnstile data generation to use new automatic CDRs by @glguy in https://github.com/ge-high-assurance/RACK/pull/728
-* Add IDD message-signal data-dictionary support to Boeing ontology by @glguy in https://github.com/ge-high-assurance/RACK/pull/729
-* bump cli requirements by @glguy in https://github.com/ge-high-assurance/RACK/pull/738
-* Add an import manifest format/command by @glguy in https://github.com/ge-high-assurance/RACK/pull/746
-* Add RACK UI by @weisenje in https://github.com/ge-high-assurance/RACK/pull/752
-* Capture manifest structure into its own class by @glguy in https://github.com/ge-high-assurance/RACK/pull/753
-* Make model-graphs configurable in rack cli by @glguy in https://github.com/ge-high-assurance/RACK/pull/755
-* Stk autogeneration by @russell-d-e in https://github.com/ge-high-assurance/RACK/pull/749
-* [ASSIST] Update analyze for recent changes in core ASSIST functionality. by @kquick in https://github.com/ge-high-assurance/RACK/pull/710
-* Improve RACK UI code patterns by @weisenje in https://github.com/ge-high-assurance/RACK/pull/764
-* RACK UI: show manifest details before loading, add default graph option by @weisenje in https://github.com/ge-high-assurance/RACK/pull/765
-* RACK UI: Consolidate 2 callbacks. Move styles to css by @weisenje in https://github.com/ge-high-assurance/RACK/pull/769
-* RACK UI: display package description if available from manifest by @weisenje in https://github.com/ge-high-assurance/RACK/pull/770
-* RACK UI: add capability to load Turnstile data, run ASSIST data verification by @weisenje in https://github.com/ge-high-assurance/RACK/pull/777
-* updates Boeing ontology overlay for IDD and Tests by @AbhaMoitra in https://github.com/ge-high-assurance/RACK/pull/732
-* Compile SADL files by @tuxji in https://github.com/ge-high-assurance/RACK/pull/778
+* RACK UI [#752](https://github.com/ge-high-assurance/RACK/pull/752) [#764](https://github.com/ge-high-assurance/RACK/pull/764) [#765](https://github.com/ge-high-assurance/RACK/pull/765) [#769](https://github.com/ge-high-assurance/RACK/pull/769) [#770](https://github.com/ge-high-assurance/RACK/pull/770) [#777](https://github.com/ge-high-assurance/RACK/pull/777)
+* Option to load into default graph (for performance) [#761](https://github.com/ge-high-assurance/RACK/issues/761)
+* Connection dialog box [#742](https://github.com/ge-high-assurance/RACK/issues/742)
+* Loading via manifest [#746](https://github.com/ge-high-assurance/RACK/pull/746
+) [#753](https://github.com/ge-high-assurance/RACK/pull/753
+)
+* Missing columns warning on ingestion [#713](https://github.com/ge-high-assurance/RACK/issues/713)
+* Ingestion by class [#709](https://github.com/ge-high-assurance/RACK/pull/709
+)
+* Updates Scraping Toolkit with ingestion by class [#749](https://github.com/ge-high-assurance/RACK/pull/749)
+* Handles SPARAL generation for nodegroup with cycles [#684](https://github.com/ge-high-assurance/RACK/issues/684)
 
 ## RACK Services
 
