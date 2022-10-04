@@ -12,7 +12,17 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 
 ---
 
-# Changes for [v10.0](https://github.com/ge-high-assurance/RACK/tree/v10.0)
+# Changes for [v11.0](https://github.com/ge-high-assurance/RACK/tree/v11.0)
+
+[Merge pull request #693 from ge-high-assurance/SW-HW-component](https://github.com/ge-high-assurance/RACK/commit/5c7920fe44a3a60c76fefddd2b88cd27851f37ed)
+
+> - [Altered HARDWARE and SOFTWARE for uniformity](https://github.com/ge-high-assurance/RACK/commit/03eb1988eb01a5c340aea17ca535a5de9380d617)<br/>
+
+- Property http://arcos.rack/HARDWARE#partOf was created.
+- Class http://arcos.rack/SOFTWARE#COMPONENT_TYPE was renamed to http://arcos.rack/SOFTWARE#SWCOMPONENT_TYPE.
+- Property http://arcos.rack/SOFTWARE#subcomponentOf (ranging over http://arcos.rack/SOFTWARE#SWCOMPONENT) was renamed to http://arcos.rack/SOFTWARE#partOf (ranging over http://arcos.rack/SOFTWARE#SWCOMPONENT).
+
+# Changes for [v10.0](https://github.com/ge-high-assurance/RACK/commit/ef72564bbc4887c2d6f6654671427ba2780e0f67)
 
 [Merge pull request #665 from ge-high-assurance/am-cleanup](https://github.com/ge-high-assurance/RACK/commit/4687eafdd03e7c4ff6888691ed51c8ef388935b2)
 
