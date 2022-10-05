@@ -16,7 +16,7 @@ This release has the following changes:
 * Ingestion by class [#709](https://github.com/ge-high-assurance/RACK/pull/709
 )
 * Updates Scraping Toolkit with ingestion by class [#749](https://github.com/ge-high-assurance/RACK/pull/749)
-* Handles SPARAL generation for nodegroup with cycles [#684](https://github.com/ge-high-assurance/RACK/issues/684)
+* Handles SPARQL generation for nodegroup with cycles [#684](https://github.com/ge-high-assurance/RACK/issues/684)
 
 ## RACK Services
 
