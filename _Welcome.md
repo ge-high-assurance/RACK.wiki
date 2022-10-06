@@ -2,7 +2,7 @@
 
 Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box. RACK is a database providing a structured semantic data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program. It contains a data ingestion interface for use by ARCOS TA1 performers, a query interface for use by ARCOS TA3 performers, and a data model browsing interface for use by all ARCOS performers. Additionally, we offer a suite of tools for data curation and assurance interpretation. While RACK aims to support the needs of ARCOS performers, we emphasize that it is research-grade software with an evolving data model.
 
-## RACK Release v10.9 Notes
+## RACK Release v11 Notes
 
 This release has the following changes:
 
