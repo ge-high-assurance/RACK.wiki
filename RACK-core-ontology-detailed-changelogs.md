@@ -14,6 +14,20 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 
 # Changes for [v11.0](https://github.com/ge-high-assurance/RACK/tree/v11.0)
 
+[Merge pull request #784 from ge-high-assurance/bdu_props](https://github.com/ge-high-assurance/RACK/commit/16f6fe3e2bb5c8c6fae59b10f400380a76863452)
+
+> - [Fix domain of BDU_CONFIDENCE_ASSESSMENT properties.](https://github.com/ge-high-assurance/RACK/commit/45ab456d67c317533e5678f803e2b431ee44c530)<br/>
+
+- Domain of property http://arcos.rack/CONFIDENCE#belief was changed from http://arcos.rack/CONFIDENCE#CONFIDENCE_ASSESSMENT to http://arcos.rack/CONFIDENCE#BDU_CONFIDENCE_ASSESSMENT.
+- Domain of property http://arcos.rack/CONFIDENCE#disbelief was changed from http://arcos.rack/CONFIDENCE#CONFIDENCE_ASSESSMENT to http://arcos.rack/CONFIDENCE#BDU_CONFIDENCE_ASSESSMENT.
+- Domain of property http://arcos.rack/CONFIDENCE#uncertainty was changed from http://arcos.rack/CONFIDENCE#CONFIDENCE_ASSESSMENT to http://arcos.rack/CONFIDENCE#BDU_CONFIDENCE_ASSESSMENT.
+
+[Merge pull request #783 from ge-high-assurance/conf_assess_entity](https://github.com/ge-high-assurance/RACK/commit/b85a66b005f4105ac5195cfd2cefec475f9e1f21)
+
+> - [Change CONFIDENCE_ASSESSMENT from a THING to an ENTITY.](https://github.com/ge-high-assurance/RACK/commit/75b4e0ca796dd3f96f0dc8a15865db9e788304c1)<br/>
+
+- Class http://arcos.rack/CONFIDENCE#CONFIDENCE_ASSESSMENT used to be a type of http://arcos.rack/CONFIDENCE#THING, is now a type of http://arcos.rack/CONFIDENCE#ENTITY.
+
 [Merge pull request #693 from ge-high-assurance/SW-HW-component](https://github.com/ge-high-assurance/RACK/commit/5c7920fe44a3a60c76fefddd2b88cd27851f37ed)
 
 > - [Altered HARDWARE and SOFTWARE for uniformity](https://github.com/ge-high-assurance/RACK/commit/03eb1988eb01a5c340aea17ca535a5de9380d617)<br/>
