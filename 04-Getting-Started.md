@@ -2,42 +2,57 @@
 <!-- markdownlint-disable line-length -->
 
 This page walks you through how to get started with RiB running as an
-instance in a Linux container on your local machine, using the provided Turnstile example data.
+instance on your local machine in a Linux container or virtual
+machine, using the provided Turnstile example data.
 
 ## Loading data into RACK _(NEW!)_
+
 The easiest way to load data is via the RACK UI:
-* ``http://localhost:8050`` if using Docker
-* ``http://the IP address:8050`` if using VirtualBox
+
+* <http://localhost:8050>
 
 The RACK UI provides a button to load the Turnstile example data.
 
-The legacy process for setting up a local Python environment to launch the command line interface and load packages from disk is no longer needed, but still documented below.  See [Loading with local python](#Loading-with-local-python).
+The legacy process for setting up a local Python environment to launch
+the command line interface and load packages from disk is no longer
+needed, but still documented below.  See [Loading with local
+python](#Loading-with-local-python).
 
 ## RiB's Graphical Interface (SPARQLgraph)
 
-RiB also comes with a graphical user interface called SPARQLgraph, which can be accessed from the RiB Welcome page at:
+You can access the RiB Welcome page at:
 
-* ``http://localhost:8080`` if using Docker
-* ``http://the IP address:8080`` if using VirtualBox
+* <http://localhost:8080>
 
-The Welcome page identifies the RACK Release
-version and release notes, lists RACK services, and provide links to
-RACK User Guide and Documentation.
+RiB also comes with a graphical user interface called SPARQLgraph,
+which you can access from the Welcome page or directly through this
+link:
+
+* <http://localhost:8080>
+
+The Welcome page identifies the RACK Release version and release
+notes, lists RACK services, and provide links to RACK User Guide and
+Documentation:
 
 ![SPARQLgraph-welcomepage.png](images/SPARQLgraph-welcomepage.png)
 
 From the Welcome page, click on the link **SPARQLgraph** to bring up
-the below. The left hand side is the ontology model pane and the
+the below image. The left hand side is the ontology model pane and the
 larger pane to the right is the main canvas for building nodegroups.
 
 ![SPARQLgraph-main.png](images/SPARQLgraph-main.png)
 
-> Here's a quick summary of terms you'll want to understand about SPARQLgraph:
->
-> * it works on top of a semantic triplestore. In this installation we use [Apache Fuskeki Server](https://jena.apache.org/documentation/fuseki2/fuseki-main.html).
-> * it manages "connections" to the triplestore, which include at least one graph that holds the ontology model and one that holds data
-> * it manages queries (SELECT, INSERT, and others) through a construct called "nodegroups", which are displayed graphically on the main canvas
-> * nodegroups can be stored in the nodegroup store or as json files
+Here's a quick summary of terms you'll want to understand about SPARQLgraph:
+
+* It works on top of a semantic triplestore. In this installation we
+  use the [Apache Fuskeki
+  Server](https://jena.apache.org/documentation/fuseki2/fuseki-main.html).
+* It manages "connections" to the triplestore, which include at least
+  one graph that holds the ontology model and one that holds data.
+* It manages queries (SELECT, INSERT, and others) through a construct
+  called "nodegroups", which are displayed graphically on the main
+  canvas.
+* Nodegroups can be stored in the nodegroup store or as json files.
 
 ## Create and Save a New Connection
 
@@ -141,10 +156,14 @@ TC-1-3    HLR-1  H-1.2   H-1
 TC-1-4    HLR-1  H-1.2   H-1
 ...
 ```
+
 # Loading with local Python
 
-Optionally, instead of using the new **RACK UI** (above), you can use the original process of setting up a local Python environment described below.
-To get started, _**install the command-line interface (RACK CLI)**_ following the instructions [here](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI#install-dependencies). 
+Optionally, instead of using the new **RACK UI** (above), you can use
+the original process of setting up a local Python environment
+described below.  To get started, _**install the command-line
+interface (RACK CLI)**_ following the instructions
+[here](https://github.com/ge-high-assurance/RACK/wiki/RACK-CLI#install-dependencies).
 
 ## Initialize RiB for the Turnstile Example
 

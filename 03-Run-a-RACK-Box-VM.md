@@ -24,8 +24,11 @@ If you have a Window 10 computer, there is a chance your computer may
 be running under Microsoft's Hyper-V hypervisor.  Installing Docker
 Desktop on Windows 10, for example, will enable the Hyper-V hypervisor
 automatically.  If Hyper-V is running already and you are using a
-version of VirtualBox older than 6.1.16, you will get an error message
-when you try to start your RACK box:
+version of VirtualBox that is 6.1.16 or newer, you should have no
+problem running both Docker Desktop and VirtualBox together under the
+Hyper-V hypervisor.  However, if your version of VirtualBox is older
+than 6.1.16, you will get an error message when you try to start your
+RACK box:
 
 ```text
 Failed to open a session for the virtual machine rack-box-v11.
@@ -33,14 +36,15 @@ VMMR0_DO_NEM_INIT_VM failed: VERR_NEM_MISSING_KERNEL_API (VERR_NEM_MISSING_KERNE
 VT-x is not available (VERR_VMX_NO_VMX).
 ```
 
-If you can't or don't want to use the latest version of VirtualBox,
-you can run a Windows PowerShell command with Administrator privilege
-that will turn off the Hyper-V hypervisor at the next reboot.  Once
-you run that command and reboot your computer, you'll be able to start
-your RACK box without getting the VT-x error.  I'll also give you
-another Windows Powershell command to run as Administrator when you
-want to switch back to Docker.  After another reboot, Docker will work
-again although VirtualBox will have a VT-x error again.
+If you can't or don't want to update your VirtualBox to the latest
+version, you can run a Windows PowerShell command with Administrator
+privilege which will turn off the Hyper-V hypervisor at the next
+reboot.  Once you run that command and reboot your computer, you'll be
+able to start your RACK box without getting the VT-x error.  I'll also
+give you another Windows Powershell command to run as Administrator
+when you want to switch back to Docker.  After another reboot, Docker
+will start working again although VirtualBox will have a VT-x error
+again.
 
 1. Open the Start Menu, expand the Windows PowerShell menu, right
    click on the Windows Powershell command, and select Run as
@@ -156,47 +160,27 @@ following steps:
 4. Keep clicking through the wizard to the end and let VirtualBox
    import the rack-box virtual machine.
 
-## Step 3: Change your RACK box's network adapter
+## Step 3. Start your RACK box
 
 Once the import is complete, you will find the imported virtual
 machine with the name "rack-box-v11" in VirtualBox's list of virtual
 machines.  Click on the virtual machine's name to select it and then
-click on "Settings" to change the VM's network adapter's setting from
-NAT to Bridged.  If you keep using the NAT adapter, you will not be
-able to view the RACK box's welcome page in your browser.
+click on "Start" to start the virtual machine.  "Start" will pop up a
+new window and show you the virtual machine's console output while it
+is running (you will see all the boot and log messages in real time).
 
-Change the first network adapter from NAT to Bridged and bind
-whichever one of your existing network adapters you are currently
-using to the bridged network adapter.  Close
-the Settings window to save the change.
+## Step 4. Visit your RACK box's welcome page
 
-1. Open the VM's Settings.
-2. Click on Network.
-3. Change the first network adapter from NAT to Bridged.
-4. Bind one of your existing network adapters to the bridged network
-   adapter.
-5. Save and close Settings.
+Visit <http://localhost:8080> or type "localhost:8080" in your web
+browser's address bar, hit Enter, and you should see your RACK box's
+welcome page appear in your browser.  The welcome page will tell you
+some things you can do with your RACK box.
 
-## Step 4. Start your RACK box
-
-In the VirtualBox window, click on "Start" to start the virtual
-machine running.  "Start" will pop up a new window and show you the
-virtual machine's console output while it is running (you will see all
-the boot and log messages in real time).
-
-## Step 5. Visit your RACK box's welcome page
-
-You will need to know which IP address the virtual machine is using
-after it starts up.  If you can't find the IP address any other way,
-you can use the VM window to log into the VM and print the IP address:
-
-1. Click in the VM's window.
-2. Type "ubuntu" at the username prompt.
-3. Type "ubuntu" at the password prompt.
-4. Type "ip a" at the shell prompt.
-5. Look for the IP address in the second adapter.
-
-Type that IP address in your web browser's address bar, hit Enter, and
-you should see your RACK box's welcome page appear in your browser.
-The welcome page will tell you some things you can do with your RACK
-box.
+Our virtual machine uses a NAT adapter and tells VirtualBox to forward
+several port numbers from your local machine to the RACK box to ensure
+that you will see no difference between running a RACK box in a Linux
+container with Docker and running a RACK box in a virtual machine with
+VirtualBox.  However, even if your local machine has both Docker and
+VirtualBox installed, you can run only one RACK box on your local
+machine at a time.  You cannot run a RACK box with Docker and another
+RACK box with VirtualBox at the same time.

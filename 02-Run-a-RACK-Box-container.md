@@ -74,7 +74,7 @@ Now you are ready to start your RACK box.  Type the following command
 to run your RACK box on your computer:
 
 ```shell
-docker run --detach -p 8080:80 -p 12050-12092:12050-12092 -p 3030:3030 -p 8050:8050 gehighassurance/rack-box:v11
+docker run --detach -p 3030:3030 -p 8050:8050 -p 8080:80 -p 12050-12091:12050-12091 gehighassurance/rack-box:v11
 ```
 
 You can troubleshoot some problems by monitoring your RACK box's logs.
@@ -112,7 +112,7 @@ rerun your rack-box image using the additional argument `-e
 WEB_HOST=192.168.1.151`:
 
 ```shell
-docker run --detach -p 8080:80 -p 12050-12092:12050-12092 -p 3030:3030 -e WEB_HOST=192.168.1.151 gehighassurance/rack-box:v11
+docker run --detach -p 3030:3030 -p 8050:8050 -p 8080:80 -p 12050-12091:12050-12091 -e WEB_HOST=192.168.1.151 gehighassurance/rack-box:v11
 ```
 
 Now other computers should be able to visit your RACK box's welcome

@@ -37,7 +37,7 @@ This recipe recommends how test procedure, test steps, and tests are modeled. Th
 
 ![ReviewModel](images/cookbook/recipe-testing.png)
 
-Test records logs test steps, while test results confirms tests. This is how the two sides link. 
+Test records logs test steps, while test results confirms tests. This is how the two sides link.
 
 ![ReviewModel](images/cookbook/recipe-testing2.png)
 
@@ -65,7 +65,7 @@ Click here to download [Recipe 3](recipeNodegroups/recipe03-requirements.json).
 
 ### Recipe 4 - Structural Coverage Analysis
 
-This recipe recommends how to structure evidence about structural coverage analysis. The structural coverage ANALYSIS _used_ an executable object FILE and a TEST_PROCEDURE. The ANALYSIS is _runBy_ a test engineer and was _analyzedWith_ a structural analysis tool. The ANALYSIS_OUTPUT _wasGeneratedBy_ the ANALYSIS. The sturctural coverage analysis is on a source code file, which is specified in the  _analyzes_ relation of ANALYSIS_OUTPUT. 
+This recipe recommends how to structure evidence about structural coverage analysis. The structural coverage ANALYSIS _used_ an executable object FILE and a TEST\_PROCEDURE. The ANALYSIS is _runBy_ a test engineer and was _analyzedWith_ a structural analysis tool. The ANALYSIS\_OUTPUT _wasGeneratedBy_ the ANALYSIS. The sturctural coverage analysis is on a source code file, which is specified in the  _analyzes_ relation of ANALYSIS\_OUTPUT.
 
 ![ReviewModel](images/cookbook/recipe-structural-coverage.png)
 
