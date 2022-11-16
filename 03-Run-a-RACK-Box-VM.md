@@ -131,11 +131,11 @@ split zip files.
 
 </details>
 
-## Step 3: Download a rack-box virtual machine
+## Step 3: Download a RACK box virtual machine
 
-To get a rack-box virtual machine, you will need to download two or
-three split zip files: rack-box-virtualbox-v11.zip00,
-rack-box-virtualbox-v11.zip01, and rack-box-virtualbox-v11.zip02
+To get a RACK box virtual machine, you will need to download two or
+more split zip files: rack-box-virtualbox-v11.zipaa,
+rack-box-virtualbox-v11.zipab, and rack-box-virtualbox-v11.zipac
 (if it exists).  You will need to concatenate the split zip files back
 together into an unsplit zip file, then run unzip to unpack the
 rack-box virtual machine:
