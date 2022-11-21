@@ -134,19 +134,20 @@ split zip files.
 ## Step 3: Download a RACK box virtual machine
 
 To get a RACK box virtual machine, you will need to download two or
-more split zip files: rack-box-virtualbox-v11.zipaa,
-rack-box-virtualbox-v11.zipab, and rack-box-virtualbox-v11.zipac
-(if it exists).  You will need to concatenate the split zip files back
-together into an unsplit zip file, then run unzip to unpack the
-rack-box virtual machine:
+more split zip files: rack-box-v11.zipaa, rack-box-v11.zipab, and
+rack-box-v11.zipac (if it exists).  You will need to concatenate the
+split zip files back together into an unsplit zip file, then run unzip
+to unpack the rack-box virtual machine:
 
 ```shell
-$ cat rack-box-virtualbox-v11.zip?? > rack-box-virtualbox-v11.zip
-$ unzip rack-box-virtualbox-v11.zip
-Archive:  rack-box-virtualbox-v11.zip
-   creating: rack-box-virtualbox-v11/
-  inflating: rack-box-virtualbox-v11/rack-box-v11-disk001.vmdk
-  inflating: rack-box-virtualbox-v11/rack-box-v11.ovf
+$ cat rack-box-v11.zip?? > rack-box-v11.zip
+$ rm rack-box-v11.zip??
+$ unzip rack-box-v11.zip
+Archive:  rack-box-v11.zip
+   creating: rack-box-v11/
+  inflating: rack-box-v11/rack-box-v11-disk001.vmdk
+  inflating: rack-box-v11/rack-box-v11-disk002.vmdk
+  inflating: rack-box-v11/rack-box-v11.ovf
 ```
 
 To import the rack-box virtual machine into VirtualBox, perform the
@@ -154,11 +155,12 @@ following steps:
 
 1. Start VirtualBox.
 2. Click "Import" to start importing the RACK box.
-3. Tell the import wizard where to find the unzipped
-   rack-box-virtualbox-v11 folder and tell it to open the ".ovf" file
-   in that folder.
-4. Keep clicking through the wizard to the end and let VirtualBox
+3. Tell the import wizard where to find the unzipped rack-box-v11
+   folder and tell it to open the ".ovf" file in that folder.
+4. Keep clicking through the wizard to the end to let VirtualBox
    import the rack-box virtual machine.
+5. Once the import succeeds, you can remove the unzipped rack-box-v11
+   folder and the zip file to save disk space.
 
 ## Step 3. Start your RACK box
 
@@ -167,7 +169,7 @@ machine with the name "rack-box-v11" in VirtualBox's list of virtual
 machines.  Click on the virtual machine's name to select it and then
 click on "Start" to start the virtual machine.  "Start" will pop up a
 new window and show you the virtual machine's console output while it
-is running (you will see all the boot and log messages in real time).
+is running (you will see all the boot messages in real time).
 
 ## Step 4. Visit your RACK box's welcome page
 
@@ -180,7 +182,7 @@ Our virtual machine uses a NAT adapter and tells VirtualBox to forward
 several port numbers from your local machine to the RACK box to ensure
 that you will see no difference between running a RACK box in a Linux
 container with Docker and running a RACK box in a virtual machine with
-VirtualBox.  However, even if your local machine has both Docker and
-VirtualBox installed, you can run only one RACK box on your local
-machine at a time.  You cannot run a RACK box with Docker and another
-RACK box with VirtualBox at the same time.
+VirtualBox.  However, you can run only one RACK box on your local
+machine at a time even if your local machine has both Docker and
+VirtualBox installed.  You cannot run one RACK box with Docker and
+another RACK box with VirtualBox at the same time.
