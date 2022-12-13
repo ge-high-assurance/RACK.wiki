@@ -33,8 +33,8 @@ If you do see these resource settings, make the following changes:
 
 1. Increase the number of CPUs to 4 if you have enough CPUs (2 may be
    enough if you don't have many CPUs).
-2. Increase the amount of Memory to 4.00 GB (or more if you have
-   plenty of RAM).
+2. Increase the amount of Memory to 20 GB (16 GB may be enough if you
+   don't have much RAM).
 3. Click the Apply & Restart button to restart Docker with the new
    resource settings.
 
