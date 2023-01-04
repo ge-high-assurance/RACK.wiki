@@ -1,9 +1,9 @@
 <!-- markdownlint-disable blanks-around-headings -->
 <!-- markdownlint-disable single-title -->
-# [Welcome](Home#welcome-to-the-rack-project)
-# [Installation Instructions](Home#Installation-Instructions)
-# [Getting Started](Home#Getting-Started)
-# [APIs and Tools](Home#apis-and-tools)
-# [Preparing your own data](Home#preparing-your-own-data)
-# [Data Model](Home#data-model)
-# [Open questions](Home#open-questions)
+# [Welcome](wiki#welcome-to-the-rack-project)
+# [Installation Instructions](wiki#Installation-Instructions)
+# [Getting Started](wiki#Getting-Started)
+# [APIs and Tools](wiki#apis-and-tools)
+# [Preparing your own data](wiki#preparing-your-own-data)
+# [Data Model](wiki#data-model)
+# [Open questions](wiki#open-questions)
