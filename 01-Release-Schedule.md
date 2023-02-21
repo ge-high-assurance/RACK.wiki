@@ -7,6 +7,7 @@ Below are target dates for major RACK releases during Phase 2 of
 ARCOS.  See also RACK [release
 notes](https://github.com/ge-high-assurance/RACK/releases).
 
+- v12.0 - March 6, 2023 (to align with end of phase)
 - v11.0 - October 10, 2022 (to align with Final Assessment)
 - v10.2 - May 9, 2022 (to distinguish hw/sw components, update Boeing & SRI overlays)
 - v10.1 - April 11, 2022 (to fix import.yaml for SRI-SS.owl, add CWE instances & RTX overlay)
