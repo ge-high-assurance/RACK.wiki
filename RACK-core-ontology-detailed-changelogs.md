@@ -12,6 +12,143 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 
 ---
 
+# Changes for [v12.0](https://github.com/ge-high-assurance/RACK/tree/v12.0)
+
+[Merge branch 'master' of https://github.com/ge-high-assurance/RACK](https://github.com/ge-high-assurance/RACK/commit/96c4d5d8672bbb8e8b5ff44ea928638092f91b82)
+
+> - [Modify core ontology to require an identifier for all THINGs.](https://github.com/ge-high-assurance/RACK/commit/d4b004fabd9156374ec75bf6c115922a65c8007a)<br/>
+> - [Merge branch 'master' into identifier_required](https://github.com/ge-high-assurance/RACK/commit/582794128f45a466a849a543beeab15db058954c)<br/>
+> - [repair previous bad merge](https://github.com/ge-high-assurance/RACK/commit/eb2d0fcdbf8acb06b0fd10e78d42a08b389c5cc8)<br/>
+> - [Merge pull request #834 from ge-high-assurance/identifier_required](https://github.com/ge-high-assurance/RACK/commit/b012e899115e959efa16321e4c42e5c1e8729cc4)<br/>
+
+- Minor change
+
+[Merge branch 'master' of https://github.com/ge-high-assurance/RACK](https://github.com/ge-high-assurance/RACK/commit/8a01ff1b53e0b4979f0120a362b8fd3776a6586c)
+
+> - [Use the latest EntityResolution.sadl from SemTK and update RESOLUTIONS.sadl to match](https://github.com/ge-high-assurance/RACK/commit/a0a001c8b33287453f7473810ab61730dea8f877)<br/>
+
+- Alias entityResolution changed to EntityResolution
+
+[Merge branch 'master' of github.com:ge-high-assurance/RACK](https://github.com/ge-high-assurance/RACK/commit/096749fb6a984d801d9ace5ccf5ec269de390a66)
+
+> - [rebase EntityResolution Branch to latest master (#809)](https://github.com/ge-high-assurance/RACK/commit/90ef0c8267ee0d26c6ba90eb57a035faab7f5673)<br/>
+> - [adding RESOLUTIONS.sadl for performing entity resolutions](https://github.com/ge-high-assurance/RACK/commit/594e045d6f4f88b152b30c1bd9406d7ce7172ec2)<br/>
+> - [created a new NODE property to have the dataInsertedBy property, this allows the SAME_AS to have a dataInsertedBy property without having to have an identifier.](https://github.com/ge-high-assurance/RACK/commit/de95bfdec3fd3f22baec8e8ff5a348b091829c90)<br/>
+> - [Changed RESOLUTIONS to subclass and sub-property off of EntityResolution:SameAs (copied in from SemTK). Note mulitple super-classes of SAME_AS. This triggers SemTK to know how to do entity resolution](https://github.com/ge-high-assurance/RACK/commit/f67a105b30953b65b89054ee91d534082059f9c2)<br/>
+> - [adding RESOLUTIONS.sadl for performing entity resolutions](https://github.com/ge-high-assurance/RACK/commit/00e6efad377e876142be6da2d37946495303d0c2)<br/>
+> - [created a new NODE property to have the dataInsertedBy property, this allows the SAME_AS to have a dataInsertedBy property without having to have an identifier.](https://github.com/ge-high-assurance/RACK/commit/247fe7522dc999aff8957723fbbb24fc817db976)<br/>
+> - [Changed RESOLUTIONS to subclass and sub-property off of EntityResolution:SameAs (copied in from SemTK). Note mulitple super-classes of SAME_AS. This triggers SemTK to know how to do entity resolution](https://github.com/ge-high-assurance/RACK/commit/a14c53dab7e858e217aa42abaac19af1ab8b2274)<br/>
+> - [corrected import/namespace](https://github.com/ge-high-assurance/RACK/commit/e61aadac5e1e26c31a46cf68acd0e64c56e05841)<br/>
+> - [adding RESOLUTIONS.sadl for performing entity resolutions](https://github.com/ge-high-assurance/RACK/commit/76969bb09c51554668028bbcfe8f5f0dc7c9cd9e)<br/>
+> - [corrected path](https://github.com/ge-high-assurance/RACK/commit/2618bd0b1e53180edbb33671f1e1f82d408ce116)<br/>
+> - [Merge pull request #848 from ge-high-assurance/EntityResolution](https://github.com/ge-high-assurance/RACK/commit/70b2b79a6a9034eef505facb2882ca692f83d60e)<br/>
+
+- Class http://arcos.rack/PROV-S#NODE was created.
+- Class http://arcos.rack/PROV-S#THING is now a type of http://arcos.rack/PROV-S#NODE.
+- Class http://arcos.rack/RESOLUTIONS#SAME_AS is now a type of http://arcos.rack/PROV-S#NODE.
+- Property http://arcos.rack/RESOLUTIONS#primary was created.
+- Property http://arcos.rack/RESOLUTIONS#secondary was created.
+- Class http://arcos.rack/RESOLUTIONS#SAME_AS is now a type of http://research.ge.com/semtkEntityResolution#SameAs.
+- Property http://arcos.rack/RESOLUTIONS#primary is now a type of http://research.ge.com/semtkEntityResolution#target.
+- Property http://arcos.rack/RESOLUTIONS#secondary is now a type of http://research.ge.com/semtkEntityResolution#duplicate.
+
+[Initial claims ontology (#804)](https://github.com/ge-high-assurance/RACK/commit/eb2f51ed862f33d2a56bbd6d43af27d9524912c9)
+
+- Class http://arcos.rack/CLAIM#CLAIM was created.
+- Class http://arcos.rack/CLAIM#CLAIM is now a type of http://arcos.rack/PROV-S#ENTITY.
+- Property http://arcos.rack/CLAIM#addresses was created.
+- Restricted range of `http://arcos.rack/CLAIM#CLAIM`'s `http://arcos.rack/CLAIM#addresses` to `only values of type http://arcos.rack/PROV-S#ENTITY`.
+- Property http://arcos.rack/CLAIM#declares was created.
+- Restricted range of `http://arcos.rack/CLAIM#CLAIM`'s `http://arcos.rack/CLAIM#declares` to `only values of type http://arcos.rack/PROCESS#PROPERTY`.
+- Property http://arcos.rack/CLAIM#appliesWhen was created.
+- Restricted range of `http://arcos.rack/CLAIM#CLAIM`'s `http://arcos.rack/CLAIM#appliesWhen` to `only values of type http://arcos.rack/CLAIM#ENVIRONMENT_RANGE`.
+- Property http://arcos.rack/CLAIM#usesTheory was created.
+- Restricted range of `http://arcos.rack/CLAIM#CLAIM`'s `http://arcos.rack/CLAIM#usesTheory` to `only values of type http://arcos.rack/CLAIM#THEORY`.
+- Property http://arcos.rack/CLAIM#partiallySupports was created.
+- Restricted range of `http://arcos.rack/CLAIM#CLAIM`'s `http://arcos.rack/CLAIM#partiallySupports` to `only values of type http://arcos.rack/CLAIM#OBJECTIVE`.
+- Class http://arcos.rack/CLAIM#THEORY was created.
+- Class http://arcos.rack/CLAIM#THEORY is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/CLAIM#PROPERTY_RESULT was created.
+- Class http://arcos.rack/CLAIM#THEORY is now a type of http://arcos.rack/PROV-S#ENTITY.
+- Property http://arcos.rack/CLAIM#demonstrates was created.
+- Restricted range of `http://arcos.rack/CLAIM#CLAIM`'s `http://arcos.rack/CLAIM#demonstrates` to `only values of type http://arcos.rack/CLAIM#PROPERTY`.
+- Property http://arcos.rack/CLAIM#demonstrates (ranging over http://arcos.rack/CLAIM#CLAIM) changed cardinality to single value.
+- Property http://arcos.rack/CLAIM#supportedBy was created.
+- Restricted range of `http://arcos.rack/CLAIM#CLAIM`'s `http://arcos.rack/CLAIM#supportedBy` to `only values of type http://arcos.rack/PROV-S#ENTITY`.
+- Class http://arcos.rack/CLAIM#COVERAGE_PROPERTY_RESULT was created.
+- Class http://arcos.rack/CLAIM#COVERAGE_PROPERTY_RESULT is now a type of http://arcos.rack/CLAIM#PROPERTY_RESULT.
+- Property http://arcos.rack/CLAIM#coverageResult was created.
+- Restricted range of `http://arcos.rack/CLAIM#COVERAGE_PROPERTY_RESULT`'s `http://arcos.rack/CLAIM#coverageResultdemonstrates` to `only values of type http://arcos.rack/CLAIM#PROPERTY`.
+- Property http://arcos.rack/CLAIM#coverageResult (ranging over http://arcos.rack/CLAIM#COVERAGE_PROPERTY_RESULT) changed cardinality to single value.
+- Class http://arcos.rack/CLAIM#SUPPORTED_PROPERTY_RESULT was created.
+- Class http://arcos.rack/CLAIM#SUPPORTED_PROPERTY_RESULT is now a type of http://arcos.rack/CLAIM#PROPERTY_RESULT.
+- Property http://arcos.rack/CLAIM#supportLevel was created.
+- Restricted range of `http://arcos.rack/CLAIM#SUPPORTED_PROPERTY_RESULT`'s `http://arcos.rack/CLAIM#supportLevel` to `only values of type http://arcos.rack/CLAIM#SUPPORT_LEVEL`.
+- Property http://arcos.rack/CLAIM#supportLevel (ranging over http://arcos.rack/CLAIM#SUPPORTED_PROPERTY_RESULT) changed cardinality to single value.
+- Class http://arcos.rack/CLAIM#SUPPORT_LEVEL was created.
+- Class http://arcos.rack/CLAIM#SUPPORT_LEVEL is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/CLAIM#ROBUSTNESS_PROPERTY_RESULT was created.
+- Class http://arcos.rack/CLAIM#ROBUSTNESS_PROPERTY_RESULT is now a type of http://arcos.rack/CLAIM#PROPERTY_RESULT.
+- Property http://arcos.rack/CLAIM#robustness was created.
+- Restricted range of `http://arcos.rack/CLAIM#ROBUSTNESS_PROPERTY_RESULT`'s `http://arcos.rack/CLAIM#robustness` to `only values of type http://www.w3.org/2001/XMLSchema#double`.
+- Property http://arcos.rack/CLAIM#robustness (ranging over http://arcos.rack/CLAIM#ROBUSTNESS_PROPERTY_RESULT) changed cardinality to single value.
+- Class http://arcos.rack/CLAIM#BOOLEAN_PROPERTY_RESULT was created.
+- Class http://arcos.rack/CLAIM#BOOLEAN_PROPERTY_RESULT is now a type of http://arcos.rack/CLAIM#PROPERTY_RESULT.
+- Property http://arcos.rack/CLAIM#booleanResult was created.
+- Restricted range of `http://arcos.rack/CLAIM#BOOLEAN_PROPERTY_RESULT`'s `http://arcos.rack/CLAIM#booleanResult` to `only values of type http://www.w3.org/2001/XMLSchema#boolean`.
+- Property http://arcos.rack/CLAIM#booleanResult (ranging over http://arcos.rack/CLAIM#BOOLEAN_PROPERTY_RESULT) changed cardinality to single value.
+- Class http://arcos.rack/CLAIM#REAL_PROPERTY_RESULT was created.
+- Class http://arcos.rack/CLAIM#REAL_PROPERTY_RESULT is now a type of http://arcos.rack/CLAIM#PROPERTY_RESULT.
+- Property http://arcos.rack/CLAIM#realResult was created.
+- Restricted range of `http://arcos.rack/CLAIM#REAL_PROPERTY_RESULT`'s `http://arcos.rack/CLAIM#realResult` to `only values of type http://www.w3.org/2001/XMLSchema#boolean`.
+- Property http://arcos.rack/CLAIM#realResult (ranging over http://arcos.rack/CLAIM#REAL_PROPERTY_RESULT) changed cardinality to single value.
+- Class http://arcos.rack/CLAIM#DECISION_PROPERTY_RESULT was created.
+- Class http://arcos.rack/CLAIM#DECISION_PROPERTY_RESULT is now a type of http://arcos.rack/CLAIM#PROPERTY_RESULT.
+- Property http://arcos.rack/CLAIM#decisionOutcome was created.
+- Restricted range of `http://arcos.rack/CLAIM#DECISION_PROPERTY_RESULT`'s `http://arcos.rack/CLAIM#decisionOutcome` to `only values of type http://arcos.rack/CLAIM#DECISION_OUTCOME`.
+- Property http://arcos.rack/CLAIM#decisionOutcome (ranging over http://arcos.rack/CLAIM#DECISION_PROPERTY_RESULT) changed cardinality to single value.
+- Class http://arcos.rack/CLAIM#DECISION_PROPERTY_RESULT was created.
+- Class http://arcos.rack/CLAIM#DECISION_PROPERTY_RESULT is now a type of http://arcos.rack/CLAIM#PROPERTY_RESULT.
+- Class http://arcos.rack/CLAIM#TEST_EXECUTION_PROPERTY_RESULT was created.
+- Class http://arcos.rack/CLAIM#TEST_EXECUTION_PROPERTY_RESULT is now a type of http://arcos.rack/CLAIM#PROPERTY_RESULT.
+- Property http://arcos.rack/CLAIM#testExecutionOutcome was created.
+- Restricted range of `http://arcos.rack/CLAIM#TEST_EXECUTION_PROPERTY_RESULT`'s `http://arcos.rack/CLAIM#testExecutionOutcome` to `only values of type http://arcos.rack/CLAIM#TEST_EXECUTION_OUTCOME`.
+- Property http://arcos.rack/CLAIM#testExecutionOutcome (ranging over http://arcos.rack/CLAIM#TEST_EXECUTION_PROPERTY_RESULT) changed cardinality to single value.
+- Class http://arcos.rack/CLAIM#TEST_EXECUTION_OUTCOME was created.
+- Class http://arcos.rack/CLAIM#TEST_EXECUTION_OUTCOME is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/CLAIM#STATIC_ANALYSIS_PROPERTY_RESULT was created.
+- Class http://arcos.rack/CLAIM#STATIC_ANALYSIS_PROPERTY_RESULT is now a type of http://arcos.rack/CLAIM#PROPERTY_RESULT.
+- Property http://arcos.rack/CLAIM#staticAnalysisOutcome was created.
+- Restricted range of `http://arcos.rack/CLAIM#STATIC_ANALYSIS_PROPERTY_RESULT`'s `http://arcos.rack/CLAIM#staticAnalysisOutcome` to `only values of type http://arcos.rack/CLAIM#STATIC_ANALYSIS_OUTCOME`.
+- Property http://arcos.rack/CLAIM#staticAnalysisOutcome (ranging over http://arcos.rack/CLAIM#STATIC_ANALYSIS_PROPERTY_RESULT) changed cardinality to single value.
+- Class http://arcos.rack/CLAIM#STATIC_ANALYSIS_OUTCOME was created.
+- Class http://arcos.rack/CLAIM#STATIC_ANALYSIS_OUTCOME is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/CLAIM#CONCERN_TYPE was created.
+- Class http://arcos.rack/CLAIM#CONCERN_TYPE is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/CLAIM#CONCERN was created.
+- Class http://arcos.rack/CLAIM#CONCERN is now a type of http://arcos.rack/PROV-S#THING.
+- Property http://arcos.rack/CLAIM#questions was created.
+- Restricted range of `http://arcos.rack/CLAIM#CONCERN`'s `http://arcos.rack/CLAIM#questions` to `only values of type http://arcos.rack/CLAIM#CLAIM`.
+- Property http://arcos.rack/CLAIM#concernCategory was created.
+- Restricted range of `http://arcos.rack/CLAIM#CONCERN`'s `http://arcos.rack/CLAIM#concernCategory` to `only values of type http://arcos.rack/CLAIM#CONCERN_TYPE`.
+- Property http://arcos.rack/CLAIM#raisedBy was created.
+- Restricted range of `http://arcos.rack/CLAIM#CONCERN`'s `http://arcos.rack/CLAIM#raisedBy` to `only values of type http://arcos.rack/PROV-S#ENTITY`.
+- Class http://arcos.rack/CLAIM#ENVIRONMENT_FACTOR was created.
+- Class http://arcos.rack/CLAIM#ENVIRONMENT_FACTOR is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/CLAIM#ENVIRONMENT_RANGE was created.
+- Class http://arcos.rack/CLAIM#ENVIRONMENT_RANGE is now a type of http://arcos.rack/PROV-S#THING.
+- Property http://arcos.rack/CLAIM#environmentFactor was created.
+- Restricted range of `http://arcos.rack/CLAIM#ENVIRONMENT_RANGE`'s `http://arcos.rack/CLAIM#environmentFactor` to `only values of type http://arcos.rack/CLAIM#ENVIRONMENT_FACTOR`.
+- Property http://arcos.rack/CLAIM#lowerBound was created.
+- Restricted range of `http://arcos.rack/CLAIM#ENVIRONMENT_RANGE`'s `http://arcos.rack/CLAIM#lowerBound` to `only values of type http://www.w3.org/2001/XMLSchema#double`.
+- Property http://arcos.rack/CLAIM#upperBound was created.
+- Restricted range of `http://arcos.rack/CLAIM#ENVIRONMENT_RANGE`'s `http://arcos.rack/CLAIM#upperBound` to `only values of type http://www.w3.org/2001/XMLSchema#double`.
+- Property http://arcos.rack/PROCESS#partiallySupports was deleted.
+- Property http://arcos.rack/PROCESS#propertyType was created.
+- Restricted range of `http://arcos.rack/CLAIM#PROPERTY`'s `http://arcos.rack/CLAIM#propertyType` to `only values of type http://arcos.rack/PROCESS#PROPERTY_TYPE`.
+- Class http://arcos.rack/CLAIM#PROPERTY_TYPE was created.
+- Class http://arcos.rack/CLAIM#PROPERTY_TYPE is now a type of http://arcos.rack/PROV-S#THING.
+
 # Changes for [v11.0](https://github.com/ge-high-assurance/RACK/tree/v11.0)
 
 [Merge pull request #784 from ge-high-assurance/bdu_props](https://github.com/ge-high-assurance/RACK/commit/16f6fe3e2bb5c8c6fae59b10f400380a76863452)
