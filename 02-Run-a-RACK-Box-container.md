@@ -27,7 +27,7 @@ the system tray and select "Settings".  When the Settings window
 appears, click on Resources and see whether the following resource
 settings appear.  If you don't see these resource settings, it means
 you don't need to change anything; Docker will use all of your
-computer's CPUs and 80% of your computer's RAM if it needs to.
+computer's CPUs and 50% - 80% of your computer's RAM if it needs to.
 
 If you do see these resource settings, make the following changes:
 
@@ -65,7 +65,7 @@ When you know Docker is working, type the following command to
 download a rack-box image to your computer:
 
 ```shell
-docker pull gehighassurance/rack-box:v11
+docker pull gehighassurance/rack-box:v12.0
 ```
 
 ## Step 3: Start your RACK box
@@ -74,7 +74,7 @@ Now you are ready to start your RACK box.  Type the following command
 to run your RACK box on your computer:
 
 ```shell
-docker run --detach -p 3030:3030 -p 8050:8050 -p 8080:80 -p 12050-12091:12050-12091 gehighassurance/rack-box:v11
+docker run --detach -p 3030:3030 -p 8050:8050 -p 8080:80 -p 12050-12091:12050-12091 gehighassurance/rack-box:v12.0
 ```
 
 You can troubleshoot some problems by monitoring your RACK box's logs.
@@ -112,7 +112,7 @@ rerun your rack-box image using the additional argument `-e
 WEB_HOST=192.168.1.151`:
 
 ```shell
-docker run --detach -p 3030:3030 -p 8050:8050 -p 8080:80 -p 12050-12091:12050-12091 -e WEB_HOST=192.168.1.151 gehighassurance/rack-box:v11
+docker run --detach -p 3030:3030 -p 8050:8050 -p 8080:80 -p 12050-12091:12050-12091 -e WEB_HOST=192.168.1.151 gehighassurance/rack-box:v12.0
 ```
 
 Now other computers should be able to visit your RACK box's welcome
@@ -127,7 +127,7 @@ SPARQLgraph user interface and call your RACK services.
 
 Please be aware that Linux containers are designed to be shorter-lived
 than virtual machines.  A Linux container image like
-`gehighassurance/rack-box:v11` is immutable and read-only.  When you
+`gehighassurance/rack-box:v12.0` is immutable and read-only.  When you
 type "docker run", you are starting up a new Linux container with a
 brand-new filesystem copied from the rack-box image.  If you upload
 some data to your RACK box which makes some changes to the container's
@@ -153,13 +153,13 @@ you can save your changes to a new immutable rack-box image with a
 `docker commit` command:
 
 ```shell
-docker container commit CONTAINER my-name/rack-box:v11
+docker container commit CONTAINER my-name/rack-box:v12.0
 ```
 
 Replace `CONTAINER` above with your container's name or id in the
 Docker Dashboard and replace `my-name` with any name you want in order
 to give your saved image a different name than
-`gehighassurance/rack-box:v11`.
+`gehighassurance/rack-box:v12.0`.
 
 This command will create a new rack-box image containing all of your
 changes to the original rack-box image.  Then you can run your new
