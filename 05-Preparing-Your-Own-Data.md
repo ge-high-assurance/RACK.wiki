@@ -166,7 +166,7 @@ Here is how to provide dateTime information in a csv data file. Use a value like
 
 Additional resources: <https://github.com/ge-semtk/semtk/wiki/Ingestion-Type-Handling>
 
-# Populating `dataInsertedby`
+# Populating `dataInsertedBy`
 
 `dataInsertedBy` is a property that is on all `ENTITY`s, `ACTIVITY`s, and `AGENT`s (`THING`s within the ontology).  It is intended for the capturing of how the item was collected for insertion into RACK.  This differs from the the more standard relationship to `ACTIVITY`s as it not related to the create of the data, rather to the collecting of the data.
 
