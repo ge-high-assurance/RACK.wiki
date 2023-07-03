@@ -33,7 +33,9 @@ is loaded into RACK:
 
     See <https://github.com/ge-high-assurance/RACK/tree/master/assist#assist-dv----data-verification> and <https://github.com/ge-high-assurance/RACK/tree/master/assist/bin#command-line-usage> for more information.
 
-* SemTK `ingest` performs verifications against both the model and nodegroup ingestion rules.
+* SemTK ingestion performs verifications against both the model and nodegroup ingestion rules. Checks data types and qualified cardinality.
+
+* SemTK cardinality checker - checks cardinality counts: [reports/section/cardinality wiki](https://github.com/ge-semtk/semtk/wiki/Reports#Section-Cardinality)
 
 ## Which methodology to use
 
@@ -43,7 +45,7 @@ The `check` tool verifications can be run at any time on either local
 OWL files or a live RACK database to perform verification on the
 existing data.
 
-There are significant overlaps between the two methods: many issues will be detected by either method (see the table below).  The SemTK verification is explicitly defined and estensible via creation of another nodegroup query (via the SemTK UI).  The `check` verification provides both  automatic and explicit verification (by editing the `assist/bin/checks` files).  A common methodology might be for a user exploration process to update or create new query nodegroups, whereas an automated process like CI testing would utilize the `check` tool which does not require any user interaction (and nodegroups created by the SemTK process can be migrated into the `check` process as they are determined to be viable and desireable verification).
+There are significant overlaps between the two methods: many issues will be detected by either method (see the table below).  The SemTK verification is explicitly defined and extensible via creation of another nodegroup query (via the SemTK UI).  The `check` verification provides both  automatic and explicit verification (by editing the `assist/bin/checks` files).  A common methodology might be for a user exploration process to update or create new query nodegroups, whereas an automated process like CI testing would utilize the `check` tool which does not require any user interaction (and nodegroups created by the SemTK process can be migrated into the `check` process as they are determined to be viable and desirable verification).
 
 # Types of Verification
 
@@ -59,7 +61,7 @@ The following is a summary of the various checks currently available:
 | missing notes | check | ✅ | | Each defined item should have a description of that item.  This can be provided via a SADL `note` field or the corresponding CSV column entry. |
 | ontology basis | check | ✅ | | All defined items should have an inheritance from one of the items defined in the `PROV-S` set of base classes.  Items which do not inherit from one of these are likely to be data islands and not integrated properly with the rest of the data. |
 | instance types | check | | ✅ | Verifies that an object isn't declared to be an instance of multiple separate ontology classes.  At present, the RACK ontology does not utilize multiple inheritance (although RDF itself allows this). |
-| cardinality | check | ✅ | ✅ | Verifies that object property relations conform to the cardinality restrictions defined in the ontology (e.g. must be one, must be more than 0, etc.). In RDF/OWL terms, a "Restriction". |
+| cardinality | check, semtk cardinality | ✅ | ✅ | Verifies that object property relations conform to the cardinality restrictions defined in the ontology (e.g. must be one, must be more than 0, etc.). In RDF/OWL terms, a "Restriction". |
 | multiple optional | check | ✅ | ✅ | Verifies that object properties marked as optional are either not specified or specified only once (conceptually a subset of cardinality, but in RDF/OWL terms, a "FunctionalProperty"). |
 | invalid enum value | check, ingest | ✅ | | Specification of a property value that is not one of the valid enumerated set of values. |
 | wrong type | check, ingest | ✅  | | Providing a value of the wrong type, based on the ontology (e.g. specifying a string where an object is needed). |
