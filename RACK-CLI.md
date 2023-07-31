@@ -406,26 +406,28 @@ YAML file.
 ### CLI support
 
 ```text
-usage: rack manifest import [-h] [--clear] [--default-graph] manifest
+usage: rack manifest import [-h] [--clear] [--optimize | --no-optimize]
+                            [--optimize-url OPTIMIZE_URL]
+                            config
 
 positional arguments:
-  manifest         Manifest YAML file
+  config                Manifest YAML file
 
-optional arguments:
-  -h, --help       show this help message and exit
-  --clear          Clear footprint before import
-  --default-graph  Load whole manifest into default graph
+options:
+  -h, --help            show this help message and exit
+  --clear               Clear footprint before import
+  --optimize, --no-optimize
+                        Enable RACK UI optimization when available
+  --optimize-url OPTIMIZE_URL
+                        RACK UI optimization endpoint (e.g.
+                        http://localhost:8050/optimize)
 ```
 
-Manifests can be loaded using `rack manifest import`.
+Ingestion packages can be loaded using `rack manifest import`.
 
-To clear all graphs mentioned in the `footprint` use `--clear`. For example:
-`rack manifest import --clear my-manifest.yaml`
-
-Fuseki happens to run faster when data is stored in the *default graph*.
-To load a complete ingestion manifest into the default graph use
-`--default-graph`. For example:
-`rack manifest import --default-graph my-manifest.yaml`
+To clear all graphs mentioned in the `footprint` use `--clear` while
+loading the next package. For example:
+`rack manifest import --clear package.zip`
 
 ## Hacking
 
