@@ -76,7 +76,7 @@ steps:
 
 ## Data Model
 
-Data Model files are provided in owl formats. Generation of the owl files is outside the scope of this article, but typically the owl files are created through the use of another tool such as [RITE](https://github.com/ge-high-assurance/RITE or [SADL](https://github.com/SemanticApplicationDesignLanguage/sadl). The import.yaml file should lists the data model files to be loaded into RACK.
+Data Model files are provided in owl formats. Generation of the owl files is outside the scope of this article, but typically the owl files are created through the use of another tool such as [RITE](https://github.com/ge-high-assurance/RITE) or [SADL](https://github.com/SemanticApplicationDesignLanguage/sadl). The import.yaml file should lists the data model files to be loaded into RACK.
 
 Example.zip/OwlModels/import.yaml contents:
 
