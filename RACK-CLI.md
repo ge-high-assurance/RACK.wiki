@@ -459,18 +459,3 @@ To clear all graphs mentioned in the `footprint` use `--clear`. For example:
 ## Hacking
 
 See [dev/README.md](https://github.com/ge-high-assurance/RACK/tree/master/cli/dev).
-
-<!--
-Don't copy below to wiki; wiki already has copyright in _Footer.md
--->
-
----
-Copyright (c) 2021-2022, Galois, Inc.
-
-All Rights Reserved
-
-This material is based upon work supported by the Defense Advanced Research Projects Agency (DARPA) under Contract No. FA8750-20-C-0203.
-
-Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the Defense Advanced Research Projects Agency (DARPA).
-
-Distribution Statement "A" (Approved for Public Release, Distribution Unlimited)
