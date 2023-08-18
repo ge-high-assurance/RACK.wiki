@@ -46,7 +46,7 @@ python3 setup.py install
 If running on Windows, [GitBash](https://gitforwindows.org/) can be used with the following commands.
 
 ```shell
-virtualenv venv
+python -m venv venv
 source venv/Scripts/activate
 pip install --force -r requirements.txt
 python setup.py install
@@ -335,7 +335,7 @@ The script can automate loading a directory full of nodegroups
 indexed by a `store_data.csv` file.
 
 ```shell
-(venv) $ rack nodegroups import ../nodegroups/ingestion/arcos.rack
+(venv) $ rack nodegroups import ../RACK-Ontology/nodegroups
 Storing nodegroups...                                       OK
 ```
 
@@ -367,7 +367,7 @@ Ingest-SoftwareComponentTestResult           Node group to ingest Sof[...]
 
 ## Ingestion Packages (manifest)
 
-The bulk ingestion of multiple models, nodegrounds, and data can be
+The bulk ingestion of multiple models, nodegroups, and data can be
 automated using a manifest file.
 
 ```yaml
@@ -382,6 +382,9 @@ steps:
   - manifest: another.yaml
   - model: model-manifest.yaml
   - data: data-manifest.yaml
+  - copygraph:
+      from-graph: 'http://rack001/data'
+      to-graph:   'uri://DefaultGraph'
 ```
 
 The `name` and `description` fields are informational and are used to
@@ -394,16 +397,41 @@ using the `--clear` flag.
 
 The `steps` section is required. It describes the sequential process
 of loading this ingestion package. This section must be a list of singleton
-maps. Each map should have exactly one key describing which kind of
-data should be imported. These keys will point to the same kind of
-file as you'd use loading this kind of data individually. For example
-a `data` section uses the same configuration file as `rack data import`
-and a `model` section uses the same configuration file as `rack model import`.
+maps. There are currently 4 kinds of step you can use in a manifest:
+
+- `manifest` steps take a relative path argument and recursively
+  import that manifest file.
+- `model` steps take a relative path argument and invoke
+  `rack model import` on that file.
+- `nodegroups` steps take a relative path argument and invoke
+  `rack nodegroups import` on that directory.
+- `data` steps take a relative path argument and invoke
+  `rack data import` on that directory.
+- `copygraph` steps take a dictionary specifying a `from-graph` URI
+  and a `to-graph` URI and perform a merge copying triples from the
+  from graph into the to graph.
 
 All file paths are resolved relative to the location of the manifest
 YAML file.
 
 ### CLI support
+
+```text
+usage: rack manifest build [-h] config zipfile
+
+positional arguments:
+  config      Manifest YAML file
+  zipfile     Ingestion package output file
+
+options:
+  -h, --help  show this help message and exit
+```
+
+Ingestion packages can be created using the CLI by providing a manifest
+file and a target package name.
+
+For example: `rack manifest build manifest.yaml package-v1` will produce
+a package called `package-v1.zip`.
 
 ```text
 usage: rack manifest import [-h] [--clear] [--optimize | --no-optimize]
@@ -425,10 +453,24 @@ options:
 
 Ingestion packages can be loaded using `rack manifest import`.
 
-To clear all graphs mentioned in the `footprint` use `--clear` while
-loading the next package. For example:
+To clear all graphs mentioned in the `footprint` use `--clear`. For example:
 `rack manifest import --clear package.zip`
 
 ## Hacking
 
 See [dev/README.md](https://github.com/ge-high-assurance/RACK/tree/master/cli/dev).
+
+<!--
+Don't copy below to wiki; wiki already has copyright in _Footer.md
+-->
+
+---
+Copyright (c) 2021-2022, Galois, Inc.
+
+All Rights Reserved
+
+This material is based upon work supported by the Defense Advanced Research Projects Agency (DARPA) under Contract No. FA8750-20-C-0203.
+
+Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the Defense Advanced Research Projects Agency (DARPA).
+
+Distribution Statement "A" (Approved for Public Release, Distribution Unlimited)
