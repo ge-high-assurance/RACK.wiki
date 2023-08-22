@@ -1,6 +1,10 @@
 <!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 
+### Phase 3
+
+- v13.0 - September 3, 2023 (to align with phase 3 assessment)
+
 ### Phase 2
 
 Below are target dates for major RACK releases during Phase 2 of
