@@ -98,8 +98,8 @@ Nodegroups are provided in json format, the generation of which are outside the 
 Example.zip/nodegroups/store_data.csv contents:
 
 ```csv
-ID, comments, creator, jsonFile
-Query for requirements, Nodegroup to query for requirements from the Ingestion Package, JackBlack, QueryNodegroup.json
+ID, comments, creator, jsonFile, itemType
+Query for requirements, Nodegroup to query for requirements from the Ingestion Package, JackBlack, QueryNodegroup.json, PrefabNodeGroup
 ```
 
 ## Instance Data
