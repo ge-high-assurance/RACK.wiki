@@ -2,18 +2,17 @@
 
 # Welcome to the RACK Project
 
-Our ARCOS TA2 team welcomes you to our RACK project.  **RACK** is a
-database providing a structured semantic data model tuned to the
-domain of the [DARPA
-ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software)
-program. It contains a data ingestion interface for use by ARCOS TA1
-performers, a query interface for use by ARCOS TA3 performers, and a
-data model browsing interface for use by all ARCOS
-performers. Additionally, we offer a suite of tools for data curation
-and assurance interpretation.  While RACK aims to support the needs of
-ARCOS performers, we emphasize that it is research-grade software with
-an evolving data model.  See our release schedule
-[here](01-Release-Schedule).
+The **R**apid **A**ssurance **C**uration **K**it
+is a semantic triplestore backed by an ontology. The ontology (or what we also call the data model) is tailored for curating evidence from certification artifacts of software systems. Evidence to show that a software package is fit-for-purpose can come from multiple subsystem providers, each generating data using different tools, in different formats, captured in different levels of granularity. As a curation platform, RACK uses its data model to normalize and organize the data. It also verifies that the ingested data is compliant with constraints specified by the data model, such as data types and cardinalities. RACK also takes as input the provenance of the data, as well as its relationship to the structure of the relevant system. Specifically, RACK provides a data ingestion interface for use by data providers whose primary focus is to generate evidence from which assurance arguments can be crafted. RACK also provides a query interface for use by data consumers whose primary focus is the construction of compelling assurance arguments. RACK queries allow users to find evidence related to diverse parts of the target system, understand where that evidence came from, and what the evidence infers about that system. 
+
+<img src="https://github.com/ge-high-assurance/RACK/wiki/images/RACK_cartoon.jpg" alt="RACK Overview Diagram" width="300" align="middle">
+
+RACK is a vendor agnostic data curation system. Requirements can be maintained in a third-party tool such as DOORS; source code in Git; models in Cameo Teamwork Cloud; and build processes in Jenkins. RACK pulls evidential data from all these sources into a knowledge graph from which it can be queried and the returned results can be used to show whether a system meets its goals of safe and secure operation.
+
+This curation platform is developed under the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software)
+program. There are multiple technical areas (TAs) on the research program. The performer teams that generate evidence are known as TA1s and those that use the evidence to assemble assurance cases are known as TA3s. The performer team that provides the use case for ARCOS is known as TA4. The [RACK Project Team](https://github.com/orgs/ge-high-assurance/teams/rack) and the curation effort is known as TA2. RACK is used by all performer teams on ARCOS.
+
+See our release schedule [here](01-Release-Schedule).
 
 # Installation Instructions
 
