@@ -7,16 +7,18 @@ machine, using the provided Turnstile example data.
 
 ## Loading data into RACK _(NEW!)_
 
-The easiest way to load data is via the RACK UI:
+The easiest way to load data is via the **RACK UI**:
 
 * <http://localhost:8050>
 
 The RACK UI provides a button to load the Turnstile example data.
 
 The legacy process for setting up a local Python environment to launch
-the command line interface and load packages from disk is no longer
+the command line interface (**CLI**) and load packages from disk is no longer
 needed, but still documented below.  See [Loading with local
 python](#Loading-with-local-python).
+
+Another way to load data is via **RITE**, an [Eclipse](https://www.eclipse.org/ide/)-based IDE. [RITE](https://github.com/ge-high-assurance/RITE) connects to RACK's triplestore, allows for easy ingestion, integrates with [SADL (Semantic Application Design Language)](https://github.com/SemanticApplicationDesignLanguage/sadl) for data model development, and creates ingestion packages. RITE also provides GUI-support for generation of compliance reports to aid in system certification.
 
 ## RiB's Graphical Interface (SPARQLgraph)
 
