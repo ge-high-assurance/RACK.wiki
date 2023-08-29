@@ -39,8 +39,7 @@ the RACK-Box README.
 ```shell
 python3 -m venv venv
 source venv/bin/activate
-pip install --force -r requirements.txt
-python3 setup.py install
+pip3 install --force-reinstall .
 ```
 
 If running on Windows, [GitBash](https://gitforwindows.org/) can be used with the following commands.
@@ -48,8 +47,7 @@ If running on Windows, [GitBash](https://gitforwindows.org/) can be used with th
 ```shell
 python -m venv venv
 source venv/Scripts/activate
-pip install --force -r requirements.txt
-python setup.py install
+pip3 install --force-reinstall .
 ```
 
 ## Initialize RACK-in-a-Box
@@ -482,7 +480,3 @@ Ingestion packages can be loaded using `rack manifest import`.
 
 To clear all graphs mentioned in the `footprint` use `--clear`. For example:
 `rack manifest import --clear package.zip`
-
-## Hacking
-
-See [dev/README.md](https://github.com/ge-high-assurance/RACK/tree/master/cli/dev).
