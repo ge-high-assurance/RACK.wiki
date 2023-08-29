@@ -1,6 +1,6 @@
 # Welcome to RACK-in-a-Box
 
-Our ARCOS TA2 team welcomes you to use our RACK-in-a-Box. RACK is a database providing a structured semantic data model tuned to the domain of the [DARPA ARCOS](https://www.darpa.mil/program/automated-rapid-certification-of-software) program. It contains a data ingestion interface for use by ARCOS TA1 performers, a query interface for use by ARCOS TA3 performers, and a data model browsing interface for use by all ARCOS performers. Additionally, we offer a suite of tools for data curation and assurance interpretation. While RACK aims to support the needs of ARCOS performers, we emphasize that it is research-grade software with an evolving data model.
+**R**apid **A**ssurance **C**uration **K**it is a semantic triplestore backed by an ontology. The ontology (or what we also call the data model) is tailored for curating evidence from certification artifacts of software systems. It provides a data ingestion interface for use by data providers whose primary focus is to generate evidence from which assurance arguments can be crafted. RACK also provides a query interface for use by data consumers whose primary focus is the construction of compelling assurance arguments. RACK queries allow users to find evidence related to diverse parts of the target system, understand where that evidence came from, and what the evidence infers about that system.
 
 ## RACK Release v12.0 Notes
 
@@ -15,7 +15,7 @@ This release has the following changes:
 
 ## Getting Started
 
-You can use the **RACK-UI** to initilize RACK, load, or verify data:
+You can use the **RACK-UI** to initialize RACK, load, or verify data:
 
 - [RACK-UI](http://localhost:8050)
 
@@ -30,6 +30,10 @@ You can visit the SemTK visual graphical query interface here:
 If none of these interfaces meet your needs, REST endpoints are available, documented here:
 
 - [NodeGroupService](swagger-ui.html)
+
+We also provide an Eclipse-based IDE:
+
+- [RITE](https://github.com/ge-high-assurance/RITE) 
 
 ## RACK User Guide and Documentation
 
