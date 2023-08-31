@@ -76,6 +76,8 @@ tooling to help the end user.
 * [REST API Swagger](REST-API-Swagger-Demo): REST calls are available
   if none of the other interfaces meet your needs. Swagger is one of
   the many ways a REST API can be explored.
+* [RITE](https://github.com/ge-high-assurance/RITE/wiki): An Eclipse-based IDE that connects to RACK's triplestore, allows for easy ingestion, integrates with SADL for data model development, and more.
+* RACK UI page (http://localhost:8050/): Loads an ingestion package with one click 
 
 # Preparing your own data
 
