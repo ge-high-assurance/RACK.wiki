@@ -1,3 +1,4 @@
+
 <!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 <!-- markdownlint-disable no-bare-urls -->
@@ -12,7 +13,311 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 
 ---
 
-# Changes for [v12.0](https://github.com/ge-high-assurance/RACK/tree/v12.0)
+# Changes for v13.0 (Link TBD)
+
+[Merge pull request #950 from ge-high-assurance/sri-ss_to_core](https://github.com/ge-high-assurance/RACK/commit/e454889c706f02818f4badc3360a3c068fa014a0)
+
+> - [pulling SRI-SS.sadl into the core data model](https://github.com/ge-high-assurance/RACK/commit/bdbed21b1cebe60a953b27165f512fd3294d628e)<br/>
+> - [missed updating some related files](https://github.com/ge-high-assurance/RACK/commit/385f7788b1b36c10640992e773833870cbaedbbc)<br/>
+> - [corrected spelling; made SW & HW their own classes under safety-security](https://github.com/ge-high-assurance/RACK/commit/af00676aad1702c671614c04b1c6caef3199431b)<br/>
+> - [Merge branch 'master' into sri-ss_to_core](https://github.com/ge-high-assurance/RACK/commit/57ad5ccd698fbbf88bb067ae846890e79d7f9133)<br/>
+
+- Class http://arcos.rack/REQUIREMENTS#REQUIREMENT_SET was created.
+- Class http://arcos.rack/REQUIREMENTS#REQUIREMENT_SET is now a type of http://arcos.rack/PROV-S#COLLECTION.
+- Restricted range of `http://arcos.rack/REQUIREMENTS#REQUIREMENT_SET`'s `http://arcos.rack/PROV-S#content` to `only values of type http://arcos.rack/REQUIREMENTS#REQUIREMENT`.
+- Property http://arcos.rack/REQUIREMENTS#specifies was created.
+- Restricted range of `http://arcos.rack/REQUIREMENTS#REQUIREMENT_SET`'s `http://arcos.rack/REQUIREMENTS#specifies` to `only values of type http://arcos.rack/PROV-S#ENTITY`.
+- Property http://arcos.rack/REQUIREMENTS#specifies (ranging over http://arcos.rack/REQUIREMENTS#REQUIREMENT_SET) changed cardinality to unconstrained.
+- Class http://arcos.rack/SAFETY_SECURITY#PORT was created.
+- Class http://arcos.rack/SAFETY_SECURITY#PORT is now a type of http://arcos.rack/SAFETY_SECURITY#PORT_DIRECTION.
+- Class http://arcos.rack/SAFETY_SECURITY#PORT_DIRECTION was created.
+- Class http://arcos.rack/SAFETY_SECURITY#PORT_DIRECTION is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/SAFETY_SECURITY#GUARANTEE was created.
+- Class http://arcos.rack/SAFETY_SECURITY#GUARANTEE is now a type of http://arcos.rack/PROCESS#PROPERTY.
+- Property http://arcos.rack/SAFETY_SECURITY#direction was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#PORT`'s `http://arcos.rack/SAFETY_SECURITY#direction` to `only values of type http://arcos.rack/SAFETY_SECURITY#PORT_DIRECTION`.
+- Property http://arcos.rack/SAFETY_SECURITY#direction (ranging over http://arcos.rack/SAFETY_SECURITY#PORT) changed cardinality to single value.
+- Class http://arcos.rack/SAFETY_SECURITY#COMPONENT_GUARANTEE was created.
+- Class http://arcos.rack/SAFETY_SECURITY#COMPONENT_GUARANTEE is now a type of http://arcos.rack/SAFETY_SECURITY#GUARANTEE.
+- Class http://arcos.rack/SAFETY_SECURITY#INTERFACE_GUARANTEE was created.
+- Class http://arcos.rack/SAFETY_SECURITY#INTERFACE_GUARANTEE is now a type of http://arcos.rack/SAFETY_SECURITY#GUARANTEE.
+- Class http://arcos.rack/SAFETY_SECURITY#GUARANTEE_TYPE was created.
+- Class http://arcos.rack/SAFETY_SECURITY#GUARANTEE_TYPE is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/SAFETY_SECURITY#PEDIGREE was created.
+- Class http://arcos.rack/SAFETY_SECURITY#PEDIGREE is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/SAFETY_SECURITY#TRUSTWORTHINESS was created.
+- Class http://arcos.rack/SAFETY_SECURITY#TRUSTWORTHINESS is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/SAFETY_SECURITY#INTERFACE_TYPE was created.
+- Class http://arcos.rack/SAFETY_SECURITY#INTERFACE_TYPE is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS was created.
+- Class http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS is now a type of http://arcos.rack/HARDWARE#HWCOMPONENT.
+- Property http://arcos.rack/SAFETY_SECURITY#port was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS`'s `http://arcos.rack/SAFETY_SECURITY#port` to `only values of type http://arcos.rack/SAFETY_SECURITY#PORT`.
+- Property http://arcos.rack/SAFETY_SECURITY#port (ranging over http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#partOf was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS`'s `http://arcos.rack/SAFETY_SECURITY#partOf` to `only values of type http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS`.
+- Property http://arcos.rack/SAFETY_SECURITY#partOf (ranging over http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#hosts was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS`'s `http://arcos.rack/SAFETY_SECURITY#hosts` to `only values of type http://arcos.rack/SOFTWARE#SWCOMPONENT`.
+- Property http://arcos.rack/SAFETY_SECURITY#hosts (ranging over http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#pedigree was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS`'s `http://arcos.rack/SAFETY_SECURITY#pedigree` to `only values of type http://arcos.rack/SAFETY_SECURITY#PEDIGREE`.
+- Property http://arcos.rack/SAFETY_SECURITY#pedigree (ranging over http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS) changed cardinality to at most 1 value.
+- Property http://arcos.rack/SAFETY_SECURITY#trustworthiness was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS`'s `http://arcos.rack/SAFETY_SECURITY#trustworthiness` to `only values of type http://arcos.rack/SAFETY_SECURITY#TRUSTWORTHINESS`.
+- Property http://arcos.rack/SAFETY_SECURITY#trustworthiness (ranging over http://arcos.rack/SAFETY_SECURITY#HWCOMPONENT_SS) changed cardinality to at most 1 value.
+- Class http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS is now a type of http://arcos.rack/SOFTWARE#SWCOMPONENT.
+- Property http://arcos.rack/SAFETY_SECURITY#instantiates was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS`'s `http://arcos.rack/SAFETY_SECURITY#instantiates` to `only values of type http://arcos.rack/SYSTEM#FUNCTION`.
+- Property http://arcos.rack/SAFETY_SECURITY#instantiates (ranging over http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#partOf was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS`'s `http://arcos.rack/SAFETY_SECURITY#partOf` to `only values of type http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS`.
+- Property http://arcos.rack/SAFETY_SECURITY#partOf (ranging over http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#pedigree was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS`'s `http://arcos.rack/SAFETY_SECURITY#pedigree` to `only values of type http://arcos.rack/SAFETY_SECURITY#PEDIGREE`.
+- Property http://arcos.rack/SAFETY_SECURITY#pedigree (ranging over http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS) changed cardinality to at most 1 value.
+- Property http://arcos.rack/SAFETY_SECURITY#trustworthiness was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS`'s `http://arcos.rack/SAFETY_SECURITY#trustworthiness` to `only values of type http://arcos.rack/SAFETY_SECURITY#TRUSTWORTHINESS`.
+- Property http://arcos.rack/SAFETY_SECURITY#trustworthiness (ranging over http://arcos.rack/SAFETY_SECURITY#SWCOMPONENT_SS) changed cardinality to at most 1 value.
+- Class http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE was created.
+- Class http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE is now a type of http://arcos.rack/PROV-S#ENTITY.
+- Property http://arcos.rack/SAFETY_SECURITY#srcPort was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE`'s `http://arcos.rack/SAFETY_SECURITY#srcPort` to `only values of type http://arcos.rack/SAFETY_SECURITY#PORT`.
+- Property http://arcos.rack/SAFETY_SECURITY#srcPort (ranging over http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#dstPort was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE`'s `http://arcos.rack/SAFETY_SECURITY#dstPort` to `only values of type http://arcos.rack/SAFETY_SECURITY#PORT`.
+- Property http://arcos.rack/SAFETY_SECURITY#dstPort (ranging over http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#protocol was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE`'s `http://arcos.rack/SAFETY_SECURITY#protocol` to `only values of type http://arcos.rack/PROV-S#ENTITY`.
+- Property http://arcos.rack/SAFETY_SECURITY#protocol (ranging over http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#pedigree was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE`'s `http://arcos.rack/SAFETY_SECURITY#pedigree` to `only values of type http://arcos.rack/SAFETY_SECURITY#PEDIGREE`.
+- Property http://arcos.rack/SAFETY_SECURITY#pedigree (ranging over http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE) changed cardinality to at most 1 value.
+- Property http://arcos.rack/SAFETY_SECURITY#trustworthiness was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE`'s `http://arcos.rack/SAFETY_SECURITY#trustworthiness` to `only values of type http://arcos.rack/SAFETY_SECURITY#TRUSTWORTHINESS`.
+- Property http://arcos.rack/SAFETY_SECURITY#trustworthiness (ranging over http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE) changed cardinality to at most 1 value.
+- Class http://arcos.rack/SAFETY_SECURITY#VIRTUAL_CHANNEL was created.
+- Class http://arcos.rack/SAFETY_SECURITY#VIRTUAL_CHANNEL is now a type of http://arcos.rack/SYSTEM#INTERFACE.
+- Property http://arcos.rack/SAFETY_SECURITY#utilizes was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#VIRTUAL_CHANNEL`'s `http://arcos.rack/SAFETY_SECURITY#utilizes` to `only values of type http://arcos.rack/SAFETY_SECURITY#PHYSICAL_INTERFACE`.
+- Property http://arcos.rack/SAFETY_SECURITY#utilizes (ranging over http://arcos.rack/SAFETY_SECURITY#VIRTUAL_CHANNEL) changed cardinality to unconstrained.
+- Class http://arcos.rack/SAFETY_SECURITY#DATA_FLOW was created.
+- Class http://arcos.rack/SAFETY_SECURITY#DATA_FLOW is now a type of http://arcos.rack/PROV-S#ENTITY.
+- Property http://arcos.rack/SAFETY_SECURITY#communicatesOver was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#DATA_FLOW`'s `http://arcos.rack/SAFETY_SECURITY#communicatesOver` to `only values of type http://arcos.rack/SAFETY_SECURITY#VIRTUAL_CHANNEL`.
+- Property http://arcos.rack/SAFETY_SECURITY#communicatesOver (ranging over http://arcos.rack/SAFETY_SECURITY#DATA_FLOW) changed cardinality to single value.
+- Property http://arcos.rack/SAFETY_SECURITY#source was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#DATA_FLOW`'s `http://arcos.rack/SAFETY_SECURITY#source` to `only values of type http://arcos.rack/SYSTEM#FUNCTION`.
+- Property http://arcos.rack/SAFETY_SECURITY#source (ranging over http://arcos.rack/SAFETY_SECURITY#DATA_FLOW) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#destination was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#DATA_FLOW`'s `http://arcos.rack/SAFETY_SECURITY#destination` to `only values of type http://arcos.rack/SYSTEM#FUNCTION`.
+- Property http://arcos.rack/SAFETY_SECURITY#destination (ranging over http://arcos.rack/SAFETY_SECURITY#DATA_FLOW) changed cardinality to unconstrained.
+- Class http://arcos.rack/SAFETY_SECURITY#SAFETY_DESIGN_ASSURANCE_LEVEL was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SAFETY_DESIGN_ASSURANCE_LEVEL is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_ASSURANCE_LEVEL was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_ASSURANCE_LEVEL is now a type of http://arcos.rack/PROV-S#THING.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_ENCLAVE was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_ENCLAVE is now a type of http://arcos.rack/PROV-S#COLLECTION.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#SECURITY_ENCLAVE`'s `http://arcos.rack/PROV-S#content` to `only values of type http://arcos.rack/SAFETY_SECURITY#{HWCOMPONENT or PHYSICAL_INTERFACE or SWCOMPONENT or PORT}`.
+- Property http://arcos.rack/SAFETY_SECURITY#dal was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#SECURITY_ENCLAVE`'s `http://arcos.rack/SAFETY_SECURITY#dal` to `only values of type http://arcos.rack/SAFETY_SECURITY#SAFETY_DESIGN_ASSURANCE_LEVEL`.
+- Property http://arcos.rack/SAFETY_SECURITY#dal (ranging over http://arcos.rack/SAFETY_SECURITY#SECURITY_ENCLAVE) changed cardinality to at most 1 value.
+- Property http://arcos.rack/SAFETY_SECURITY#sal was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#SECURITY_ENCLAVE`'s `http://arcos.rack/SAFETY_SECURITY#sal` to `only values of type http://arcos.rack/SAFETY_SECURITY#SECURITY_ASSURANCE_LEVEL`.
+- Property http://arcos.rack/SAFETY_SECURITY#sal (ranging over http://arcos.rack/SAFETY_SECURITY#SECURITY_ENCLAVE) changed cardinality to at most 1 value.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_PERIMETER was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_PERIMETER is now a type of http://arcos.rack/PROV-S#COLLECTION.
+- Class http://arcos.rack/SAFETY_SECURITY#VULNERABILITY was created.
+- Class http://arcos.rack/SAFETY_SECURITY#VULNERABILITY is now a type of http://arcos.rack/PROV-S#ENTITY.
+- Property http://arcos.rack/SAFETY_SECURITY#mitigatedBy was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#VULNERABILITY`'s `http://arcos.rack/SAFETY_SECURITY#mitigatedBy` to `only values of type http://arcos.rack/SAFETY_SECURITY#{CONTROL or PROPERTY}`.
+- Property http://arcos.rack/SAFETY_SECURITY#mitigatedBy (ranging over http://arcos.rack/SAFETY_SECURITY#VULNERABILITY) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#mitigatedBy is now a type of http://arcos.rack/PROV-S#wasImpactedBy.
+- Property http://arcos.rack/SAFETY_SECURITY#enhancedBy was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#VULNERABILITY`'s `http://arcos.rack/SAFETY_SECURITY#enhancedBy` to `only values of type http://arcos.rack/SAFETY_SECURITY#{CONTROL or PROPERTY}`.
+- Property http://arcos.rack/SAFETY_SECURITY#enhancedBy (ranging over http://arcos.rack/SAFETY_SECURITY#VULNERABILITY) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#enhancedBy is now a type of http://arcos.rack/PROV-S#wasImpactedBy.
+- Property http://arcos.rack/SAFETY_SECURITY#recoveredBy was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#VULNERABILITY`'s `http://arcos.rack/SAFETY_SECURITY#recoveredBy` to `only values of type http://arcos.rack/SAFETY_SECURITY#{CONTROL or PROPERTY}`.
+- Property http://arcos.rack/SAFETY_SECURITY#recoveredBy (ranging over http://arcos.rack/SAFETY_SECURITY#VULNERABILITY) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#recoveredBy is now a type of http://arcos.rack/PROV-S#wasImpactedBy.
+- Property http://arcos.rack/SAFETY_SECURITY#vulnerabilityTouchPoints was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#VULNERABILITY`'s `http://arcos.rack/SAFETY_SECURITY#vulnerabilityTouchPoints` to `only values of type http://arcos.rack/SAFETY_SECURITY#ARCHITECTURE_TOUCHPOINTS`.
+- Property http://arcos.rack/SAFETY_SECURITY#vulnerabilityTouchPoints (ranging over http://arcos.rack/SAFETY_SECURITY#VULNERABILITY) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#cweReference was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#VULNERABILITY`'s `http://arcos.rack/SAFETY_SECURITY#cweReference` to `only values of type http://arcos.rack/PROV-S#ENTITY`.
+- Property http://arcos.rack/SAFETY_SECURITY#cweReference (ranging over http://arcos.rack/SAFETY_SECURITY#VULNERABILITY) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#cweReference is now a type of http://arcos.rack/PROV-S#wasImpactedBy.
+- Class http://arcos.rack/SAFETY_SECURITY#ATTACKER was created.
+- Class http://arcos.rack/SAFETY_SECURITY#ATTACKER is now a type of http://arcos.rack/PROV-S#AGENT.
+- Class http://arcos.rack/SAFETY_SECURITY#ATTACK was created.
+- Class http://arcos.rack/SAFETY_SECURITY#ATTACK is now a type of http://arcos.rack/PROV-S#ACTIVITY.
+- Property http://arcos.rack/SAFETY_SECURITY#attacker was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#VULNERABILITY`'s `http://arcos.rack/SAFETY_SECURITY#attacker` to `only values of type http://arcos.rack/SAFETY_SECURITY#ATTACKER`.
+- Property http://arcos.rack/SAFETY_SECURITY#attacker (ranging over http://arcos.rack/SAFETY_SECURITY#VULNERABILITY) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#attacker is now a type of http://arcos.rack/PROV-S#wasAssociatedWith.
+- Class http://arcos.rack/SAFETY_SECURITY#ATTACK_ACCESS_VECTORS was created.
+- Class http://arcos.rack/SAFETY_SECURITY#ATTACK_ACCESS_VECTORS is now a type of http://arcos.rack/PROV-S#ENTITY.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#ATTACK_ACCESS_VECTORS`'s `http://arcos.rack/PROV-S#wasGeneratedBy` to `only values of type http://arcos.rack/SAFETY_SECURITY#ATTACK`.
+- Property http://arcos.rack/SAFETY_SECURITY#attackTouchPoints was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#ATTACK_ACCESS_VECTORS`'s `http://arcos.rack/SAFETY_SECURITY#attackTouchPoints` to `only values of type http://arcos.rack/SAFETY_SECURITY#ATTACK`.
+- Property http://arcos.rack/SAFETY_SECURITY#attackTouchPoints (ranging over http://arcos.rack/SAFETY_SECURITY#ATTACK_ACCESS_VECTORS) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#capecReference was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#ATTACK_ACCESS_VECTORS`'s `http://arcos.rack/SAFETY_SECURITY#capecReference` to `only values of type http://arcos.rack/PROV-S#ENTITY`.
+- Property http://arcos.rack/SAFETY_SECURITY#capecReference (ranging over http://arcos.rack/SAFETY_SECURITY#ATTACK_ACCESS_VECTORS) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#capecReference is now a type of http://arcos.rack/PROV-S#wasImpactedBy.
+- Class http://arcos.rack/SAFETY_SECURITY#ARCHITECTURE_TOUCHPOINTS was created.
+- Class http://arcos.rack/SAFETY_SECURITY#ARCHITECTURE_TOUCHPOINTS is now a type of http://arcos.rack/PROV-S#COLLECTION.
+- Property http://arcos.rack/SAFETY_SECURITY#mitigatesHazard was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#CONTROL`'s `http://arcos.rack/SAFETY_SECURITY#mitigatesHazard` to `only values of type http://arcos.rack/HAZARD#HAZARD_CONDITION`.
+- Property http://arcos.rack/SAFETY_SECURITY#mitigatesHazard (ranging over http://arcos.rack/SAFETY_SECURITY#CONTROL) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#enhancesHazard was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#CONTROL`'s `http://arcos.rack/SAFETY_SECURITY#enhancesHazard` to `only values of type http://arcos.rack/HAZARD#HAZARD_CONDITION`.
+- Property http://arcos.rack/SAFETY_SECURITY#enhancesHazard (ranging over http://arcos.rack/SAFETY_SECURITY#CONTROL) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#location was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#CONTROL`'s `http://arcos.rack/SAFETY_SECURITY#location` to `only values of type http://arcos.rack/SAFETY_SECURITY#ARCHITECTURE_TOUCHPOINTS`.
+- Property http://arcos.rack/SAFETY_SECURITY#location (ranging over http://arcos.rack/SAFETY_SECURITY#CONTROL) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#nist_800_53Reference was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#CONTROL`'s `http://arcos.rack/SAFETY_SECURITY#nist_800_53Reference` to `only values of type http://arcos.rack/PROV-S#ENTITY`.
+- Property http://arcos.rack/SAFETY_SECURITY#nist_800_53Reference (ranging over http://arcos.rack/SAFETY_SECURITY#CONTROL) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#nist_800_53Reference is now a type of http://arcos.rack/PROV-S#wasImpactedBy.
+- Class http://arcos.rack/SAFETY_SECURITY#LOSS_CATEGORY was created.
+- Class http://arcos.rack/SAFETY_SECURITY#LOSS_CATEGORY is now a type of http://arcos.rack/SAFETY_SECURITY#SECURITY_LABEL.
+- Class http://arcos.rack/SAFETY_SECURITY#HAZARD_CONDITION was created.
+- Class http://arcos.rack/SAFETY_SECURITY#HAZARD_CONDITION is now a type of http://arcos.rack/HAZARD#HAZARD.
+- Property http://arcos.rack/SAFETY_SECURITY#mitigatesControl was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#HAZARD_CONDITION`'s `http://arcos.rack/SAFETY_SECURITY#mitigatesControl` to `only values of type http://arcos.rack/SAFETY_SECURITY#CONTROL`.
+- Property http://arcos.rack/SAFETY_SECURITY#mitigatesControl (ranging over http://arcos.rack/SAFETY_SECURITY#HAZARD_CONDITION) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#enhancesControl was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#HAZARD_CONDITION`'s `http://arcos.rack/SAFETY_SECURITY#enhancesControl` to `only values of type http://arcos.rack/SAFETY_SECURITY#CONTROL`.
+- Property http://arcos.rack/SAFETY_SECURITY#enhancesControl (ranging over http://arcos.rack/SAFETY_SECURITY#HAZARD_CONDITION) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#lossCategory was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#HAZARD_CONDITION`'s `http://arcos.rack/SAFETY_SECURITY#lossCategory` to `only values of type http://arcos.rack/SAFETY_SECURITY#LOSS_CATEGORY`.
+- Property http://arcos.rack/SAFETY_SECURITY#lossCategory (ranging over http://arcos.rack/SAFETY_SECURITY#HAZARD_CONDITION) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#triggers was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#HAZARD_CONDITION`'s `http://arcos.rack/SAFETY_SECURITY#triggers` to `only values of type http://arcos.rack/SAFETY_SECURITY#SAFETY_ACCIDENT`.
+- Property http://arcos.rack/SAFETY_SECURITY#triggers (ranging over http://arcos.rack/SAFETY_SECURITY#HAZARD_CONDITION) changed cardinality to unconstrained.
+- Class http://arcos.rack/SAFETY_SECURITY#EXPLOITATION was created.
+- Class http://arcos.rack/SAFETY_SECURITY#EXPLOITATION is now a type of http://arcos.rack/PROV-S#ENTITY.
+- Property http://arcos.rack/SAFETY_SECURITY#uses was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#EXPLOITATION`'s `http://arcos.rack/SAFETY_SECURITY#uses` to `only values of type http://arcos.rack/SAFETY_SECURITY#ATTACK_ACCESS_VECTORS`.
+- Property http://arcos.rack/SAFETY_SECURITY#uses (ranging over http://arcos.rack/SAFETY_SECURITY#EXPLOITATION) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#uses is now a type of http://arcos.rack/PROV-S#wasImpactedBy.
+- Property http://arcos.rack/SAFETY_SECURITY#exploits was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#EXPLOITATION`'s `http://arcos.rack/SAFETY_SECURITY#exploits` to `only values of type http://arcos.rack/SAFETY_SECURITY#VULNERABILITY`.
+- Property http://arcos.rack/SAFETY_SECURITY#exploits (ranging over http://arcos.rack/SAFETY_SECURITY#EXPLOITATION) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#exploits is now a type of http://arcos.rack/PROV-S#wasImpactedBy.
+- Class http://arcos.rack/SAFETY_SECURITY#THREAT_CONDITION was created.
+- Class http://arcos.rack/SAFETY_SECURITY#THREAT_CONDITION is now a type of http://arcos.rack/SAFETY_SECURITY#THREAT.
+- Property http://arcos.rack/SAFETY_SECURITY#source was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#THREAT_CONDITION`'s `http://arcos.rack/SAFETY_SECURITY#source` to `only values of type http://arcos.rack/SAFETY_SECURITY#EXPLOITATION`.
+- Property http://arcos.rack/SAFETY_SECURITY#source (ranging over http://arcos.rack/SAFETY_SECURITY#THREAT_CONDITION) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#securityLabel was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#THREAT_CONDITION`'s `http://arcos.rack/SAFETY_SECURITY#securityLabel` to `only values of type http://arcos.rack/SAFETY_SECURITY#SECURITY_LABEL`.
+- Property http://arcos.rack/SAFETY_SECURITY#securityLabel (ranging over http://arcos.rack/SAFETY_SECURITY#THREAT_CONDITION) changed cardinality to unconstrained.
+- Property http://arcos.rack/SAFETY_SECURITY#triggers was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#THREAT_CONDITION`'s `http://arcos.rack/SAFETY_SECURITY#triggers` to `only values of type http://arcos.rack/SAFETY_SECURITY#SECURITY_VIOLATION`.
+- Property http://arcos.rack/SAFETY_SECURITY#triggers (ranging over http://arcos.rack/SAFETY_SECURITY#THREAT_CONDITION) changed cardinality to unconstrained.
+- Class http://arcos.rack/SAFETY_SECURITY#SAFETY_REQUIREMENT was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SAFETY_REQUIREMENT is now a type of http://arcos.rack/REQUIREMENTS#REQUIREMENT.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_REQUIREMENT was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_REQUIREMENT is now a type of http://arcos.rack/REQUIREMENTS#REQUIREMENT.
+- Class http://arcos.rack/SAFETY_SECURITY#SAFETY_REQUIREMENT_SET was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SAFETY_REQUIREMENT_SET is now a type of http://arcos.rack/REQUIREMENTS#REQUIREMENT_SET.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#SAFETY_REQUIREMENT_SET`'s `http://arcos.rack/PROV-S#content` to `only values of type http://arcos.rack/SAFETY_SECURITY#SAFETY_REQUIREMENT`.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_REQUIREMENT_SET was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_REQUIREMENT_SET is now a type of http://arcos.rack/REQUIREMENTS#REQUIREMENT_SET.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#SECURITY_REQUIREMENT_SET`'s `http://arcos.rack/PROV-S#content` to `only values of type http://arcos.rack/SAFETY_SECURITY#SECURITY_REQUIREMENT`.
+- Class http://arcos.rack/SAFETY_SECURITY#RISK_EVENT was created.
+- Class http://arcos.rack/SAFETY_SECURITY#RISK_EVENT is now a type of http://arcos.rack/PROV-S#ENTITY.
+- Property http://arcos.rack/SAFETY_SECURITY#severity was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#RISK_EVENT`'s `http://arcos.rack/SAFETY_SECURITY#severity` to `only values of type http://www.w3.org/2001/XMLSchema#float`.
+- Property http://arcos.rack/SAFETY_SECURITY#severity (ranging over http://arcos.rack/SAFETY_SECURITY#RISK_EVENT) changed cardinality to at most 1 value.
+- Property http://arcos.rack/SAFETY_SECURITY#probability was created.
+- Restricted range of `http://arcos.rack/SAFETY_SECURITY#RISK_EVENT`'s `http://arcos.rack/SAFETY_SECURITY#probability` to `only values of type http://www.w3.org/2001/XMLSchema#float`.
+- Property http://arcos.rack/SAFETY_SECURITY#probability (ranging over http://arcos.rack/SAFETY_SECURITY#RISK_EVENT) changed cardinality to at most 1 value.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_VIOLATION was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SECURITY_VIOLATION is now a type of http://arcos.rack/SAFETY_SECURITY#RISK_EVENT.
+- Class http://arcos.rack/SAFETY_SECURITY#SAFETY_ACCIDENT was created.
+- Class http://arcos.rack/SAFETY_SECURITY#SAFETY_ACCIDENT is now a type of http://arcos.rack/SAFETY_SECURITY#RISK_EVENT.
+- Class http://arcos.rack/SECURITY#THREAT was renamed to http://arcos.rack/SAFETY_SECURITY#THREAT.
+- Property http://arcos.rack/SECURITY#source (ranging over http://arcos.rack/SECURITY#THREAT) was renamed to http://arcos.rack/SAFETY_SECURITY#source (ranging over http://arcos.rack/SAFETY_SECURITY#THREAT).
+- Property http://arcos.rack/SECURITY#identified (ranging over http://arcos.rack/SECURITY#THREAT) was renamed to http://arcos.rack/SAFETY_SECURITY#identified (ranging over http://arcos.rack/SAFETY_SECURITY#THREAT).
+- Property http://arcos.rack/SECURITY#effect (ranging over http://arcos.rack/SECURITY#THREAT) was renamed to http://arcos.rack/SAFETY_SECURITY#effect (ranging over http://arcos.rack/SAFETY_SECURITY#THREAT).
+- Property http://arcos.rack/SECURITY#severity (ranging over http://arcos.rack/SECURITY#THREAT) was renamed to http://arcos.rack/SAFETY_SECURITY#severity (ranging over http://arcos.rack/SAFETY_SECURITY#THREAT).
+- Property http://arcos.rack/SECURITY#likelihood (ranging over http://arcos.rack/SECURITY#THREAT) was renamed to http://arcos.rack/SAFETY_SECURITY#likelihood (ranging over http://arcos.rack/SAFETY_SECURITY#THREAT).
+- Class http://arcos.rack/SECURITY#THREAT_IDENTIFICATION was renamed to http://arcos.rack/SAFETY_SECURITY#THREAT_IDENTIFICATION.
+- Property http://arcos.rack/SECURITY#author (ranging over http://arcos.rack/SECURITY#THREAT_IDENTIFICATION) was renamed to http://arcos.rack/SAFETY_SECURITY#author (ranging over http://arcos.rack/SAFETY_SECURITY#THREAT_IDENTIFICATION).
+- Class http://arcos.rack/SECURITY#SECURITY_LABEL was renamed to http://arcos.rack/SAFETY_SECURITY#SECURITY_LABEL.
+- Class http://arcos.rack/SECURITY#CONTROL was renamed to http://arcos.rack/SAFETY_SECURITY#CONTROL.
+- Class http://arcos.rack/SECURITY#CONTROLSET was renamed to http://arcos.rack/SAFETY_SECURITY#CONTROLSET.
+- Property http://arcos.rack/SECURITY#content (ranging over http://arcos.rack/SECURITY#CONTROLSET) was renamed to http://arcos.rack/SAFETY_SECURITY#content (ranging over http://arcos.rack/SAFETY_SECURITY#CONTROLSET).
+- Property http://arcos.rack/SECURITY#mitigates (ranging over http://arcos.rack/SECURITY#CONTROLSET) was renamed to http://arcos.rack/SAFETY_SECURITY#mitigates (ranging over http://arcos.rack/SAFETY_SECURITY#CONTROLSET).
+
+[Merge pull request #774 from ge-high-assurance/TESTING_updates_kwq](https://github.com/ge-high-assurance/RACK/commit/000edc6e33bc50fc4ee4d3bd01268d297e48dce6)
+
+> - [Updates to TESTING as described in RACK_Ontology/Orienteering.md](https://github.com/ge-high-assurance/RACK/commit/a3a6c7dbfd5ab42a8d085cc811eaae5604fb32ad)<br/>
+> - [Updates to TESTING as described in RACK_Ontology/Orienteering.md](https://github.com/ge-high-assurance/RACK/commit/cc193c0c379693a70cb3a34f5d83d47716d28dcb)<br/>
+> - [Merge branch 'master' into TESTING_updates_kwq](https://github.com/ge-high-assurance/RACK/commit/7e213b267296684d612b5ede855b6c2cbf003855)<br/>
+> - [add role to describe a PERSON](https://github.com/ge-high-assurance/RACK/commit/be07e291ebfe6f82e51189fab804f270a11ecaa2)<br/>
+> - [Merge branch 'TESTING_updates_kwq' of github.com:ge-high-assurance/RACK into TESTING_updates_kwq](https://github.com/ge-high-assurance/RACK/commit/07b9e26bff6769e1a29feda3ceeaf08e3924c7d8)<br/>
+> - [Add TESTING sample scenarios, subclass TEST_PROCEDURE content to independentTest.](https://github.com/ge-high-assurance/RACK/commit/cbd4681183d1ad8166d7d8b1d4d0fa92236f3cf8)<br/>
+> - [Fix independentTest property subclass in SADL.](https://github.com/ge-high-assurance/RACK/commit/7762b412745b8454f1e765a81b400e11af1c1c95)<br/>
+> - [Fold TEST_SCENARIO into TEST_RECORD.](https://github.com/ge-high-assurance/RACK/commit/76c46f805d20004b2c76d26e2b4784a2fdcfe276)<br/>
+> - [TEST_ANNOTATION is an enumeration rather than a generic ENTITY.](https://github.com/ge-high-assurance/RACK/commit/d67a840fd1977e5f38772b8916982dae748fe57d)<br/>
+> - [Merge branch 'master' into TESTING_updates_kwq](https://github.com/ge-high-assurance/RACK/commit/46c86e9ee84812857475b576c9a4e4230759412c)<br/>
+> - [Fix TESTING sadl syntax issues.](https://github.com/ge-high-assurance/RACK/commit/535413b370ce05f62af62f3ac853ad429d215d32)<br/>
+> - [Merge branch 'master' into TESTING_updates_kwq](https://github.com/ge-high-assurance/RACK/commit/f578765bbf5ed1d661d6421cc1351b8b020c34ec)<br/>
+
+- Property http://arcos.rack/AGENTS#role was created.
+- Property http://arcos.rack/TESTING#independentTest was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_PROCEDURE`'s `http://arcos.rack/TESTING#independentTest` to `only values of type http://arcos.rack/TESTING#TEST_STEP`.
+- Property http://arcos.rack/TESTING#independentTest is now a type of http://arcos.rack/PROV-S#content.
+- Class http://arcos.rack/TESTING#TEST_STEP used to be a type of http://arcos.rack/TESTING#COLLECTION, is now a type of http://arcos.rack/TESTING#ENTITY.
+- Property http://arcos.rack/TESTING#content was deleted.
+- Property http://arcos.rack/TESTING#thisStep was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_STEP`'s `http://arcos.rack/TESTING#thisStep` to `only values of type http://arcos.rack/TESTING#TEST`.
+- Property http://arcos.rack/TESTING#thisStep (ranging over http://arcos.rack/TESTING#TEST_STEP) changed cardinality to unconstrained.
+- Class http://arcos.rack/TESTING#TEST_RECORD used to be a type of http://arcos.rack/TESTING#COLLECTION, is now a type of http://arcos.rack/TESTING#ENTITY.
+- Property http://arcos.rack/TESTING#content was deleted.
+- Property http://arcos.rack/TESTING#testRecordProcedure was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_RECORD`'s `http://arcos.rack/TESTING#testRecordProcedure` to `only values of type http://arcos.rack/TESTING#TEST_PROCEDURE`.
+- Property http://arcos.rack/TESTING#testRecordProcedure (ranging over http://arcos.rack/TESTING#TEST_RECORD) changed cardinality to single value.
+- Property http://arcos.rack/TESTING#testRecordSteps was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_RECORD`'s `http://arcos.rack/TESTING#testRecordSteps` to `only values of type http://arcos.rack/TESTING#TEST_STEP`.
+- Property http://arcos.rack/TESTING#testRecordSteps (ranging over http://arcos.rack/TESTING#TEST_RECORD) changed cardinality to unconstrained.
+- Property http://arcos.rack/TESTING#testConfiguration was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_RECORD`'s `http://arcos.rack/TESTING#testConfiguration` to `only values of type http://arcos.rack/PROV-S#ENTITY`.
+- Property http://arcos.rack/TESTING#testConfiguration (ranging over http://arcos.rack/TESTING#TEST_RECORD) changed cardinality to unconstrained.
+- Property http://arcos.rack/TESTING#targetPackage was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_RECORD`'s `http://arcos.rack/TESTING#targetPackage` to `only values of type http://arcos.rack/FILE#FILE`.
+- Property http://arcos.rack/TESTING#targetPackage (ranging over http://arcos.rack/TESTING#TEST_RECORD) changed cardinality to unconstrained.
+- Property http://arcos.rack/TESTING#targetVersion was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_RECORD`'s `http://arcos.rack/TESTING#targetVersion` to `only values of type http://www.w3.org/2001/XMLSchema#string`.
+- Property http://arcos.rack/TESTING#targetVersion (ranging over http://arcos.rack/TESTING#TEST_RECORD) changed cardinality to single value.
+- Property http://arcos.rack/TESTING#testPackage was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_RECORD`'s `http://arcos.rack/TESTING#testPackage` to `only values of type http://arcos.rack/FILE#FILE`.
+- Property http://arcos.rack/TESTING#testPackage (ranging over http://arcos.rack/TESTING#TEST_RECORD) changed cardinality to unconstrained.
+- Property http://arcos.rack/TESTING#testVersion was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_RECORD`'s `http://arcos.rack/TESTING#testVersion` to `only values of type http://www.w3.org/2001/XMLSchema#string`.
+- Property http://arcos.rack/TESTING#testVersion (ranging over http://arcos.rack/TESTING#TEST_RECORD) changed cardinality to single value.
+- Property http://arcos.rack/TESTING#testLog was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_EXECUTION`'s `http://arcos.rack/TESTING#testLog` to `only values of type http://arcos.rack/TESTING#TEST_LOG`.
+- Property http://arcos.rack/TESTING#testLog (ranging over http://arcos.rack/TESTING#TEST_EXECUTION) changed cardinality to unconstrained.
+- Property http://arcos.rack/TESTING#testLog is now a type of http://arcos.rack/PROV-S#goal.
+- Class http://arcos.rack/TESTING#TEST_ANNOTATION was created.
+- Class http://arcos.rack/TESTING#TEST_ANNOTATION is now a type of http://arcos.rack/PROV-S#ENTITY.
+- Property http://arcos.rack/TESTING#annotatedValue was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_ANNOTATION`'s `http://arcos.rack/TESTING#annotatedValue` to `only values of type http://arcos.rack/TESTING#TEST_ANNOTATION_VALUE`.
+- Property http://arcos.rack/TESTING#annotatedValue (ranging over http://arcos.rack/TESTING#TEST_ANNOTATION) changed cardinality to unconstrained.
+- Property http://arcos.rack/TESTING#annotatedResult was created.
+- Restricted range of `http://arcos.rack/TESTING#TEST_ANNOTATION`'s `http://arcos.rack/TESTING#annotatedResult` to `only values of type http://arcos.rack/TESTING#TEST_RESULT`.
+- Property http://arcos.rack/TESTING#annotatedResult (ranging over http://arcos.rack/TESTING#TEST_ANNOTATION) changed cardinality to unconstrained.
+- Class http://arcos.rack/TESTING#TEST_ANNOTATION_VALUE was created.
+- Class http://arcos.rack/TESTING#TEST_ANNOTATION_VALUE is now a type of http://arcos.rack/PROV-S#THING.
+
+# Changes for [v12.0](https://github.com/ge-high-assurance/RACK/commit/e485aa4268867521cc8d6f9c3a0f6fd2aef4311b)
 
 [Merge branch 'master' of https://github.com/ge-high-assurance/RACK](https://github.com/ge-high-assurance/RACK/commit/96c4d5d8672bbb8e8b5ff44ea928638092f91b82)
 
@@ -148,8 +453,6 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 - Restricted range of `http://arcos.rack/CLAIM#PROPERTY`'s `http://arcos.rack/CLAIM#propertyType` to `only values of type http://arcos.rack/PROCESS#PROPERTY_TYPE`.
 - Class http://arcos.rack/CLAIM#PROPERTY_TYPE was created.
 - Class http://arcos.rack/CLAIM#PROPERTY_TYPE is now a type of http://arcos.rack/PROV-S#THING.
-
-# Changes for [v11.0](https://github.com/ge-high-assurance/RACK/tree/v11.0)
 
 [Merge pull request #784 from ge-high-assurance/bdu_props](https://github.com/ge-high-assurance/RACK/commit/16f6fe3e2bb5c8c6fae59b10f400380a76863452)
 
@@ -583,7 +886,5 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 
 - Property http://arcos.rack/PROV-S#wasRevisionOf was created.
 - Property http://arcos.rack/PROV-S#wasImpactedBy was created.
-
-# Changes for [v4.0](https://github.com/ge-high-assurance/RACK/commit/a9210534a2ceb9ea5595df9eb5cd02df3abe3cb3)
 
 - Changes prior to version 4.0 are not tracked.
