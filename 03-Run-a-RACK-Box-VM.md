@@ -31,7 +31,7 @@ than 6.1.16, you will get an error message when you try to start your
 RACK box:
 
 ```text
-Failed to open a session for the virtual machine rack-box-v13.0.
+Failed to open a session for the virtual machine rack-box-v14.0.
 VMMR0_DO_NEM_INIT_VM failed: VERR_NEM_MISSING_KERNEL_API (VERR_NEM_MISSING_KERNEL_API).
 VT-x is not available (VERR_VMX_NO_VMX).
 ```
@@ -134,20 +134,20 @@ split zip files.
 ## Step 3: Download a RACK box virtual machine
 
 To get a RACK box virtual machine, you will need to download two or
-more split zip files: rack-box-v13.0.zipaa, rack-box-v13.0.zipab, and
-rack-box-v13.0.zipac (if it exists).  You will need to concatenate the
+more split zip files: rack-box-v14.0.zipaa, rack-box-v14.0.zipab, and
+rack-box-v14.0.zipac (if it exists).  You will need to concatenate the
 split zip files back together into an unsplit zip file, then run unzip
 to unpack the rack-box virtual machine:
 
 ```shell
-$ cat rack-box-v13.0.zip?? > rack-box-v13.0.zip
-$ rm rack-box-v13.0.zip??
-$ unzip rack-box-v13.0.zip
-Archive:  rack-box-v13.0.zip
-   creating: rack-box-v13.0/
-  inflating: rack-box-v13.0/rack-box-v13.0-disk001.vmdk
-  inflating: rack-box-v13.0/rack-box-v13.0-disk002.vmdk
-  inflating: rack-box-v13.0/rack-box-v13.0.ovf
+$ cat rack-box-v14.0.zip?? > rack-box-v14.0.zip
+$ rm rack-box-v14.0.zip??
+$ unzip rack-box-v14.0.zip
+Archive:  rack-box-v14.0.zip
+   creating: rack-box-v14.0/
+  inflating: rack-box-v14.0/rack-box-v14.0-disk001.vmdk
+  inflating: rack-box-v14.0/rack-box-v14.0-disk002.vmdk
+  inflating: rack-box-v14.0/rack-box-v14.0.ovf
 ```
 
 To import the rack-box virtual machine into VirtualBox, perform the
@@ -155,17 +155,17 @@ following steps:
 
 1. Start VirtualBox.
 2. Click "Import" to start importing the RACK box.
-3. Tell the import wizard where to find the unzipped rack-box-v13.0
+3. Tell the import wizard where to find the unzipped rack-box-v14.0
    folder and tell it to open the ".ovf" file in that folder.
 4. Keep clicking through the wizard to the end to let VirtualBox
    import the rack-box virtual machine.
-5. Once the import succeeds, you can remove the unzipped rack-box-v13.0
+5. Once the import succeeds, you can remove the unzipped rack-box-v14.0
    folder and the zip file to save disk space.
 
 ## Step 3. Start your RACK box
 
 Once the import is complete, you will find the imported virtual
-machine with the name "rack-box-v13.0" in VirtualBox's list of virtual
+machine with the name "rack-box-v14.0" in VirtualBox's list of virtual
 machines.  Click on the virtual machine's name to select it and then
 click on "Start" to start the virtual machine.  "Start" will pop up a
 new window and show you the virtual machine's console output while it

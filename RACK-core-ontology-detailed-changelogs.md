@@ -13,7 +13,11 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 
 ---
 
-# Changes for v13.0 (Link TBD)
+# Changes for [v14.0](https://github.com/ge-high-assurance/RACK/commit/TBD)
+
+TBD
+
+# Changes for [v13.0](https://github.com/ge-high-assurance/RACK/commit/eda11bc3abcd3d3876cfb9d9434541fb6e8fb6d4)
 
 [Merge pull request #950 from ge-high-assurance/sri-ss_to_core](https://github.com/ge-high-assurance/RACK/commit/e454889c706f02818f4badc3360a3c068fa014a0)
 
