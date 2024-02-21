@@ -15,7 +15,7 @@ from most recent to oldest.  Changes prior to version 4.0 have not been tracked.
 
 # Changes for [v14.0](https://github.com/ge-high-assurance/RACK/commit/TBD)
 
-TBD
+*No ontology changes*
 
 # Changes for [v13.0](https://github.com/ge-high-assurance/RACK/commit/eda11bc3abcd3d3876cfb9d9434541fb6e8fb6d4)
 
