@@ -6,7 +6,12 @@
 
 This release has the following changes:
 
-**TBD**
+- New features: 
+   - Verify shapes of data via SHACL (in SPARQLgraph, Explore Tab, Explore mode="SHACL Validation")
+   - CLI command for SHACL results [#1008](https://github.com/ge-high-assurance/RACK/pull/1008)
+- Enhancements:
+   - Better error message when ingesting data that produces a too-long insert query
+   - SemTK cardinality violation information accessible to other tools in the RACK ecosystem [#986](https://github.com/ge-high-assurance/RACK/issues/986)
 
 ## Getting Started
 
