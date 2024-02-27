@@ -1,7 +1,7 @@
 <!-- markdownlint-disable first-line-heading -->
 <!-- markdownlint-disable line-length -->
 
-Copyright (c) 2021-2023, General Electric Company, Galois, Inc.
+Copyright (c) 2021-2024, General Electric Company, Galois, Inc.
 
 All Rights Reserved
 
