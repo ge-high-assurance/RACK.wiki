@@ -17,7 +17,9 @@ up on a MacOS or Windows computer.  Once you have set up Podman, it
 has the same command line functionality as Docker so you can simply
 replace `docker` with `podman` in all the docker commands below.
 
-To install Docker on your computer, follow these instructions here:
+To install Docker on your computer, follow these instructions here^[1]:
+
+[^1]: GE Aerospace specific instructions [here](https://secure.geaerospace.com/collaborations/P7qPwQFNFuxi/granted_access/LEYzrk1JlSSulgm/).
 
 <https://docs.docker.com/get-docker/>
 
